@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claudekit"
+version = "0.1.0"
+description = "ClaudeExpert M01 toolkit: a production client layer for the Claude Messages API"
+requires-python = ">=3.11"
+dependencies = ["anthropic>=2.16", "pydantic>=2"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools]
+# The M01 folder itself is the package: notebooks keep using the modules in place.
+packages = ["claudekit"]
+package-dir = { "claudekit" = "." }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -p no:cacheprovider"
+markers = ["live: calls the real Claude API; runs only when CLAUDEKIT_LIVE=1"]

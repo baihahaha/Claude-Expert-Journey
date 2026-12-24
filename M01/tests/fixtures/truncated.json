@@ -1,0 +1,76 @@
+{
+ "version": 1,
+ "exchanges": [
+  {
+   "request": {
+    "method": "POST",
+    "path": "/v1/messages",
+    "body": {
+     "max_tokens": 8,
+     "messages": [
+      {
+       "role": "user",
+       "content": "List five lakehouse table formats with one line each."
+      }
+     ],
+     "model": "claude-haiku-5-5",
+     "output_config": {
+      "effort": "low"
+     }
+    }
+   },
+   "response": {
+    "status": 200,
+    "headers": {
+     "content-type": "application/json",
+     "anthropic-ratelimit-input-tokens-limit": "10000000",
+     "anthropic-ratelimit-input-tokens-remaining": "10000000",
+     "anthropic-ratelimit-input-tokens-reset": "2026-12-21T09:33:47Z",
+     "anthropic-ratelimit-output-tokens-limit": "2000000",
+     "anthropic-ratelimit-output-tokens-remaining": "2000000",
+     "anthropic-ratelimit-output-tokens-reset": "2026-12-21T09:33:47Z",
+     "anthropic-ratelimit-requests-limit": "13000",
+     "anthropic-ratelimit-requests-remaining": "12999",
+     "anthropic-ratelimit-requests-reset": "2026-12-21T09:33:46Z",
+     "anthropic-ratelimit-tokens-limit": "12000000",
+     "anthropic-ratelimit-tokens-remaining": "12000000",
+     "anthropic-ratelimit-tokens-reset": "2026-12-21T09:33:47Z",
+     "request-id": "req_011CiEeA1BJTjUHw8cda4XQ9"
+    },
+    "json": {
+     "model": "claude-haiku-5-5",
+     "id": "msg_011CiEeA1JzkWVN43KbFBWKb",
+     "type": "message",
+     "role": "assistant",
+     "content": [
+      {
+       "type": "text",
+       "text": "1. **Apache I"
+      }
+     ],
+     "container": null,
+     "stop_reason": "max_tokens",
+     "stop_sequence": null,
+     "stop_details": null,
+     "usage": {
+      "input_tokens": 23,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+       "ephemeral_5m_input_tokens": 0,
+       "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 8,
+      "output_tokens_details": {
+       "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+     },
+     "diagnostics": null
+    }
+   }
+  }
+ ]
+}
