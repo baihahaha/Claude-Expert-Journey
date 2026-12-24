@@ -1,0 +1,39 @@
+[
+ {
+  "session": "sesn_01M99q4ze5oZZmpNWrow1WMs",
+  "status": "end_turn",
+  "outcomes": [
+   [
+    0,
+    "needs_revision",
+    "An independent grader found the following criteria are not fully met:\n\n- Stressed-counterparty memo rubric (all items) (partially met): /mnt/session/outputs/memo.md exists and most items are met: Coastal Energy $31.0m vs $30.0m limit is called a breach (CP-7.3); CP-7.3 freeze and notify Credit Risk "
+   ],
+   [
+    1,
+    "satisfied",
+    "An independent grader found all criteria met:\n\n- Stressed-counterparty memo rubric (all items) (met): /mnt/session/outputs/memo.md exists. It states Coastal Energy exposure $31.0m vs $30.0m limit (103.3%) and calls it a breach under CP-7.3, with the freeze-new-trades and notify-Credit-Risk-within-2-"
+   ]
+  ],
+  "memo": "# Credit Memo: FX Desk Stressed Counterparties\n\n**As of:** 2026-12-22\n\n**Coastal Energy:** Exposure $31.0m vs limit $30.0m (103.3%), rating BB+. Breach under CP-7.3. Freeze new trades and notify Credit Risk within 2 hours. Escalate to desk head same day (CP-7.2). BB+ is below BBB-, so CP-4.1 Credit Committee approval applies.\n\n**Harbor Trust:** Exposure $46.0m vs limit $50.0m (92%), rating BBB. Above 80%: escalate to desk head same day (CP-7.2). Not a breach.\n\nSources: 2026-12-22 (lakehouse snapshot)\n",
+  "checks": {
+   "exists": true,
+   "coastal_breach": true,
+   "cp73_both_actions": true,
+   "harbor_cp72": true,
+   "as_of_date": true,
+   "no_new_figures": true,
+   "no_advice": true,
+   "words<=150": true,
+   "words": 92
+  },
+  "cost": {
+   "est_usd": 0.00659,
+   "list_cost_cents": "1",
+   "active_s": 30.366,
+   "in": 36,
+   "out": 5661,
+   "cache_read": 73628,
+   "status": "idle"
+  }
+ }
+]

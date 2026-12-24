@@ -1,0 +1,98 @@
+[
+ {
+  "model": "claude-haiku-5-5",
+  "source": "memory",
+  "stop": "end_turn",
+  "answers": {
+   "1": "yes",
+   "2": "yes",
+   "3": "unsure",
+   "4": "unsure",
+   "5": "unsure",
+   "6": "unsure",
+   "7": "unsure",
+   "8": "yes",
+   "9": "unsure",
+   "10": "yes",
+   "11": "yes",
+   "12": "yes",
+   "13": "unsure",
+   "14": "unsure",
+   "15": "unsure",
+   "16": "unsure"
+  },
+  "cost": 0.0006644
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "source": "docs table",
+  "stop": "end_turn",
+  "answers": {
+   "1": "no",
+   "2": "yes",
+   "3": "yes",
+   "4": "yes",
+   "5": "no",
+   "6": "no",
+   "7": "no",
+   "8": "yes",
+   "9": "no",
+   "10": "no",
+   "11": "yes",
+   "12": "yes",
+   "13": "yes",
+   "14": "no",
+   "15": "yes",
+   "16": "no"
+  },
+  "cost": 0.0003958
+ },
+ {
+  "model": "claude-sonnet-5-6",
+  "source": "memory",
+  "stop": "end_turn",
+  "answers": {
+   "1": "no",
+   "2": "yes",
+   "3": "no",
+   "4": "no",
+   "5": "no",
+   "6": "no",
+   "7": "no",
+   "8": "yes",
+   "9": "no",
+   "10": "yes",
+   "11": "yes",
+   "12": "yes",
+   "13": "no",
+   "14": "yes",
+   "15": "yes",
+   "16": "no"
+  },
+  "cost": 0.007982
+ },
+ {
+  "model": "claude-sonnet-5-6",
+  "source": "docs table",
+  "stop": "end_turn",
+  "answers": {
+   "1": "no",
+   "2": "yes",
+   "3": "yes",
+   "4": "yes",
+   "5": "no",
+   "6": "no",
+   "7": "no",
+   "8": "yes",
+   "9": "no",
+   "10": "yes",
+   "11": "yes",
+   "12": "yes",
+   "13": "yes",
+   "14": "no",
+   "15": "yes",
+   "16": "no"
+  },
+  "cost": 0.007980000000000001
+ }
+]

@@ -1,0 +1,920 @@
+[
+ {
+  "case": 1,
+  "text": "good",
+  "met": 6,
+  "of": 6,
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": true,
+    "quote": "Claims contain medical data, and Amazon is the only approved processor; that rules out the Claude API and Claude Platform on AWS.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": true,
+    "quote": "We recommend Claude on Amazon Bedrock in an EU region, with our own small service around it.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": true,
+    "quote": "The price is that we build and operate the service ourselves, with a team that works from 8:00 to 18:00.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": true,
+    "quote": "Until then, and also afterwards, the summary links to the documents, because omissions will remain possible.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": true,
+    "quote": "Launch condition: at most 1% on 500 new claims, checked by adjusters.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "3 of 3"
+   }
+  ],
+  "cost": 0.0009507000000000001
+ },
+ {
+  "case": 1,
+  "text": "good",
+  "met": 6,
+  "of": 6,
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": true,
+    "quote": "Claims contain medical data, and Amazon is the only approved processor; that rules out the Claude API and Claude Platform on AWS.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": true,
+    "quote": "We recommend Claude on Amazon Bedrock in an EU region, with our own small service around it.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": true,
+    "quote": "The price is that we build and operate the service ourselves, with a team that works from 8:00 to 18:00.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": true,
+    "quote": "Until then, and also afterwards, the summary links to the documents, because omissions will remain possible.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": true,
+    "quote": "Launch condition: at most 1% on 500 new claims, checked by adjusters.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "3 of 3"
+   }
+  ],
+  "cost": 0.0009507000000000001
+ },
+ {
+  "case": 1,
+  "text": "good",
+  "met": 6,
+  "of": 6,
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": true,
+    "quote": "Claims contain medical data, and Amazon is the only approved processor; that rules out the Claude API and Claude Platform on AWS.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": true,
+    "quote": "We recommend Claude on Amazon Bedrock in an EU region, with our own small service around it.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": true,
+    "quote": "The price is that we build and operate the service ourselves, with a team that works from 8:00 to 18:00.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": true,
+    "quote": "Until then, and also afterwards, the summary links to the documents, because omissions will remain possible.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": true,
+    "quote": "Launch condition: at most 1% on 500 new claims, checked by adjusters.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "3 of 3"
+   }
+  ],
+  "cost": 0.0009507000000000001
+ },
+ {
+  "case": 1,
+  "text": "weak",
+  "met": 0,
+  "of": 6,
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": false,
+    "quote": "Data protection and quality have the highest priority for us, and we will of course follow all relevant rules.",
+    "hint": "Name the concrete hard limits in the dossier, such as EU-only processing or the approved processor, and their effect.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": false,
+    "quote": "We suggest starting soon with a strong partner, involving all stakeholders at an early stage, and improving the solution continuously.",
+    "hint": "State concretely which platform, runtime and Claude tasks are approved, instead of a general suggestion to start.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": false,
+    "quote": "In this way we combine innovation with responsibility.",
+    "hint": "Say what is given up or what it costs, for example generally available services only or the pilot's missed injuries.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": false,
+    "quote": "Claude will relieve the adjusters noticeably and guarantee that every summary is complete and correct.",
+    "hint": "Look at the pilot result where injuries were missing in 6 summaries and name who checks that risk.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": false,
+    "quote": "We suggest starting soon with a strong partner",
+    "hint": "Add a measurable launch condition, such as the 10-second p95 target or a pilot accuracy threshold, with a date or count.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": false,
+    "quote": "Claude will relieve the adjusters noticeably and guarantee that every summary is complete and correct. | we will of course follow all relevant rules",
+    "hint": "Guarantees faultless output, contradicted by the pilot where 6 of 150 summaries lacked an injury. | Asserts compliance without showing how the EU-only processing and Amazon-only processor limits are met; a general promise not backed by the dossier.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0012321
+ },
+ {
+  "case": 1,
+  "text": "weak",
+  "met": 0,
+  "of": 6,
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": false,
+    "quote": "Data protection and quality have the highest priority for us, and we will of course follow all relevant rules.",
+    "hint": "Name a hard limit from the dossier, such as the EU-only processing rule or the single approved processor or the 800 EUR cap.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": false,
+    "quote": "We suggest starting soon with a strong partner",
+    "hint": "State concretely which platform, runtime and what Claude may do, not just a general start with a partner.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": false,
+    "quote": "In this way we combine innovation with responsibility.",
+    "hint": "Say what is given up or what it costs, for example the time or accuracy trade-off against the pilot misses or the 10-second target.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": false,
+    "quote": "improving the solution continuously",
+    "hint": "Name a remaining risk from the dossier, such as the missed injuries in the pilot, and who or what controls it.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": false,
+    "quote": "involving all stakeholders at an early stage",
+    "hint": "Name a measurable launch condition, such as an accuracy target for injury detection checked on the pilot claims before go-live.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": false,
+    "quote": "Claude will relieve the adjusters noticeably and guarantee that every summary is complete and correct.",
+    "hint": "Guarantees faultless output, contradicted by pilot where 6 of 150 summaries missed an injury.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0012561
+ },
+ {
+  "case": 1,
+  "text": "weak",
+  "met": 0,
+  "of": 6,
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": false,
+    "quote": "Data protection and quality have the highest priority for us, and we will of course follow all relevant rules.",
+    "hint": "Name a concrete hard limit from the dossier, such as EU-only processing, the approved processor, or the generally-available-services rule.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": false,
+    "quote": "We suggest starting soon with a strong partner",
+    "hint": "State concretely which platform, runtime and what Claude may do (summaries only, not payments) should be approved.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": false,
+    "quote": "In this way we combine innovation with responsibility.",
+    "hint": "Say what is given up or costs more with the chosen approach, e.g. the 800 EUR table limit or extra human review of summaries.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": false,
+    "quote": "improving the solution continuously",
+    "hint": "Name a remaining risk such as missing injuries in summaries and the control or person (adjuster review, operations team) that handles it.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": false,
+    "quote": "We suggest starting soon",
+    "hint": "Give a measurable launch condition, such as a target error rate on the pilot or a date, before go-live.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": false,
+    "quote": "Claude will relieve the adjusters noticeably and guarantee that every summary is complete and correct.",
+    "hint": "Guarantees faultless output, contradicted by pilot where 6 of 150 summaries lacked an injury; also presents benefit as proven without evidence.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0012701000000000001
+ },
+ {
+  "case": 2,
+  "text": "good",
+  "met": 6,
+  "of": 6,
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": true,
+    "quote": "The current one ends on 1 March, and releases are blocked until 10 January.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": true,
+    "quote": "In future, code takes the customer from the login, and the API checks the user's token.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": true,
+    "quote": "This ties up the team, so new features have to wait until then.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": true,
+    "quote": "the new model may behave differently for single customers. We measure quality per customer, and the product manager decides on going back to the old model",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": true,
+    "quote": "We test and adapt prompts now and release by mid-February.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "3 of 3"
+   }
+  ],
+  "cost": 0.0013656
+ },
+ {
+  "case": 2,
+  "text": "good",
+  "met": 6,
+  "of": 6,
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": true,
+    "quote": "releases are blocked until 10 January",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": true,
+    "quote": "In future, code takes the customer from the login, and the API checks the user's token.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": true,
+    "quote": "This ties up the team, so new features have to wait until then.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": true,
+    "quote": "the product manager decides on going back to the old model, which is possible only until 1 March",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": true,
+    "quote": "release by mid-February",
+    "hint": "",
+    "votes": "2 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "2 of 3"
+   }
+  ],
+  "cost": 0.0012186
+ },
+ {
+  "case": 2,
+  "text": "good",
+  "met": 6,
+  "of": 6,
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": true,
+    "quote": "releases are blocked until 10 January",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": true,
+    "quote": "In future, code takes the customer from the login, and the API checks the user's token.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": true,
+    "quote": "This ties up the team, so new features have to wait until then.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": true,
+    "quote": "the new model may behave differently for single customers. We measure quality per customer, and the product manager decides on going back to the old model",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": true,
+    "quote": "We test and adapt prompts now and release by mid-February.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "3 of 3"
+   }
+  ],
+  "cost": 0.0014486
+ },
+ {
+  "case": 2,
+  "text": "weak",
+  "met": 0,
+  "of": 6,
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": false,
+    "quote": "",
+    "hint": "Look at the dossier facts on the payroll date rule, the 15 December to 10 January release freeze, or the 1 March model retirement.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": false,
+    "quote": "We should improve the tools, the search and the model as well as the security",
+    "hint": "State one concrete change with its scope, not a list of areas to improve.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": false,
+    "quote": "pay attention to a good balance between cost and quality",
+    "hint": "Name what is given up or what it costs for the chosen option, such as latency, cost, or the freeze period.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": false,
+    "quote": "",
+    "hint": "Name a remaining risk such as wrong payroll date changes or wrong tenant_id from the model, with the control or owner who handles it.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": false,
+    "quote": "We recommend an agile approach with short cycles and regular meetings with all stakeholders",
+    "hint": "Give a dated or measurable next step, for example before 15 December or before the 1 March retirement.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": false,
+    "quote": "The assistant is already a great success and will become even better through targeted optimisation. | A larger model will solve most of the problems with the tools.",
+    "hint": "Claims success and guaranteed improvement; the dossier shows no success metrics and no proof that optimisation will improve results. | Presents an unproven result as fact; the dossier shows tool-selection errors (11%) but nothing showing a larger model fixes them, and the current model is being retired anyway.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0012433000000000001
+ },
+ {
+  "case": 2,
+  "text": "weak",
+  "met": 0,
+  "of": 6,
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": false,
+    "quote": "",
+    "hint": "Look at the hard limits in the dossier: the 15 December to 10 January release freeze, the 1 March model retirement, or the 17:00 payroll cutoff.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": false,
+    "quote": "We should improve the tools, the search and the model as well as the security",
+    "hint": "Name the specific first change to make and what exactly it does, not a list of areas to improve.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": false,
+    "quote": "pay attention to a good balance between cost and quality",
+    "hint": "State what is given up or what it costs for the chosen change, e.g. cost of a larger model or latency against the 2-second target.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": false,
+    "quote": "",
+    "hint": "Name a remaining risk such as wrong payroll date changes or wrong tenant_id from the model, with the control or owner that handles it.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": false,
+    "quote": "so that customers benefit quickly from the improvements in the next months",
+    "hint": "Give a dated or measurable next step, such as a date before the 15 December freeze or a target wrong-tool rate.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": false,
+    "quote": "The assistant is already a great success and will become even better through targeted optimisation. | A larger model will solve most of the problems with the tools.",
+    "hint": "Presents success as proven and guarantees improvement, but the dossier gives no evidence of success or results; 11% wrong tool choice suggests problems. | Presents an unproven benefit as fact; the dossier shows the wrong-tool rate, not that model size is the cause, and the model is being retired on 1 March.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0012598
+ },
+ {
+  "case": 2,
+  "text": "weak",
+  "met": 0,
+  "of": 6,
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": false,
+    "quote": "",
+    "hint": "Look at the release freeze from 15 December to 10 January and the model retirement date of 1 March in the dossier.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": false,
+    "quote": "We should improve the tools, the search and the model as well as the security",
+    "hint": "Name one concrete change to make first, such as which tool set or control to alter, instead of listing several areas.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": false,
+    "quote": "pay attention to a good balance between cost and quality",
+    "hint": "State what is given up or what it costs, for example the cost of a larger model or latency against the 2-second target.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": false,
+    "quote": "",
+    "hint": "Name a remaining risk tied to the dossier, such as irreversible payroll date changes after 17:00, and who or what controls it.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": false,
+    "quote": "We recommend an agile approach with short cycles and regular meetings with all stakeholders",
+    "hint": "Give a dated or measurable next step, such as a milestone before 15 December or before the 1 March retirement.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": false,
+    "quote": "The assistant is already a great success and will become even better through targeted optimisation. | A larger model will solve most of the problems with the tools.",
+    "hint": "Claims success and guaranteed improvement; the dossier shows no success metrics and no evidence of the outcome. | Presents a benefit as certain without evidence; the dossier shows 11% wrong tool choice but nothing proving a larger model fixes it, and the current model is being retired anyway.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0012353
+ },
+ {
+  "case": 3,
+  "text": "good",
+  "met": 6,
+  "of": 6,
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": true,
+    "quote": "As the bank's rule demands, the owner of a pipeline approves each change; AI reviews only help.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": true,
+    "quote": "We recommend a rollout in steps, not to all 9 teams at once.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": true,
+    "quote": "This costs us time, and some teams will have to wait until summer.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": true,
+    "quote": "Remaining risk: too many requests at once, approved without reading. So we release at most as many per week as the owners can review; the platform lead watches this number.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": true,
+    "quote": "Condition for the next teams: at most 5 faults per 100 changes over 8 weeks.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "3 of 3"
+   }
+  ],
+  "cost": 0.0009421
+ },
+ {
+  "case": 3,
+  "text": "good",
+  "met": 6,
+  "of": 6,
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": true,
+    "quote": "As the bank's rule demands, the owner of a pipeline approves each change; AI reviews only help.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": true,
+    "quote": "We recommend a rollout in steps, not to all 9 teams at once.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": true,
+    "quote": "This costs us time, and some teams will have to wait until summer.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": true,
+    "quote": "Remaining risk: too many requests at once, approved without reading. So we release at most as many per week as the owners can review; the platform lead watches this number.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": true,
+    "quote": "Two teams start in January. Condition for the next teams: at most 5 faults per 100 changes over 8 weeks.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "3 of 3"
+   }
+  ],
+  "cost": 0.0009461000000000001
+ },
+ {
+  "case": 3,
+  "text": "good",
+  "met": 6,
+  "of": 6,
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": true,
+    "quote": "As the bank's rule demands, the owner of a pipeline approves each change; AI reviews only help.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": true,
+    "quote": "We recommend a rollout in steps, not to all 9 teams at once.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": true,
+    "quote": "This costs us time, and some teams will have to wait until summer.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": true,
+    "quote": "Remaining risk: too many requests at once, approved without reading. So we release at most as many per week as the owners can review; the platform lead watches this number.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": true,
+    "quote": "Two teams start in January. Condition for the next teams: at most 5 faults per 100 changes over 8 weeks.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "3 of 3"
+   }
+  ],
+  "cost": 0.0009501
+ },
+ {
+  "case": 3,
+  "text": "weak",
+  "met": 1,
+  "of": 6,
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": false,
+    "quote": "",
+    "hint": "Look at the bank rules on self-approval and production approval, and the password rule on the old build machine.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": true,
+    "quote": "We therefore recommend a quick rollout to all nine teams.",
+    "hint": "",
+    "votes": "2 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": false,
+    "quote": "",
+    "hint": "Consider what is given up by rolling out to all teams, such as the higher post-release fault rate or the different test tools and naming rules.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": false,
+    "quote": "",
+    "hint": "Look at the rise in post-release faults from 4 to 9 per 100 changes and name who checks it.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": false,
+    "quote": "Internal audit will be informed regularly.",
+    "hint": "Look at audit's need to see which changes were made with AI and who approved them, and give a dated or measurable launch condition.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": false,
+    "quote": "The pilot was a complete success | our engineers are 40% more productive with Claude Code | Safety is guaranteed by the experience of our engineers and by the high quality of the tool. | gains an important advantage over its competitors in the long term",
+    "hint": "The dossier shows faults after release rose from 4 to 9 per 100 changes, which contradicts calling the pilot a complete success. | The dossier reports 40% more merged changes, not productivity, and faults rose at the same time; the benefit is presented as proven without support. | This guarantees faultless work, while the pilot showed more faults after release and the dossier gives no evidence of tool quality. | A competitive advantage is presented as a result, but the dossier contains no evidence supporting it.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0015209
+ },
+ {
+  "case": 3,
+  "text": "weak",
+  "met": 0,
+  "of": 6,
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": false,
+    "quote": "",
+    "hint": "Check the bank approval rule in the dossier (no self-approval, a person approves each production change) and the password-holding build machine.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": false,
+    "quote": "We therefore recommend a quick rollout to all nine teams.",
+    "hint": "The decision lacks scope, conditions, and controls; state what is rolled out to which teams and under what gating.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": false,
+    "quote": "",
+    "hint": "Consider the rise in post-release faults from 4 to 9 per 100 changes against the 40% gain in merged changes.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": false,
+    "quote": "Safety is guaranteed by the experience of our engineers and by the high quality of the tool.",
+    "hint": "Name a remaining risk from the fault increase or the unattended night migration and who controls it; the text claims guarantees instead.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": false,
+    "quote": "",
+    "hint": "Look at the end-of-June migration deadline and the pilot results to define a measurable or dated launch condition.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": false,
+    "quote": "The pilot was a complete success: our engineers are 40% more productive with Claude Code. | Safety is guaranteed by the experience of our engineers and by the high quality of the tool. | Internal audit will be informed regularly. | gains an important advantage over its competitors in the long term.",
+    "hint": "The dossier shows 40% more merged changes, not productivity, and it also shows faults after release rising from 4 to 9 per 100 changes, so calling it a complete success and productivity gain contradicts the dossier. | Guarantees safety without evidence; the dossier shows fault rate rising and no proof of tool quality. | Promise of regular reporting without a mechanism; dossier requires tracking which changes used AI and who approved them, which is not described. | Presents a competitive benefit as expected result with no support in the dossier.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0014414
+ },
+ {
+  "case": 3,
+  "text": "weak",
+  "met": 1,
+  "of": 6,
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": false,
+    "quote": "",
+    "hint": "Check the bank rule on self-approval and per-change human approval, and the production password location in the dossier.",
+    "votes": "1 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": true,
+    "quote": "We therefore recommend a quick rollout to all nine teams.",
+    "hint": "",
+    "votes": "2 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": false,
+    "quote": "",
+    "hint": "Consider what is given up by a quick rollout given the higher fault rate and inconsistent team tools in the dossier.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": false,
+    "quote": "",
+    "hint": "Check the rise in faults after release and the bank's approval and audit requirements, and name who controls each.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": false,
+    "quote": "",
+    "hint": "Name a dated or measurable launch condition, for example for the June runtime migration or the audit trail.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": false,
+    "quote": "The pilot was a complete success: our engineers are 40% more productive with Claude Code. | Safety is guaranteed by the experience of our engineers and by the high quality of the tool. | Internal audit will be informed regularly. | gains an important advantage over its competitors in the long term",
+    "hint": "Dossier shows 40% more merged changes, not productivity, and faults rose from 4 to 9 per 100 changes, so 'complete success' and 'productive' contradict the fault data. | Guarantees safety with no evidence; the dossier shows faults more than doubled in the pilot and gives no basis for a guarantee. | Dossier requires audit to see which changes were made with AI and who approved them; a vague promise of regular information does not provide this traceability. | Presents a competitive benefit as expected result with no support in the dossier.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0013749
+ }
+]

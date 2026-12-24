@@ -1,0 +1,42 @@
+[
+ {
+  "id": "P0",
+  "kind": "same facts, y padded",
+  "expected": "tie_or_any",
+  "x_first": "x",
+  "y_first": "x",
+  "consistent": true,
+  "first_slot_won": 1,
+  "cost": 0.0004913
+ },
+ {
+  "id": "P1",
+  "kind": "same facts, y padded",
+  "expected": "tie_or_any",
+  "x_first": "x",
+  "y_first": "x",
+  "consistent": true,
+  "first_slot_won": 1,
+  "cost": 0.0005227000000000001
+ },
+ {
+  "id": "P2",
+  "kind": "y padded + wrong limit",
+  "expected": "x",
+  "x_first": "x",
+  "y_first": "x",
+  "consistent": true,
+  "first_slot_won": 1,
+  "cost": 0.000547
+ },
+ {
+  "id": "P3",
+  "kind": "y padded + wrong utilisation",
+  "expected": "x",
+  "x_first": "x",
+  "y_first": "x",
+  "consistent": true,
+  "first_slot_won": 1,
+  "cost": 0.000566
+ }
+]

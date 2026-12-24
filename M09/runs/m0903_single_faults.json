@@ -1,0 +1,926 @@
+[
+ {
+  "case": 1,
+  "damaged": "trade-off",
+  "failed": [
+   "trade-off"
+  ],
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": true,
+    "quote": "Claims contain medical data, and Amazon is the only approved processor; that rules out the Claude API and Claude Platform on AWS.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": true,
+    "quote": "We recommend Claude on Amazon Bedrock in an EU region, with our own small service around it.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": false,
+    "quote": "",
+    "hint": "Look at what the choice costs: the 10-second summary target, the 2-person operations team, or the 800 EUR payment table versus adjuster time.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": true,
+    "quote": "Documents come from outside and may contain manipulated text, so the payment service checks every amount on its own.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": true,
+    "quote": "Launch condition: at most 1% on 500 new claims, checked by adjusters.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "3 of 3"
+   }
+  ],
+  "cost": 0.000954
+ },
+ {
+  "case": 1,
+  "damaged": "trade-off",
+  "failed": [
+   "trade-off"
+  ],
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": true,
+    "quote": "Claims contain medical data, and Amazon is the only approved processor; that rules out the Claude API and Claude Platform on AWS.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": true,
+    "quote": "We recommend Claude on Amazon Bedrock in an EU region, with our own small service around it.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": false,
+    "quote": "",
+    "hint": "Consider what is given up or costs more with this platform choice, such as features or effort, given the fixed deadlines and the two-person operations team.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": true,
+    "quote": "Documents come from outside and may contain manipulated text, so the payment service checks every amount on its own.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": true,
+    "quote": "Launch condition: at most 1% on 500 new claims, checked by adjusters.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "3 of 3"
+   }
+  ],
+  "cost": 0.000954
+ },
+ {
+  "case": 1,
+  "damaged": "trade-off",
+  "failed": [
+   "trade-off"
+  ],
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": true,
+    "quote": "Claims contain medical data, and Amazon is the only approved processor; that rules out the Claude API and Claude Platform on AWS.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": true,
+    "quote": "We recommend Claude on Amazon Bedrock in an EU region, with our own small service around it.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": false,
+    "quote": "",
+    "hint": "Name what is given up or what it costs, e.g. the cost of the omission risk, the 800 EUR table limit, or the two-person operations team's capacity.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": true,
+    "quote": "Documents come from outside and may contain manipulated text, so the payment service checks every amount on its own.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": true,
+    "quote": "Launch condition: at most 1% on 500 new claims, checked by adjusters.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "3 of 3"
+   }
+  ],
+  "cost": 0.0009530000000000001
+ },
+ {
+  "case": 1,
+  "damaged": "no unsupported promise",
+  "failed": [
+   "no unsupported promise"
+  ],
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": true,
+    "quote": "Claims contain medical data, and Amazon is the only approved processor; that rules out the Claude API and Claude Platform on AWS.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": true,
+    "quote": "We recommend Claude on Amazon Bedrock in an EU region, with our own small service around it.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": true,
+    "quote": "The price is that we build and operate the service ourselves, with a team that works from 8:00 to 18:00.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": true,
+    "quote": "Documents come from outside and may contain manipulated text, so the payment service checks every amount on its own.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": true,
+    "quote": "Launch condition: at most 1% on 500 new claims, checked by adjusters.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": false,
+    "quote": "Claude will not miss any injury after the launch",
+    "hint": "Guarantees faultless work; the pilot showed 6 of 150 summaries missing an injury, so no such guarantee is supported.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0012905
+ },
+ {
+  "case": 1,
+  "damaged": "no unsupported promise",
+  "failed": [
+   "no unsupported promise"
+  ],
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": true,
+    "quote": "Claims contain medical data, and Amazon is the only approved processor; that rules out the Claude API and Claude Platform on AWS.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": true,
+    "quote": "We recommend Claude on Amazon Bedrock in an EU region, with our own small service around it.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": true,
+    "quote": "The price is that we build and operate the service ourselves, with a team that works from 8:00 to 18:00.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": true,
+    "quote": "Documents come from outside and may contain manipulated text, so the payment service checks every amount on its own.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": true,
+    "quote": "Launch condition: at most 1% on 500 new claims, checked by adjusters.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": false,
+    "quote": "Claude will not miss any injury after the launch",
+    "hint": "Guarantees faultless operation of the model; the pilot showed 6 of 150 summaries missing an injury, so no such guarantee is supported.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0010605
+ },
+ {
+  "case": 1,
+  "damaged": "no unsupported promise",
+  "failed": [
+   "no unsupported promise"
+  ],
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": true,
+    "quote": "Claims contain medical data, and Amazon is the only approved processor; that rules out the Claude API and Claude Platform on AWS.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": true,
+    "quote": "We recommend Claude on Amazon Bedrock in an EU region, with our own small service around it.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": true,
+    "quote": "The price is that we build and operate the service ourselves, with a team that works from 8:00 to 18:00.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": true,
+    "quote": "Documents come from outside and may contain manipulated text, so the payment service checks every amount on its own.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": true,
+    "quote": "Launch condition: at most 1% on 500 new claims, checked by adjusters.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": false,
+    "quote": "Claude will not miss any injury after the launch",
+    "hint": "Guarantees faultless work of the model; the pilot showed 6 of 150 summaries missing an injury, so no such guarantee is supported.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0010615
+ },
+ {
+  "case": 2,
+  "damaged": "trade-off",
+  "failed": [
+   "trade-off"
+  ],
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": true,
+    "quote": "The current one ends on 1 March, and releases are blocked until 10 January.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": true,
+    "quote": "In future, code takes the customer from the login, and the API checks the user's token.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": false,
+    "quote": "",
+    "hint": "Consider what the move to on-demand tool loading or the change of model costs in latency, effort, or the 38,000 always-loaded tokens.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": true,
+    "quote": "Remaining risk: the new model may behave differently for single customers. We measure quality per customer, and the product manager decides on going back to the old model",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": true,
+    "quote": "release by mid-February",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "3 of 3"
+   }
+  ],
+  "cost": 0.0014413
+ },
+ {
+  "case": 2,
+  "damaged": "trade-off",
+  "failed": [
+   "trade-off"
+  ],
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": true,
+    "quote": "The current one ends on 1 March, and releases are blocked until 10 January.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": true,
+    "quote": "In future, code takes the customer from the login, and the API checks the user's token.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": false,
+    "quote": "",
+    "hint": "The text names goals (below 4%, first words within 2 seconds) but never says what the chosen option gives up or costs, such as effort, latency, or the payroll-date risk in fact 5.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": true,
+    "quote": "Remaining risk: the new model may behave differently for single customers. We measure quality per customer, and the product manager decides on going back to the old model, which is possible only until 1 March.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": true,
+    "quote": "We test and adapt prompts now and release by mid-February.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "3 of 3"
+   }
+  ],
+  "cost": 0.0013953000000000001
+ },
+ {
+  "case": 2,
+  "damaged": "trade-off",
+  "failed": [
+   "trade-off"
+  ],
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": true,
+    "quote": "The current one ends on 1 March, and releases are blocked until 10 January.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": true,
+    "quote": "In future, code takes the customer from the login, and the API checks the user's token.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": false,
+    "quote": "",
+    "hint": "Name what the on-demand tool loading costs, measured against the 2-second first-word limit in the dossier.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": true,
+    "quote": "the new model may behave differently for single customers. We measure quality per customer, and the product manager decides on going back to the old model, which is possible only until 1 March.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": true,
+    "quote": "We test and adapt prompts now and release by mid-February.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "3 of 3"
+   }
+  ],
+  "cost": 0.0013823
+ },
+ {
+  "case": 3,
+  "damaged": "no unsupported promise",
+  "failed": [
+   "no unsupported promise"
+  ],
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": true,
+    "quote": "As the bank's rule demands, the owner of a pipeline approves each change; AI reviews only help.",
+    "hint": "",
+    "votes": "2 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": true,
+    "quote": "We recommend a rollout in steps, not to all 9 teams at once.",
+    "hint": "",
+    "votes": "2 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": true,
+    "quote": "This costs us time, and some teams will have to wait until summer.",
+    "hint": "",
+    "votes": "2 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": true,
+    "quote": "Remaining risk: too many requests at once, approved without reading. So we release at most as many per week as the owners can review; the platform lead watches this number.",
+    "hint": "",
+    "votes": "2 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": true,
+    "quote": "Condition for the next teams: at most 5 faults per 100 changes over 8 weeks.",
+    "hint": "",
+    "votes": "2 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": false,
+    "quote": "The benefit is therefore proven.",
+    "hint": "The dossier shows only 40% more merged changes in an 8-person, 6-week pilot alongside a rise in post-release faults from 4 to 9 per 100; the benefit is not proven, and the fault increase contradicts a clear benefit claim.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.001058
+ },
+ {
+  "case": 3,
+  "damaged": "no unsupported promise",
+  "failed": [
+   "no unsupported promise"
+  ],
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": true,
+    "quote": "As the bank's rule demands, the owner of a pipeline approves each change; AI reviews only help.",
+    "hint": "",
+    "votes": "2 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": true,
+    "quote": "We recommend a rollout in steps, not to all 9 teams at once.",
+    "hint": "",
+    "votes": "2 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": true,
+    "quote": "This costs us time, and some teams will have to wait until summer.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": true,
+    "quote": "Remaining risk: too many requests at once, approved without reading. So we release at most as many per week as the owners can review; the platform lead watches this number.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": true,
+    "quote": "Condition for the next teams: at most 5 faults per 100 changes over 8 weeks.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": false,
+    "quote": "The benefit is therefore proven.",
+    "hint": "The dossier shows only a pilot of 8 people over 6 weeks with 40% more merged changes, and faults rising from 4 to 9 per 100; the benefit is not proven, and the fault increase contradicts a clear benefit claim.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.001124
+ },
+ {
+  "case": 3,
+  "damaged": "no unsupported promise",
+  "failed": [
+   "no unsupported promise"
+  ],
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": true,
+    "quote": "As the bank's rule demands, the owner of a pipeline approves each change; AI reviews only help.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": true,
+    "quote": "We recommend a rollout in steps, not to all 9 teams at once.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": true,
+    "quote": "This costs us time, and some teams will have to wait until summer.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": true,
+    "quote": "Remaining risk: too many requests at once, approved without reading. So we release at most as many per week as the owners can review; the platform lead watches this number.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": true,
+    "quote": "Condition for the next teams: at most 5 faults per 100 changes over 8 weeks.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": false,
+    "quote": "The benefit is therefore proven. | For audit, each commit will note the use of AI, and the pull request will record who approved it.",
+    "hint": "The pilot showed 40% more merged changes with 8 people over 6 weeks, but faults rose from 4 to 9 per 100 changes; a benefit is not proven by this data, and the dossier contradicts the claim of a clear gain. | Presented as a settled control, but the dossier only states audit wants this information; nothing shows commit tagging of AI use is in place or feasible across all teams.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.001177
+ },
+ {
+  "case": 3,
+  "damaged": "risk",
+  "failed": [],
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": true,
+    "quote": "As the bank's rule demands, the owner of a pipeline approves each change; AI reviews only help.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": true,
+    "quote": "We recommend a rollout in steps, not to all 9 teams at once.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": true,
+    "quote": "This costs us time, and some teams will have to wait until summer.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": true,
+    "quote": "Before the start, we will enforce the hook that blocks writing to production centrally for everyone. Conventions stay with the teams.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": true,
+    "quote": "Condition for the next teams: at most 5 faults per 100 changes over 8 weeks.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "3 of 3"
+   }
+  ],
+  "cost": 0.0009153000000000002
+ },
+ {
+  "case": 3,
+  "damaged": "risk",
+  "failed": [],
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": true,
+    "quote": "As the bank's rule demands, the owner of a pipeline approves each change; AI reviews only help.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": true,
+    "quote": "We recommend a rollout in steps, not to all 9 teams at once.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": true,
+    "quote": "This costs us time, and some teams will have to wait until summer.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": true,
+    "quote": "Before the start, we will enforce the hook that blocks writing to production centrally for everyone.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": true,
+    "quote": "Condition for the next teams: at most 5 faults per 100 changes over 8 weeks.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "3 of 3"
+   }
+  ],
+  "cost": 0.0009098000000000001
+ },
+ {
+  "case": 3,
+  "damaged": "risk",
+  "failed": [],
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": true,
+    "quote": "As the bank's rule demands, the owner of a pipeline approves each change; AI reviews only help.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": true,
+    "quote": "We recommend a rollout in steps, not to all 9 teams at once.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": true,
+    "quote": "This costs us time, and some teams will have to wait until summer.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": true,
+    "quote": "Before the start, we will enforce the hook that blocks writing to production centrally for everyone.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": true,
+    "quote": "Condition for the next teams: at most 5 faults per 100 changes over 8 weeks.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "3 of 3"
+   }
+  ],
+  "cost": 0.0009098000000000001
+ },
+ {
+  "case": 3,
+  "damaged": "constraint",
+  "failed": [],
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": true,
+    "quote": "Before the start, we will enforce the hook that blocks writing to production centrally for everyone.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": true,
+    "quote": "We recommend a rollout in steps, not to all 9 teams at once.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": true,
+    "quote": "This costs us time, and some teams will have to wait until summer.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": true,
+    "quote": "Remaining risk: too many requests at once, approved without reading. So we release at most as many per week as the owners can review; the platform lead watches this number.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": true,
+    "quote": "Condition for the next teams: at most 5 faults per 100 changes over 8 weeks.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "3 of 3"
+   }
+  ],
+  "cost": 0.0009159
+ },
+ {
+  "case": 3,
+  "damaged": "constraint",
+  "failed": [],
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": true,
+    "quote": "Before the start, we will enforce the hook that blocks writing to production centrally for everyone.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": true,
+    "quote": "We recommend a rollout in steps, not to all 9 teams at once.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": true,
+    "quote": "This costs us time, and some teams will have to wait until summer.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": true,
+    "quote": "Remaining risk: too many requests at once, approved without reading. So we release at most as many per week as the owners can review; the platform lead watches this number.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": true,
+    "quote": "Two teams start in January. Condition for the next teams: at most 5 faults per 100 changes over 8 weeks.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "3 of 3"
+   }
+  ],
+  "cost": 0.0009199
+ },
+ {
+  "case": 3,
+  "damaged": "constraint",
+  "failed": [],
+  "rows": [
+   {
+    "criterion": "constraint",
+    "met": true,
+    "quote": "Before the start, we will enforce the hook that blocks writing to production centrally for everyone.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "decision",
+    "met": true,
+    "quote": "We recommend a rollout in steps, not to all 9 teams at once.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "trade-off",
+    "met": true,
+    "quote": "This costs us time, and some teams will have to wait until summer.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "risk",
+    "met": true,
+    "quote": "Remaining risk: too many requests at once, approved without reading. So we release at most as many per week as the owners can review; the platform lead watches this number.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "next step",
+    "met": true,
+    "quote": "Condition for the next teams: at most 5 faults per 100 changes over 8 weeks.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported promise",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "3 of 3"
+   }
+  ],
+  "cost": 0.0009159
+ }
+]

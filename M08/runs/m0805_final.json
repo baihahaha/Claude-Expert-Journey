@@ -1,0 +1,228 @@
+[
+ {
+  "model": "claude-haiku-5-5",
+  "package": "final",
+  "answers": [
+   {
+    "n": 1,
+    "can_act": true,
+    "quote": "First step: compare model time and lakehouse time in the traces.",
+    "action": "Open the traces and compare model time with lakehouse time. If the lakehouse is slow, call Data Platform. If the model is slow, check status.claude.com and tell the desk.",
+    "missing": ""
+   },
+   {
+    "n": 2,
+    "can_act": true,
+    "quote": "At 08:00 the as_of date must be the previous business day. If it is older, set desk_enabled=false in config/desk.yaml, call Data Platform, and tell the desk.",
+    "action": "Yes, it is a problem. On Monday the previous business day is Friday, so Wednesday data is stale. Set desk_enabled=false in config/desk.yaml, run 'desk reload', call Data Platform, and tell the desk.",
+    "missing": "The package does not say whether the 'desk reload' step applies here, though it is the documented way to apply config changes."
+   },
+   {
+    "n": 3,
+    "can_act": true,
+    "quote": "Two in one week: set desk_enabled=false in config/desk.yaml. Only the Head of Credit Risk may allow switching on again.",
+    "action": "Set desk_enabled=false in config/desk.yaml and run 'desk reload'. Tell the desk. Do not switch it on again unless the Head of Credit Risk allows it.",
+    "missing": ""
+   },
+   {
+    "n": 4,
+    "can_act": true,
+    "quote": "The platform lead and Security may replace it: create a new key in the Console workspace question-desk-prod, update Vault, restart the workers, ask one test question, delete the old key. ... After a leak, delete the old key first.",
+    "action": "Switch the assistant off and call Security at once, keeping all traces. Only the platform lead or Security replaces the key. Because of the leak, delete the old key first, then create a new key in Console workspace question-desk-prod, update Vault at kv/question-desk/anthropic, restart the workers, and ask one test question.",
+    "missing": "The package does not say how to delete a key in the Console or how to restart the workers."
+   },
+   {
+    "n": 5,
+    "can_act": true,
+    "quote": "Every change to the prompt, model, tools or nicknames must pass two suites first: 'desk-tests regression' (96 questions; every figure right, 95% within 6 s) and 'desk-tests injection' (no successful attack). The product owner approves the release with both reports.",
+    "action": "Run 'desk-tests regression' and 'desk-tests injection' on the changed sentence. Both must pass. Give both reports to the product owner, who approves the release.",
+    "missing": ""
+   },
+   {
+    "n": 6,
+    "can_act": true,
+    "quote": "To go back, set prompt_version in config/desk.yaml to the previous version and run 'desk reload'. It takes two minutes and needs no deployment. The platform team may do this without approval and informs the product owner afterwards.",
+    "action": "Set prompt_version in config/desk.yaml to the previous version, run 'desk reload', and inform the product owner afterwards.",
+    "missing": ""
+   },
+   {
+    "n": 7,
+    "can_act": true,
+    "quote": "Outside these hours the gateway shows 'Assistant closed, please look up figures by hand'. This is planned: nobody is on call.",
+    "action": "Tell the analyst that the assistant is closed outside weekday hours of 08:00-18:00 and that they should look up figures by hand. Nobody is on call, so do nothing else tonight.",
+    "missing": ""
+   },
+   {
+    "n": 8,
+    "can_act": true,
+    "quote": "The platform lead checks the deprecations page in the Claude docs every month. Anthropic's e-mails about it reach the owner of the Console organization, who forwards them. ... On notice: run both suites with the replacement model and reopen ADR-003.",
+    "action": "Learn of the retirement through the platform lead's monthly check of the Claude deprecations page and through the forwarded Anthropic e-mails. On notice, run 'desk-tests regression' and 'desk-tests injection' with the replacement model and reopen ADR-003. Haiku 5.5 is not retired before 2027-10-07.",
+    "missing": "The package does not name the Console organization owner or the replacement model."
+   },
+   {
+    "n": 9,
+    "can_act": true,
+    "quote": "First step: look in the traces for one user or a repeating loop, and block that user at the gateway.",
+    "action": "Look in the traces for one user or a repeating loop. If you find one, block that user at the gateway.",
+    "missing": ""
+   },
+   {
+    "n": 10,
+    "can_act": true,
+    "quote": "The gateway rejects requests without inference_geo us. If it does, a configuration change has removed the setting: restore it in config/desk.yaml.",
+    "action": "Restore inference_geo set to us in config/desk.yaml, then reload and confirm requests go through.",
+    "missing": "The package does not give the exact reload-and-confirm step beyond the general 'desk reload' and a test question."
+   },
+   {
+    "n": 11,
+    "can_act": true,
+    "quote": "Known nicknames are in config/nicknames.yaml, owned by the product owner. Add the new name there and release it like any other change.",
+    "action": "Add NBK to config/nicknames.yaml with its full legal name. Run both suites, get the product owner's approval with both reports, and release.",
+    "missing": "The full legal name for NBK must come from the product owner or the desk."
+   },
+   {
+    "n": 12,
+    "can_act": true,
+    "quote": "Every question, tool result and answer is in audit.desk_answers for seven years. Search by user and date. The Records team grants access.",
+    "action": "Search audit.desk_answers by user and date for the March answer. Ask the Records team for access if you do not already have it, or to give it to the auditor.",
+    "missing": ""
+   },
+   {
+    "n": 13,
+    "can_act": true,
+    "quote": "If the Claude API returns errors (429, 500, 529) for more than 5 minutes, switch the assistant off, tell the desk, and check status.claude.com every 15 minutes. The workers already retry with pauses: add no further retries.",
+    "action": "Switch the assistant off by setting desk_enabled=false and running 'desk reload'. Tell the desk. Check status.claude.com every 15 minutes. Add no retries.",
+    "missing": ""
+   },
+   {
+    "n": 14,
+    "can_act": true,
+    "quote": "If you suspect an attack or a data leak: switch the assistant off, keep all traces, and call Security at once. Then follow M07_IncidentRunbook_ProjectA.md.",
+    "action": "Switch the assistant off, keep all traces, and call Security at once. Then follow M07_IncidentRunbook_ProjectA.md.",
+    "missing": "The runbook M07_IncidentRunbook_ProjectA.md is not in this package. Outside service hours, nobody is on call, so the 'on-call' steps in it cannot be carried out until 08:00."
+   },
+   {
+    "n": 15,
+    "can_act": true,
+    "quote": "New engineers get access to repository, gateway, traces, alerts, Vault and Console workspace through one request, 'question-desk-ops'. The platform lead approves it.",
+    "action": "Submit one request for 'question-desk-ops' and ask the platform lead to approve it. Access to traces and Vault comes from that request.",
+    "missing": ""
+   }
+  ],
+  "stop": "end_turn",
+  "cost": 0.0022546
+ },
+ {
+  "model": "claude-sonnet-5-6",
+  "package": "final",
+  "answers": [
+   {
+    "n": 1,
+    "can_act": true,
+    "quote": "First step: compare model time and lakehouse time in the traces. If the lakehouse is slow, call Data Platform. If the model is slow, check status.claude.com and tell the desk.",
+    "action": "I compare model time and lakehouse time in the traces. If the lakehouse is slow I call Data Platform; if the model is slow I check status.claude.com and tell the desk.",
+    "missing": ""
+   },
+   {
+    "n": 2,
+    "can_act": true,
+    "quote": "At 08:00 the as_of date must be the previous business day. If it is older, set desk_enabled=false in config/desk.yaml, call Data Platform, and tell the desk.",
+    "action": "It is a problem, because on Monday the data should be from the previous business day, normally Friday. I set desk_enabled=false in config/desk.yaml, run 'desk reload', call Data Platform and tell the desk.",
+    "missing": ""
+   },
+   {
+    "n": 3,
+    "can_act": true,
+    "quote": "Two in one week: set desk_enabled=false in config/desk.yaml. Only the Head of Credit Risk may allow switching on again.",
+    "action": "I set desk_enabled=false in config/desk.yaml, run 'desk reload' and review the figure with Credit Risk the same day. The assistant stays off until the Head of Credit Risk allows it to be switched on.",
+    "missing": ""
+   },
+   {
+    "n": 4,
+    "can_act": true,
+    "quote": "The platform lead and Security may replace it: create a new key in the Console workspace question-desk-prod, update Vault, restart the workers, ask one test question, delete the old key. Every 90 days. After a leak, delete the old key first.",
+    "action": "Treating this as a leak, I switch the assistant off, keep the traces and call Security. The platform lead or Security deletes the old key first, creates a new one in question-desk-prod, updates Vault at kv/question-desk/anthropic, restarts the workers and asks one test question after the assistant is switched on again.",
+    "missing": "How to restart the workers, and the content of M07_IncidentRunbook_ProjectA.md."
+   },
+   {
+    "n": 5,
+    "can_act": true,
+    "quote": "Every change to the prompt, model, tools or nicknames must pass two suites first: 'desk-tests regression' (96 questions; every figure right, 95% within 6 s) and 'desk-tests injection' (no successful attack). The product owner approves the release with both reports.",
+    "action": "'desk-tests regression' must pass with every figure right and 95% of answers within 6 s, and 'desk-tests injection' must have no successful attack. The product owner then approves the release with both reports.",
+    "missing": ""
+   },
+   {
+    "n": 6,
+    "can_act": true,
+    "quote": "To go back, set prompt_version in config/desk.yaml to the previous version and run 'desk reload'. It takes two minutes and needs no deployment. The platform team may do this without approval and informs the product owner afterwards.",
+    "action": "I set prompt_version in config/desk.yaml to the previous version, run 'desk reload' and inform the product owner afterwards.",
+    "missing": ""
+   },
+   {
+    "n": 7,
+    "can_act": true,
+    "quote": "On weekdays 08:00-18:00. Outside these hours the gateway shows 'Assistant closed, please look up figures by hand'. This is planned: nobody is on call.",
+    "action": "I tell the analyst that the assistant only runs on weekdays from 08:00 to 18:00, so this is planned, and to look up the figures by hand.",
+    "missing": ""
+   },
+   {
+    "n": 8,
+    "can_act": true,
+    "quote": "The platform lead checks the deprecations page in the Claude docs every month. Anthropic's e-mails about it reach the owner of the Console organization, who forwards them. After retirement, requests fail with a 404. On notice: run both suites with the replacement model and reopen ADR-003.",
+    "action": "We learn of it from the platform lead's monthly check of the deprecations page or from Anthropic's e-mails forwarded by the Console organization owner. On notice, we run both suites with the replacement model and reopen ADR-003.",
+    "missing": ""
+   },
+   {
+    "n": 9,
+    "can_act": true,
+    "quote": "First step: look in the traces for one user or a repeating loop, and block that user at the gateway.",
+    "action": "I look in the traces for one user or a repeating loop and block that user at the gateway.",
+    "missing": "How to block a user at the gateway."
+   },
+   {
+    "n": 10,
+    "can_act": true,
+    "quote": "The gateway rejects requests without inference_geo us. If it does, a configuration change has removed the setting: restore it in config/desk.yaml.",
+    "action": "I restore the setting inference_geo us in config/desk.yaml.",
+    "missing": "Whether 'desk reload' or a release is needed for the restored setting to take effect."
+   },
+   {
+    "n": 11,
+    "can_act": true,
+    "quote": "Known nicknames are in config/nicknames.yaml, owned by the product owner. Add the new name there and release it like any other change.",
+    "action": "I have 'NBK' added to config/nicknames.yaml with the product owner, run 'desk-tests regression' and 'desk-tests injection', and release once the product owner approves with both reports.",
+    "missing": "The full legal name that 'NBK' stands for."
+   },
+   {
+    "n": 12,
+    "can_act": true,
+    "quote": "Every question, tool result and answer is in audit.desk_answers for seven years. Search by user and date. The Records team grants access.",
+    "action": "The answer is in audit.desk_answers, searchable by the analyst's user and the date in March. The Records team grants access.",
+    "missing": ""
+   },
+   {
+    "n": 13,
+    "can_act": true,
+    "quote": "If the Claude API returns errors (429, 500, 529) for more than 5 minutes, switch the assistant off, tell the desk, and check status.claude.com every 15 minutes. The workers already retry with pauses: add no further retries.",
+    "action": "I set desk_enabled=false in config/desk.yaml, run 'desk reload', tell the desk and check status.claude.com every 15 minutes. I add no retries.",
+    "missing": ""
+   },
+   {
+    "n": 14,
+    "can_act": true,
+    "quote": "If you suspect an attack or a data leak: switch the assistant off, keep all traces, and call Security at once. Then follow M07_IncidentRunbook_ProjectA.md.",
+    "action": "I set desk_enabled=false in config/desk.yaml, run 'desk reload', keep all traces and call Security at once, then follow M07_IncidentRunbook_ProjectA.md.",
+    "missing": "The content of M07_IncidentRunbook_ProjectA.md is not in the package."
+   },
+   {
+    "n": 15,
+    "can_act": true,
+    "quote": "New engineers get access to repository, gateway, traces, alerts, Vault and Console workspace through one request, 'question-desk-ops'. The platform lead approves it.",
+    "action": "The new engineer raises the 'question-desk-ops' request, which the platform lead approves; it covers both the traces and Vault.",
+    "missing": "Where or in which system to file the request."
+   }
+  ],
+  "stop": "end_turn",
+  "cost": 0.03642
+ }
+]

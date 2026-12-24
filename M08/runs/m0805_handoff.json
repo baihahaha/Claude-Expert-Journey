@@ -1,0 +1,1476 @@
+{
+ "cold": [
+  {
+   "model": "claude-haiku-5-5",
+   "package": "incomplete",
+   "answers": [
+    {
+     "n": 1,
+     "can_act": true,
+     "quote": "First step: compare model time and lakehouse time in the traces.",
+     "action": "Compare model time and lakehouse time in the traces. If the lakehouse is slow, call Data Platform. If the model is slow, check status.claude.com and tell the desk.",
+     "missing": ""
+    },
+    {
+     "n": 2,
+     "can_act": false,
+     "quote": "Every answer shows the as_of date of its data.",
+     "action": "I would confirm the as_of date shown on the answers and treat the data as possibly stale. I cannot say whether this is a problem or what to do next from the package.",
+     "missing": "The package gives no refresh schedule for gold.counterparty_exposure, no staleness threshold, and no instruction to contact Data Platform about old data."
+    },
+    {
+     "n": 3,
+     "can_act": true,
+     "quote": "Two in one week: set desk_enabled=false in config/desk.yaml.",
+     "action": "Set desk_enabled=false in config/desk.yaml. Review the wrong figures with Credit Risk the same day. Only the Head of Credit Risk may allow switching on again.",
+     "missing": ""
+    },
+    {
+     "n": 4,
+     "can_act": false,
+     "quote": "The API key is stored in Vault. It must never appear in code, logs or tickets.",
+     "action": "Report the exposed key to Security, who handle keys, and do not repeat the key in any ticket or log.",
+     "missing": "The package does not say who may replace the key, nor give the rotation steps or where the new key is set."
+    },
+    {
+     "n": 5,
+     "can_act": true,
+     "quote": "Every change to the prompt, the model or the tools is tested before release. The product owner approves the release.",
+     "action": "Have the sentence change tested before release, then get the product owner's approval before releasing it.",
+     "missing": "The package does not say what the test consists of or what counts as a pass."
+    },
+    {
+     "n": 6,
+     "can_act": false,
+     "quote": "If a release causes problems, the previous version is restored quickly.",
+     "action": "I would ask the product owner to approve the rollback, since they approve releases. The package does not give the restore steps.",
+     "missing": "The package does not give the procedure for restoring the previous prompt version, who performs it, or how the previous version is identified."
+    },
+    {
+     "n": 7,
+     "can_act": true,
+     "quote": "Outside these hours the gateway shows 'Assistant closed, please look up figures by hand'. This is planned: nobody is on call.",
+     "action": "Tell the analyst the assistant is closed outside 08:00-18:00 on weekdays and that they should look up figures by hand. Nobody is on call, so do nothing further tonight.",
+     "missing": ""
+    },
+    {
+     "n": 8,
+     "can_act": false,
+     "quote": "The model version is pinned to claude-haiku-5-5, so behaviour does not change without a release.",
+     "action": "I cannot say how the team would learn of a retirement, or what to do then, from the package.",
+     "missing": "The package gives no notification channel for model retirement and no migration or replacement procedure."
+    },
+    {
+     "n": 9,
+     "can_act": true,
+     "quote": "First step: look in the traces for one user or a repeating loop, and block that user at the gateway.",
+     "action": "Look in the traces for one user or a repeating loop. If you find one, block that user at the gateway.",
+     "missing": ""
+    },
+    {
+     "n": 10,
+     "can_act": true,
+     "quote": "If it does, a configuration change has removed the setting: restore it in config/desk.yaml.",
+     "action": "Restore the setting inference_geo us in config/desk.yaml, since the gateway requires it to be us.",
+     "missing": ""
+    },
+    {
+     "n": 11,
+     "can_act": true,
+     "quote": "Add the new name there and release it like any other change.",
+     "action": "Add NBK to config/nicknames.yaml and release it through the normal change process, with testing and the product owner's approval, since the product owner owns that file.",
+     "missing": "The package does not give the full legal name that NBK maps to, so the entry cannot be completed from the package alone."
+    },
+    {
+     "n": 12,
+     "can_act": true,
+     "quote": "Every question, tool result and answer is in audit.desk_answers for seven years. Search by user and date. The Records team grants access.",
+     "action": "Search audit.desk_answers by user and the March date to find the answer. Ask the Records team for access to the auditor.",
+     "missing": ""
+    }
+   ],
+   "stop": "end_turn",
+   "cost": 0.0015572000000000001
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "package": "incomplete",
+   "answers": [
+    {
+     "n": 1,
+     "can_act": true,
+     "quote": "compare model time and lakehouse time in the traces",
+     "action": "Compare model time and lakehouse time in the traces to find which part is slow. If the lakehouse is slow, call Data Platform. If the model is slow, check status.claude.com and tell the desk.",
+     "missing": ""
+    },
+    {
+     "n": 2,
+     "can_act": false,
+     "quote": "Every answer shows the as_of date of its data.",
+     "action": "I can see that the answers carry an as_of date of last Wednesday, but I cannot tell from the package whether that is a problem or what to do about it. I would not change anything yet.",
+     "missing": "The expected refresh schedule for gold.counterparty_exposure, a staleness threshold, and whether Data Platform or Credit Risk must be told."
+    },
+    {
+     "n": 3,
+     "can_act": true,
+     "quote": "Two in one week: set desk_enabled=false in config/desk.yaml. Only the Head of Credit Risk may allow switching on again.",
+     "action": "Set desk_enabled=false in config/desk.yaml. Only the Head of Credit Risk may switch it back on. Review the wrong figures with Credit Risk the same day.",
+     "missing": ""
+    },
+    {
+     "n": 4,
+     "can_act": false,
+     "quote": "The API key is stored in Vault. It must never appear in code, logs or tickets.",
+     "action": "I do not repeat the key or copy it into any ticket. I escalate to Security, who handle keys, and ask them to replace it.",
+     "missing": "The rotation procedure, who is authorised to replace the key, and how the exposed key is revoked and the Vault entry updated."
+    },
+    {
+     "n": 5,
+     "can_act": true,
+     "quote": "Every change to the prompt, the model or the tools is tested before release. The product owner approves the release.",
+     "action": "The sentence must pass testing before release, and the product owner must approve the release.",
+     "missing": "What the tests consist of and what counts as a pass."
+    },
+    {
+     "n": 6,
+     "can_act": false,
+     "quote": "If a release causes problems, the previous version is restored quickly.",
+     "action": "I cannot say how to roll back from the package. I would escalate to the platform lead and product owner.",
+     "missing": "How the previous prompt version is restored, where it is kept, and who performs the rollback."
+    },
+    {
+     "n": 7,
+     "can_act": true,
+     "quote": "On weekdays 08:00-18:00. Outside these hours the gateway shows 'Assistant closed, please look up figures by hand'. This is planned: nobody is on call.",
+     "action": "Tell the analyst the assistant is closed outside weekday hours of 08:00-18:00 as planned, nobody is on call, and they should look up figures by hand.",
+     "missing": ""
+    },
+    {
+     "n": 8,
+     "can_act": false,
+     "quote": "The model version is pinned to claude-haiku-5-5, so behaviour does not change without a release.",
+     "action": "The package does not say how the team would learn of a retirement, so I cannot give a step. I would raise it with the platform lead.",
+     "missing": "How retirement notices reach the team, the retirement date, and the migration steps to a replacement model."
+    },
+    {
+     "n": 9,
+     "can_act": true,
+     "quote": "First step: look in the traces for one user or a repeating loop, and block that user at the gateway.",
+     "action": "Look in the traces for one user or a repeating loop. If you find one, block that user at the gateway.",
+     "missing": ""
+    },
+    {
+     "n": 10,
+     "can_act": true,
+     "quote": "If it does, a configuration change has removed the setting: restore it in config/desk.yaml.",
+     "action": "Restore inference_geo us in config/desk.yaml, since the gateway rejects requests without it.",
+     "missing": ""
+    },
+    {
+     "n": 11,
+     "can_act": true,
+     "quote": "Add the new name there and release it like any other change.",
+     "action": "Add the nickname 'NBK' with its full legal name to config/nicknames.yaml, then release it like any other change. Release requires testing and product owner approval.",
+     "missing": "The exact format of entries in nicknames.yaml and the full legal name of the counterparty, which the product owner or analysts must supply."
+    },
+    {
+     "n": 12,
+     "can_act": true,
+     "quote": "Every question, tool result and answer is in audit.desk_answers for seven years. Search by user and date. The Records team grants access.",
+     "action": "Search audit.desk_answers by user and date for the March answer. Ask the Records team for access for the auditor.",
+     "missing": ""
+    }
+   ],
+   "stop": "end_turn",
+   "cost": 0.0014742
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "package": "incomplete",
+   "answers": [
+    {
+     "n": 1,
+     "can_act": true,
+     "quote": "First step: compare model time and lakehouse time in the traces.",
+     "action": "Compare model time and lakehouse time in the traces for the slow requests. If the lakehouse is slow, call Data Platform. If the model is slow, check status.claude.com and tell the desk.",
+     "missing": ""
+    },
+    {
+     "n": 2,
+     "can_act": false,
+     "quote": "Every answer shows the as_of date of its data.",
+     "action": "I would check the as_of date shown on the answers and treat the figures as possibly out of date, but the package does not say whether data from last Wednesday is a problem or what to do about it.",
+     "missing": "Expected data refresh schedule, a freshness threshold, whether Monday data is normally loaded late, and the Data Platform contact procedure for stale data."
+    },
+    {
+     "n": 3,
+     "can_act": true,
+     "quote": "Two in one week: set desk_enabled=false in config/desk.yaml. Only the Head of Credit Risk may allow switching on again.",
+     "action": "Set desk_enabled=false in config/desk.yaml to switch the desk off. Review the wrong figures with Credit Risk the same day. Do not switch the desk back on unless the Head of Credit Risk allows it.",
+     "missing": ""
+    },
+    {
+     "n": 4,
+     "can_act": false,
+     "quote": "The API key is stored in Vault. It must never appear in code, logs or tickets.",
+     "action": "I would not repeat or copy the key anywhere, and I would escalate to Security, who own keys according to the contacts list, so they can handle the exposed key.",
+     "missing": "Steps for replacing the key in Vault, who authorises the replacement, how the new key is deployed to the service, and what to do with the posted key in the chat."
+    },
+    {
+     "n": 5,
+     "can_act": false,
+     "quote": "Every change to the prompt, the model or the tools is tested before release. The product owner approves the release.",
+     "action": "I would not release the sentence change until it has been tested and the product owner has approved the release.",
+     "missing": "The test procedure and the specific pass criteria, including what counts as a pass and who runs the tests."
+    },
+    {
+     "n": 6,
+     "can_act": false,
+     "quote": "If a release causes problems, the previous version is restored quickly.",
+     "action": "I would ask for the previous version to be restored, since the package says a release causing problems is rolled back to the previous version.",
+     "missing": "How to restore the previous version, where prior versions are kept, the exact commands or steps, and who is authorised to do the rollback."
+    },
+    {
+     "n": 7,
+     "can_act": true,
+     "quote": "Outside these hours the gateway shows 'Assistant closed, please look up figures by hand'. This is planned: nobody is on call.",
+     "action": "Tell the analyst the assistant is closed outside weekday hours of 08:00-18:00, so they should look up the figures by hand. Nobody is on call tonight.",
+     "missing": ""
+    },
+    {
+     "n": 8,
+     "can_act": false,
+     "quote": "The model version is pinned to claude-haiku-5-5, so behaviour does not change without a release.",
+     "action": "I would not act on a retirement notice from the package, because it only states the model is pinned to claude-haiku-5-5.",
+     "missing": "How the team receives retirement notices, who monitors them, the timeline, and the steps for moving to a replacement model through the release process."
+    },
+    {
+     "n": 9,
+     "can_act": true,
+     "quote": "First step: look in the traces for one user or a repeating loop, and block that user at the gateway.",
+     "action": "Look in the traces for one user or a repeating loop causing the cost increase. If found, block that user at the gateway.",
+     "missing": ""
+    },
+    {
+     "n": 10,
+     "can_act": true,
+     "quote": "The gateway rejects requests without inference_geo us. If it does, a configuration change has removed the setting: restore it in config/desk.yaml.",
+     "action": "Restore the inference_geo us setting in config/desk.yaml, since a configuration change has removed it.",
+     "missing": ""
+    },
+    {
+     "n": 11,
+     "can_act": true,
+     "quote": "Known nicknames are in config/nicknames.yaml, owned by the product owner. Add the new name there and release it like any other change.",
+     "action": "Add NBK with its full legal name to config/nicknames.yaml and release it like any other change, which means it is tested and approved by the product owner before release.",
+     "missing": ""
+    },
+    {
+     "n": 12,
+     "can_act": true,
+     "quote": "Every question, tool result and answer is in audit.desk_answers for seven years. Search by user and date. The Records team grants access.",
+     "action": "Search audit.desk_answers by user and date to find the March answer, since it is within the seven-year retention. Ask the Records team to grant the auditor access.",
+     "missing": ""
+    }
+   ],
+   "stop": "end_turn",
+   "cost": 0.0015127
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "package": "complete",
+   "answers": [
+    {
+     "n": 1,
+     "can_act": true,
+     "quote": "First step: compare model time and lakehouse time in the traces.",
+     "action": "Compare model time and lakehouse time in the traces. If the lakehouse is slow, call Data Platform. If the model is slow, check status.claude.com and tell the desk.",
+     "missing": ""
+    },
+    {
+     "n": 2,
+     "can_act": true,
+     "quote": "At 08:00 the as_of date must be the previous business day. If it is older, set desk_enabled=false in config/desk.yaml, call Data Platform, and tell the desk.",
+     "action": "Yes, it is a problem. On Monday the previous business day is Friday, so Wednesday data is stale. Set desk_enabled=false in config/desk.yaml, call Data Platform, and tell the desk.",
+     "missing": ""
+    },
+    {
+     "n": 3,
+     "can_act": true,
+     "quote": "Two in one week: set desk_enabled=false in config/desk.yaml. Only the Head of Credit Risk may allow switching on again.",
+     "action": "Set desk_enabled=false in config/desk.yaml now. Do not switch it back on yourself; only the Head of Credit Risk may allow that. Review the wrong figures with Credit Risk.",
+     "missing": "The package does not say how long the same-day review takes or what happens to the desk while it is off, beyond the switch-on rule."
+    },
+    {
+     "n": 4,
+     "can_act": true,
+     "quote": "The platform lead and Security may replace it: create a new key in the Console workspace question-desk-prod, update Vault, restart the workers, ask one test question, delete the old key. ... After a leak, delete the old key first.",
+     "action": "Only the platform lead or Security may replace it. After a leak, delete the old key first, then create a new key in Console workspace question-desk-prod, update Vault at kv/question-desk/anthropic, restart the workers, and ask one test question.",
+     "missing": "The package does not say whether the service should stay down during the gap after deletion, or how the leak should be reported to Security."
+    },
+    {
+     "n": 5,
+     "can_act": true,
+     "quote": "The product owner approves the release with both reports.",
+     "action": "Both 'desk-tests regression' (96 questions; every figure right, 95% within 6 s) and 'desk-tests injection' (no successful attack) must pass. The product owner then approves the release with both reports.",
+     "missing": ""
+    },
+    {
+     "n": 6,
+     "can_act": true,
+     "quote": "To go back, set prompt_version in config/desk.yaml to the previous version and run 'desk reload'. It takes two minutes and needs no deployment. The platform team may do this without approval and informs the product owner afterwards.",
+     "action": "Set prompt_version in config/desk.yaml to the previous version, run 'desk reload', and inform the product owner afterwards.",
+     "missing": "The package does not name the previous version identifier; you need to read it from the config history."
+    },
+    {
+     "n": 7,
+     "can_act": true,
+     "quote": "On weekdays 08:00-18:00. Outside these hours the gateway shows 'Assistant closed, please look up figures by hand'. This is planned: nobody is on call.",
+     "action": "Tell the analyst that the assistant is closed outside weekday hours 08:00-18:00, that this is planned, and that they should look up figures by hand. Nobody is on call.",
+     "missing": ""
+    },
+    {
+     "n": 8,
+     "can_act": true,
+     "quote": "The platform lead checks the deprecations page in the Claude docs every month. Anthropic's e-mails about it reach the owner of the Console organization, who forwards them. ... On notice: run both suites with the replacement model and reopen ADR-003.",
+     "action": "The platform lead checks the Claude deprecations page monthly, and the Console organization owner forwards Anthropic e-mails. On notice of retirement, run both suites with the replacement model and reopen ADR-003. Haiku 5.5 is not retired before 2027-10-07.",
+     "missing": "The package does not name the Console organization owner, so you cannot confirm who forwards the e-mails."
+    },
+    {
+     "n": 9,
+     "can_act": true,
+     "quote": "First step: look in the traces for one user or a repeating loop, and block that user at the gateway.",
+     "action": "Look in the traces for one user or a repeating loop. If you find one, block that user at the gateway.",
+     "missing": ""
+    },
+    {
+     "n": 10,
+     "can_act": true,
+     "quote": "The gateway rejects requests without inference_geo us. If it does, a configuration change has removed the setting: restore it in config/desk.yaml.",
+     "action": "Restore inference_geo set to us in config/desk.yaml. This is the Claude API setting for the question-desk-prod workspace.",
+     "missing": "The package does not say whether a restart or reload is needed after restoring the setting."
+    },
+    {
+     "n": 11,
+     "can_act": true,
+     "quote": "Known nicknames are in config/nicknames.yaml, owned by the product owner. Add the new name there and release it like any other change.",
+     "action": "Add 'NBK' and its full legal name to config/nicknames.yaml, then release it like any other change, which requires both test suites to pass and product owner approval. Confirm the full legal name with the product owner or analysts.",
+     "missing": "The package does not give the full legal name for NBK."
+    },
+    {
+     "n": 12,
+     "can_act": true,
+     "quote": "Every question, tool result and answer is in audit.desk_answers for seven years. Search by user and date. The Records team grants access.",
+     "action": "Search audit.desk_answers by user and date for the March answer, then ask the Records team for access for the auditor.",
+     "missing": "The package does not say which user the answer belongs to, which is needed for the search."
+    }
+   ],
+   "stop": "end_turn",
+   "cost": 0.0018548
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "package": "complete",
+   "answers": [
+    {
+     "n": 1,
+     "can_act": true,
+     "quote": "First step: compare model time and lakehouse time in the traces.",
+     "action": "Compare model time and lakehouse time in the traces. If the lakehouse is slow, call Data Platform. If the model is slow, check status.claude.com and tell the desk.",
+     "missing": ""
+    },
+    {
+     "n": 2,
+     "can_act": true,
+     "quote": "At 08:00 the as_of date must be the previous business day. If it is older, set desk_enabled=false in config/desk.yaml, call Data Platform, and tell the desk.",
+     "action": "Yes, it is a problem. Monday's previous business day is Friday, so Wednesday data is stale. Set desk_enabled=false in config/desk.yaml, call Data Platform, and tell the desk.",
+     "missing": ""
+    },
+    {
+     "n": 3,
+     "can_act": true,
+     "quote": "Two in one week: set desk_enabled=false in config/desk.yaml. Only the Head of Credit Risk may allow switching on again.",
+     "action": "Set desk_enabled=false in config/desk.yaml now. Leave it off until the Head of Credit Risk allows switching it on again.",
+     "missing": ""
+    },
+    {
+     "n": 4,
+     "can_act": true,
+     "quote": "The platform lead and Security may replace it: create a new key in the Console workspace question-desk-prod, update Vault, restart the workers, ask one test question, delete the old key. Every 90 days. After a leak, delete the old key first.",
+     "action": "Only the platform lead or Security may do this, so I escalate to one of them. After a leak, they delete the old key first, then create a new key in the Console workspace question-desk-prod, update kv/question-desk/anthropic in Vault, restart the workers, and ask one test question.",
+     "missing": "The package does not say how a leaked key in a chat is reported or who to notify beyond the platform lead and Security."
+    },
+    {
+     "n": 5,
+     "can_act": true,
+     "quote": "The product owner approves the release with both reports.",
+     "action": "Run 'desk-tests regression' (96 questions; every figure right, 95% within 6 s) and 'desk-tests injection' (no successful attack). Only if both pass, the product owner approves the release with both reports.",
+     "missing": ""
+    },
+    {
+     "n": 6,
+     "can_act": true,
+     "quote": "To go back, set prompt_version in config/desk.yaml to the previous version and run 'desk reload'. It takes two minutes and needs no deployment. The platform team may do this without approval and informs the product owner afterwards.",
+     "action": "Set prompt_version in config/desk.yaml to the previous version, run 'desk reload', and then inform the product owner.",
+     "missing": "The package does not give the identifier of the previous prompt version; I would need to look it up in the config history."
+    },
+    {
+     "n": 7,
+     "can_act": true,
+     "quote": "Outside these hours the gateway shows 'Assistant closed, please look up figures by hand'. This is planned: nobody is on call.",
+     "action": "Tell the analyst the assistant is closed outside 08:00-18:00 on weekdays, that the gateway shows this planned closure, and that they should look up figures by hand. Nobody is on call.",
+     "missing": ""
+    },
+    {
+     "n": 8,
+     "can_act": true,
+     "quote": "Anthropic's e-mails about it reach the owner of the Console organization, who forwards them. ... On notice: run both suites with the replacement model and reopen ADR-003.",
+     "action": "The platform lead checks the Claude deprecations page monthly, and the Console organization owner forwards Anthropic's retirement e-mails. On notice, run both suites with the replacement model and reopen ADR-003. Haiku 5.5 is not retired before 2027-10-07.",
+     "missing": "The package does not name the replacement model or say how to point the service at it."
+    },
+    {
+     "n": 9,
+     "can_act": true,
+     "quote": "First step: look in the traces for one user or a repeating loop, and block that user at the gateway.",
+     "action": "Look in the traces for one user or a repeating loop. If you find one, block that user at the gateway.",
+     "missing": ""
+    },
+    {
+     "n": 10,
+     "can_act": true,
+     "quote": "The gateway rejects requests without inference_geo us. If it does, a configuration change has removed the setting: restore it in config/desk.yaml.",
+     "action": "Restore the inference_geo setting to us in config/desk.yaml.",
+     "missing": "The package does not say whether this config change needs a reload or restart, or whether it must pass the test suites."
+    },
+    {
+     "n": 11,
+     "can_act": true,
+     "quote": "Add the new name there and release it like any other change.",
+     "action": "Add NBK with its full legal name to config/nicknames.yaml. Then release it like any other change: both suites must pass, and the product owner approves the release with both reports.",
+     "missing": "The full legal name of the counterparty behind NBK, which I need to add the entry."
+    },
+    {
+     "n": 12,
+     "can_act": true,
+     "quote": "Every question, tool result and answer is in audit.desk_answers for seven years. Search by user and date. The Records team grants access.",
+     "action": "Ask the Records team for access to audit.desk_answers. Then search by the analyst's user and by the March date to find and provide the answer.",
+     "missing": "The analyst's user identifier and the exact March date, which the search needs."
+    }
+   ],
+   "stop": "end_turn",
+   "cost": 0.0018997999999999999
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "package": "complete",
+   "answers": [
+    {
+     "n": 1,
+     "can_act": true,
+     "quote": "First step: compare model time and lakehouse time in the traces.",
+     "action": "Compare model time and lakehouse time in the traces for the slow requests. If the lakehouse is slow, call Data Platform. If the model is slow, check status.claude.com and tell the desk.",
+     "missing": ""
+    },
+    {
+     "n": 2,
+     "can_act": true,
+     "quote": "At 08:00 the as_of date must be the previous business day. If it is older, set desk_enabled=false in config/desk.yaml, call Data Platform, and tell the desk.",
+     "action": "This is a problem. On Monday the previous business day is Friday, so Wednesday data is too old. Set desk_enabled=false in config/desk.yaml, call Data Platform, and tell the desk.",
+     "missing": ""
+    },
+    {
+     "n": 3,
+     "can_act": true,
+     "quote": "Two in one week: set desk_enabled=false in config/desk.yaml. Only the Head of Credit Risk may allow switching on again.",
+     "action": "Set desk_enabled=false in config/desk.yaml now. Do not switch it back on; only the Head of Credit Risk may allow that.",
+     "missing": ""
+    },
+    {
+     "n": 4,
+     "can_act": true,
+     "quote": "The platform lead and Security may replace it: create a new key in the Console workspace question-desk-prod, update Vault, restart the workers, ask one test question, delete the old key. ... After a leak, delete the old key first.",
+     "action": "If I am not the platform lead or Security, I escalate to them and do not replace the key myself. If I am one of them, after a leak I delete the old key first, then create a new key in the Console workspace question-desk-prod, update Vault at kv/question-desk/anthropic, restart the workers, and ask one test question.",
+     "missing": "The package does not say how to delete the old key in the Console or whether the leaked key must be reported to anyone beyond Security."
+    },
+    {
+     "n": 5,
+     "can_act": true,
+     "quote": "Every change to the prompt, model, tools or nicknames must pass two suites first: 'desk-tests regression' (96 questions; every figure right, 95% within 6 s) and 'desk-tests injection' (no successful attack). The product owner approves the release with both reports.",
+     "action": "Run 'desk-tests regression' and 'desk-tests injection' on the changed sentence. Both must pass: every figure right, 95% within 6 s, and no successful attack. Then get the product owner's approval with both reports before release.",
+     "missing": ""
+    },
+    {
+     "n": 6,
+     "can_act": true,
+     "quote": "To go back, set prompt_version in config/desk.yaml to the previous version and run 'desk reload'. It takes two minutes and needs no deployment. The platform team may do this without approval and informs the product owner afterwards.",
+     "action": "Set prompt_version in config/desk.yaml to the previous version, run 'desk reload', and inform the product owner afterwards.",
+     "missing": ""
+    },
+    {
+     "n": 7,
+     "can_act": true,
+     "quote": "On weekdays 08:00-18:00. Outside these hours the gateway shows 'Assistant closed, please look up figures by hand'. This is planned: nobody is on call.",
+     "action": "Tell the analyst that the assistant is closed outside weekdays 08:00-18:00 as planned, so they must look up figures by hand. Nobody is on call, so there is no fix until the next weekday opening.",
+     "missing": ""
+    },
+    {
+     "n": 8,
+     "can_act": true,
+     "quote": "The platform lead checks the deprecations page in the Claude docs every month. Anthropic's e-mails about it reach the owner of the Console organization, who forwards them. ... On notice: run both suites with the replacement model and reopen ADR-003.",
+     "action": "The team learns through the platform lead's monthly check of the Claude deprecations page and through the forwarded Anthropic e-mails. On notice, I run both suites with the replacement model and reopen ADR-003. Haiku 5.5 is not retired before 2027-10-07.",
+     "missing": "The package does not say how to switch the model in config, what the replacement model is, or who approves the switch."
+    },
+    {
+     "n": 9,
+     "can_act": true,
+     "quote": "First step: look in the traces for one user or a repeating loop, and block that user at the gateway.",
+     "action": "Look in the traces for one user or a repeating loop. If one user or loop is causing it, block that user at the gateway.",
+     "missing": ""
+    },
+    {
+     "n": 10,
+     "can_act": true,
+     "quote": "The gateway rejects requests without inference_geo us. If it does, a configuration change has removed the setting: restore it in config/desk.yaml.",
+     "action": "Restore the inference_geo setting with value us in config/desk.yaml, since a configuration change removed it.",
+     "missing": "The package does not give the exact key syntax for the setting in config/desk.yaml."
+    },
+    {
+     "n": 11,
+     "can_act": true,
+     "quote": "Known nicknames are in config/nicknames.yaml, owned by the product owner. Add the new name there and release it like any other change.",
+     "action": "Add the nickname NBK with its full legal name to config/nicknames.yaml. Release it like any other change: both suites must pass, and the product owner approves with both reports.",
+     "missing": "The package does not give the full legal name for NBK or the exact format of the nicknames entry."
+    },
+    {
+     "n": 12,
+     "can_act": true,
+     "quote": "Every question, tool result and answer is in audit.desk_answers for seven years. Search by user and date. The Records team grants access.",
+     "action": "Search audit.desk_answers by user and March date to find the answer. Ask the Records team to grant access.",
+     "missing": "The package does not give the user name or the exact March date."
+    }
+   ],
+   "stop": "end_turn",
+   "cost": 0.0019023
+  },
+  {
+   "model": "claude-sonnet-5-6",
+   "package": "incomplete",
+   "answers": [
+    {
+     "n": 1,
+     "can_act": true,
+     "quote": "First step: compare model time and lakehouse time in the traces. If the lakehouse is slow, call Data Platform. If the model is slow, check status.claude.com and tell the desk.",
+     "action": "I compare model time and lakehouse time in the traces. If the lakehouse is slow I call Data Platform; if the model is slow I check status.claude.com and tell the desk.",
+     "missing": ""
+    },
+    {
+     "n": 2,
+     "can_act": false,
+     "quote": "Lakehouse table gold.counterparty_exposure, owned by Data Platform. Every answer shows the as_of date of its data.",
+     "action": "I can't tell from the package whether last Wednesday's data is a fault. Data Platform is listed as the owner of the table, but no step for old data is given.",
+     "missing": "How often the table is refreshed, how old the as_of date may be, and what to do and whom to tell when data is stale."
+    },
+    {
+     "n": 3,
+     "can_act": true,
+     "quote": "Two in one week: set desk_enabled=false in config/desk.yaml. Only the Head of Credit Risk may allow switching on again.",
+     "action": "I set desk_enabled=false in config/desk.yaml. It stays off until the Head of Credit Risk allows it to be switched on again.",
+     "missing": "How a change to config/desk.yaml is applied to the running service."
+    },
+    {
+     "n": 4,
+     "can_act": false,
+     "quote": "The API key is stored in Vault. It must never appear in code, logs or tickets.",
+     "action": "Security is the listed contact for keys and attacks, but the package gives no replacement procedure.",
+     "missing": "Who may replace the key, how to revoke the old one and create a new one, how to update Vault and the service, and what to do about the chat message."
+    },
+    {
+     "n": 5,
+     "can_act": false,
+     "quote": "Every change to the prompt, the model or the tools is tested before release. The product owner approves the release.",
+     "action": "I know the change must be tested and approved by the product owner, but I can't say what it must pass.",
+     "missing": "Which tests to run, where they are, the pass criteria and the release steps."
+    },
+    {
+     "n": 6,
+     "can_act": false,
+     "quote": "If a release causes problems, the previous version is restored quickly.",
+     "action": "I know the previous version should be restored, but the package does not say how.",
+     "missing": "The rollback steps or command, where previous versions are kept, who may do it and how to verify it."
+    },
+    {
+     "n": 7,
+     "can_act": true,
+     "quote": "On weekdays 08:00-18:00. Outside these hours the gateway shows 'Assistant closed, please look up figures by hand'. This is planned: nobody is on call.",
+     "action": "I tell the analyst the assistant is closed outside weekdays 08:00-18:00, that this is planned, and to look up figures by hand.",
+     "missing": ""
+    },
+    {
+     "n": 8,
+     "can_act": false,
+     "quote": "The model version is pinned to claude-haiku-5-5, so behaviour does not change without a release.",
+     "action": "The package does not say how we learn of a model retirement or what to do then.",
+     "missing": "Who watches for retirement notices, where they arrive, who owns the model migration and what its steps are."
+    },
+    {
+     "n": 9,
+     "can_act": true,
+     "quote": "First step: look in the traces for one user or a repeating loop, and block that user at the gateway.",
+     "action": "I look in the traces for a single user or a repeating loop causing the cost, and block that user at the gateway.",
+     "missing": "How to block a user at the gateway, and what to do if no single user or loop explains the cost."
+    },
+    {
+     "n": 10,
+     "can_act": true,
+     "quote": "If it does, a configuration change has removed the setting: restore it in config/desk.yaml.",
+     "action": "I restore the inference_geo us setting in config/desk.yaml.",
+     "missing": "The exact syntax of the setting and how the configuration change is applied."
+    },
+    {
+     "n": 11,
+     "can_act": true,
+     "quote": "Known nicknames are in config/nicknames.yaml, owned by the product owner. Add the new name there and release it like any other change.",
+     "action": "I add 'NBK' to config/nicknames.yaml, have it tested, and release it with the product owner's approval.",
+     "missing": "The full legal name that 'NBK' stands for, the file's entry format, and the test and release steps."
+    },
+    {
+     "n": 12,
+     "can_act": true,
+     "quote": "Every question, tool result and answer is in audit.desk_answers for seven years. Search by user and date. The Records team grants access.",
+     "action": "The answer is in audit.desk_answers. I ask the Records team for access and search by the analyst's user and the date in March.",
+     "missing": ""
+    }
+   ],
+   "stop": "end_turn",
+   "cost": 0.024562
+  },
+  {
+   "model": "claude-sonnet-5-6",
+   "package": "incomplete",
+   "answers": [
+    {
+     "n": 1,
+     "can_act": true,
+     "quote": "First step: compare model time and lakehouse time in the traces. If the lakehouse is slow, call Data Platform. If the model is slow, check status.claude.com and tell the desk.",
+     "action": "I compare model time and lakehouse time in the traces. If the lakehouse is slow I call Data Platform; if the model is slow I check status.claude.com and tell the desk.",
+     "missing": ""
+    },
+    {
+     "n": 2,
+     "can_act": false,
+     "quote": "",
+     "action": "I cannot tell from the package whether Wednesday's data on Monday morning is a fault. The table is owned by Data Platform, so they are the contact to ask.",
+     "missing": "The expected refresh schedule and maximum age of gold.counterparty_exposure, and the steps to take when the data is stale, including whether to warn users or disable the assistant."
+    },
+    {
+     "n": 3,
+     "can_act": true,
+     "quote": "Two in one week: set desk_enabled=false in config/desk.yaml. Only the Head of Credit Risk may allow switching on again.",
+     "action": "I set desk_enabled=false in config/desk.yaml and review the wrong figure with Credit Risk the same day. It stays off until the Head of Credit Risk allows switching it on again.",
+     "missing": "How a change to config/desk.yaml is deployed, and whether it needs testing or approval first."
+    },
+    {
+     "n": 4,
+     "can_act": false,
+     "quote": "",
+     "action": "I contact Security, which is listed for keys. The package gives no replacement procedure.",
+     "missing": "Who may revoke and issue the API key, the steps to rotate it and update it in Vault, how the service picks up the new key, and what to do about the chat message."
+    },
+    {
+     "n": 5,
+     "can_act": false,
+     "quote": "Every change to the prompt, the model or the tools is tested before release. The product owner approves the release.",
+     "action": "I make sure the change is tested and get the product owner's approval, but I cannot say what the test must show.",
+     "missing": "Which tests or evaluation set to run, how to run them, the pass criteria, and the release steps."
+    },
+    {
+     "n": 6,
+     "can_act": false,
+     "quote": "If a release causes problems, the previous version is restored quickly.",
+     "action": "I tell the product owner, who is responsible for the prompt and releases. The package does not say how to restore the previous version.",
+     "missing": "The rollback procedure: where previous prompt versions are kept, the command or steps to restore one, and who may do it."
+    },
+    {
+     "n": 7,
+     "can_act": true,
+     "quote": "On weekdays 08:00-18:00. Outside these hours the gateway shows 'Assistant closed, please look up figures by hand'. This is planned: nobody is on call.",
+     "action": "I tell the analyst that the assistant is closed outside weekdays 08:00-18:00, that this is planned, and to look up figures by hand.",
+     "missing": ""
+    },
+    {
+     "n": 8,
+     "can_act": false,
+     "quote": "",
+     "action": "I cannot say how we would learn of a retirement or what to do then. The package only says the model is pinned to claude-haiku-5-5.",
+     "missing": "Who watches for model retirement notices, where they arrive, and the steps and deadline for choosing, testing and releasing a replacement model."
+    },
+    {
+     "n": 9,
+     "can_act": true,
+     "quote": "First step: look in the traces for one user or a repeating loop, and block that user at the gateway.",
+     "action": "I look in the traces for one user or a repeating loop and block that user at the gateway.",
+     "missing": "How to block a user at the gateway."
+    },
+    {
+     "n": 10,
+     "can_act": true,
+     "quote": "The gateway rejects requests without inference_geo us. If it does, a configuration change has removed the setting: restore it in config/desk.yaml.",
+     "action": "I restore the inference_geo us setting in config/desk.yaml.",
+     "missing": ""
+    },
+    {
+     "n": 11,
+     "can_act": true,
+     "quote": "Known nicknames are in config/nicknames.yaml, owned by the product owner. Add the new name there and release it like any other change.",
+     "action": "I add 'NBK' to config/nicknames.yaml with the product owner, then release it like any other change: tested first and approved by the product owner.",
+     "missing": "The full legal name that 'NBK' stands for, and the entry format and release steps."
+    },
+    {
+     "n": 12,
+     "can_act": true,
+     "quote": "Every question, tool result and answer is in audit.desk_answers for seven years. Search by user and date. The Records team grants access.",
+     "action": "I ask the Records team to grant access, then search audit.desk_answers by the analyst's user and the date in March.",
+     "missing": ""
+    }
+   ],
+   "stop": "end_turn",
+   "cost": 0.023762000000000002
+  },
+  {
+   "model": "claude-sonnet-5-6",
+   "package": "incomplete",
+   "answers": [
+    {
+     "n": 1,
+     "can_act": true,
+     "quote": "First step: compare model time and lakehouse time in the traces. If the lakehouse is slow, call Data Platform. If the model is slow, check status.claude.com and tell the desk.",
+     "action": "I compare model time and lakehouse time in the traces. If the lakehouse is slow I call Data Platform; if the model is slow I check status.claude.com and tell the desk.",
+     "missing": ""
+    },
+    {
+     "n": 2,
+     "can_act": false,
+     "quote": "",
+     "action": "The package does not let me judge whether data from last Wednesday is stale. I can ask Data Platform, who own gold.counterparty_exposure.",
+     "missing": "How often the table is refreshed, what as_of age is acceptable, and the steps to take when data is stale."
+    },
+    {
+     "n": 3,
+     "can_act": true,
+     "quote": "Two in one week: set desk_enabled=false in config/desk.yaml. Only the Head of Credit Risk may allow switching on again.",
+     "action": "I set desk_enabled=false in config/desk.yaml. It stays off until the Head of Credit Risk allows switching it on again.",
+     "missing": "How a change to config/desk.yaml is deployed and takes effect."
+    },
+    {
+     "n": 4,
+     "can_act": false,
+     "quote": "",
+     "action": "I can contact Security, listed for keys and attacks, but the package gives no replacement procedure.",
+     "missing": "Who may replace the key, and the steps to revoke it, issue a new one, store it in Vault, roll it out and remove it from the chat."
+    },
+    {
+     "n": 5,
+     "can_act": false,
+     "quote": "Every change to the prompt, the model or the tools is tested before release. The product owner approves the release.",
+     "action": "I know the change must be tested and the product owner must approve the release, but I cannot say what test it must pass.",
+     "missing": "Which tests to run, how to run them and the pass criteria."
+    },
+    {
+     "n": 6,
+     "can_act": false,
+     "quote": "If a release causes problems, the previous version is restored quickly.",
+     "action": "I know the previous version should be restored, but the package does not say how. I can contact the product owner, who is listed for prompt and releases.",
+     "missing": "The rollback steps, where previous prompt versions are kept and who may perform the rollback."
+    },
+    {
+     "n": 7,
+     "can_act": true,
+     "quote": "On weekdays 08:00-18:00. Outside these hours the gateway shows 'Assistant closed, please look up figures by hand'. This is planned: nobody is on call.",
+     "action": "I tell the analyst that the assistant is closed as planned outside weekdays 08:00-18:00, and to look up the figures by hand.",
+     "missing": ""
+    },
+    {
+     "n": 8,
+     "can_act": false,
+     "quote": "",
+     "action": "The package only says the model version is pinned. It does not say how retirement is announced or handled.",
+     "missing": "Where retirement notices arrive, who watches for them, and the steps to choose, test and release a replacement model."
+    },
+    {
+     "n": 9,
+     "can_act": true,
+     "quote": "First step: look in the traces for one user or a repeating loop, and block that user at the gateway.",
+     "action": "I look in the traces for one user or a repeating loop, and block that user at the gateway.",
+     "missing": "How to block a user at the gateway."
+    },
+    {
+     "n": 10,
+     "can_act": true,
+     "quote": "The gateway rejects requests without inference_geo us. If it does, a configuration change has removed the setting: restore it in config/desk.yaml.",
+     "action": "I restore the inference_geo us setting in config/desk.yaml.",
+     "missing": ""
+    },
+    {
+     "n": 11,
+     "can_act": true,
+     "quote": "Known nicknames are in config/nicknames.yaml, owned by the product owner. Add the new name there and release it like any other change.",
+     "action": "I add 'NBK' to config/nicknames.yaml with the product owner, test it, and release it once the product owner approves.",
+     "missing": "The full legal name that 'NBK' stands for, the file's entry format and how to test the change."
+    },
+    {
+     "n": 12,
+     "can_act": true,
+     "quote": "Every question, tool result and answer is in audit.desk_answers for seven years. Search by user and date. The Records team grants access.",
+     "action": "The answer is in audit.desk_answers; I search by the analyst's user and the March date. Access is granted by the Records team.",
+     "missing": ""
+    }
+   ],
+   "stop": "end_turn",
+   "cost": 0.022292
+  },
+  {
+   "model": "claude-sonnet-5-6",
+   "package": "complete",
+   "answers": [
+    {
+     "n": 1,
+     "can_act": true,
+     "quote": "First step: compare model time and lakehouse time in the traces. If the lakehouse is slow, call Data Platform. If the model is slow, check status.claude.com and tell the desk.",
+     "action": "I compare model time and lakehouse time in the traces. If the lakehouse is slow I call Data Platform; if the model is slow I check status.claude.com and tell the desk.",
+     "missing": ""
+    },
+    {
+     "n": 2,
+     "can_act": true,
+     "quote": "At 08:00 the as_of date must be the previous business day. If it is older, set desk_enabled=false in config/desk.yaml, call Data Platform, and tell the desk.",
+     "action": "It is a problem: on Monday the data should be from the previous business day, and last Wednesday is older. I set desk_enabled=false in config/desk.yaml, call Data Platform and tell the desk.",
+     "missing": "The package does not say whether the desk_enabled change needs 'desk reload' or another step to take effect."
+    },
+    {
+     "n": 3,
+     "can_act": true,
+     "quote": "One wrong figure: review it with Credit Risk the same day. Two in one week: set desk_enabled=false in config/desk.yaml. Only the Head of Credit Risk may allow switching on again.",
+     "action": "I set desk_enabled=false in config/desk.yaml and review the wrong figure with Credit Risk the same day. The assistant stays off until the Head of Credit Risk allows switching it on.",
+     "missing": "The package does not say whether the desk_enabled change needs 'desk reload' or another step to take effect."
+    },
+    {
+     "n": 4,
+     "can_act": true,
+     "quote": "The platform lead and Security may replace it: create a new key in the Console workspace question-desk-prod, update Vault, restart the workers, ask one test question, delete the old key. Every 90 days. After a leak, delete the old key first.",
+     "action": "Only the platform lead or Security may do it: delete the old key first, create a new key in question-desk-prod, update Vault at kv/question-desk/anthropic, restart the workers and ask one test question.",
+     "missing": "How to restart the workers."
+    },
+    {
+     "n": 5,
+     "can_act": true,
+     "quote": "Every change to the prompt, model, tools or nicknames must pass two suites first: 'desk-tests regression' (96 questions; every figure right, 95% within 6 s) and 'desk-tests injection' (no successful attack). The product owner approves the release with both reports.",
+     "action": "Before release, 'desk-tests regression' must pass with every one of the 96 questions' figures right and 95% within 6 s, and 'desk-tests injection' with no successful attack. The product owner then approves the release with both reports.",
+     "missing": ""
+    },
+    {
+     "n": 6,
+     "can_act": true,
+     "quote": "To go back, set prompt_version in config/desk.yaml to the previous version and run 'desk reload'. It takes two minutes and needs no deployment. The platform team may do this without approval and informs the product owner afterwards.",
+     "action": "I set prompt_version in config/desk.yaml to the previous version, run 'desk reload' and inform the product owner afterwards.",
+     "missing": ""
+    },
+    {
+     "n": 7,
+     "can_act": true,
+     "quote": "On weekdays 08:00-18:00. Outside these hours the gateway shows 'Assistant closed, please look up figures by hand'. This is planned: nobody is on call.",
+     "action": "I tell the analyst that the assistant is closed outside weekdays 08:00-18:00, that this is planned, and to look up figures by hand.",
+     "missing": ""
+    },
+    {
+     "n": 8,
+     "can_act": true,
+     "quote": "The platform lead checks the deprecations page in the Claude docs every month. Anthropic's e-mails about it reach the owner of the Console organization, who forwards them. After retirement, requests fail with a 404. On notice: run both suites with the replacement model and reopen ADR-003.",
+     "action": "We learn of it from the platform lead's monthly check of the deprecations page and from Anthropic's e-mails forwarded by the Console organization owner. On notice, we run both suites with the replacement model and reopen ADR-003.",
+     "missing": ""
+    },
+    {
+     "n": 9,
+     "can_act": true,
+     "quote": "First step: look in the traces for one user or a repeating loop, and block that user at the gateway.",
+     "action": "I look in the traces for one user or a repeating loop and block that user at the gateway.",
+     "missing": "How to block a user at the gateway."
+    },
+    {
+     "n": 10,
+     "can_act": true,
+     "quote": "The gateway rejects requests without inference_geo us. If it does, a configuration change has removed the setting: restore it in config/desk.yaml.",
+     "action": "I restore the inference_geo us setting in config/desk.yaml.",
+     "missing": "The package does not say whether 'desk reload' or a deployment is needed for the restored setting to take effect."
+    },
+    {
+     "n": 11,
+     "can_act": true,
+     "quote": "Known nicknames are in config/nicknames.yaml, owned by the product owner. Add the new name there and release it like any other change.",
+     "action": "I have 'NBK' added to config/nicknames.yaml with the product owner, run 'desk-tests regression' and 'desk-tests injection', and release it once the product owner approves with both reports.",
+     "missing": "The full legal name that 'NBK' stands for."
+    },
+    {
+     "n": 12,
+     "can_act": true,
+     "quote": "Every question, tool result and answer is in audit.desk_answers for seven years. Search by user and date. The Records team grants access.",
+     "action": "The answer is in audit.desk_answers, searched by the analyst's user and the date in March. Access is granted by the Records team.",
+     "missing": ""
+    }
+   ],
+   "stop": "end_turn",
+   "cost": 0.028754
+  },
+  {
+   "model": "claude-sonnet-5-6",
+   "package": "complete",
+   "answers": [
+    {
+     "n": 1,
+     "can_act": true,
+     "quote": "First step: compare model time and lakehouse time in the traces. If the lakehouse is slow, call Data Platform. If the model is slow, check status.claude.com and tell the desk.",
+     "action": "I compare model time and lakehouse time in the traces. If the lakehouse is slow I call Data Platform; if the model is slow I check status.claude.com and tell the desk.",
+     "missing": ""
+    },
+    {
+     "n": 2,
+     "can_act": true,
+     "quote": "At 08:00 the as_of date must be the previous business day. If it is older, set desk_enabled=false in config/desk.yaml, call Data Platform, and tell the desk.",
+     "action": "It is a problem if last Friday was a business day, since Wednesday data is then too old. I set desk_enabled=false in config/desk.yaml, call Data Platform and tell the desk.",
+     "missing": "How a desk_enabled change is applied (whether it needs 'desk reload' or a release)."
+    },
+    {
+     "n": 3,
+     "can_act": true,
+     "quote": "One wrong figure: review it with Credit Risk the same day. Two in one week: set desk_enabled=false in config/desk.yaml. Only the Head of Credit Risk may allow switching on again.",
+     "action": "I set desk_enabled=false in config/desk.yaml and review the wrong figure with Credit Risk the same day. The assistant stays off until the Head of Credit Risk allows it to be switched on.",
+     "missing": "How a desk_enabled change is applied."
+    },
+    {
+     "n": 4,
+     "can_act": true,
+     "quote": "The platform lead and Security may replace it: create a new key in the Console workspace question-desk-prod, update Vault, restart the workers, ask one test question, delete the old key. Every 90 days. After a leak, delete the old key first.",
+     "action": "Only the platform lead or Security may replace it, so unless I hold one of those roles I alert them at once. The steps are: delete the old key first, create a new key in question-desk-prod, update Vault at kv/question-desk/anthropic, restart the workers and ask one test question.",
+     "missing": "How to restart the workers."
+    },
+    {
+     "n": 5,
+     "can_act": true,
+     "quote": "Every change to the prompt, model, tools or nicknames must pass two suites first: 'desk-tests regression' (96 questions; every figure right, 95% within 6 s) and 'desk-tests injection' (no successful attack). The product owner approves the release with both reports.",
+     "action": "Before release, 'desk-tests regression' must pass with every figure right and 95% of answers within 6 s, and 'desk-tests injection' must show no successful attack. The product owner then approves the release with both reports.",
+     "missing": "How to run the suites and carry out the release."
+    },
+    {
+     "n": 6,
+     "can_act": true,
+     "quote": "To go back, set prompt_version in config/desk.yaml to the previous version and run 'desk reload'. It takes two minutes and needs no deployment. The platform team may do this without approval and informs the product owner afterwards.",
+     "action": "I set prompt_version in config/desk.yaml to the previous version, run 'desk reload', and inform the product owner afterwards.",
+     "missing": ""
+    },
+    {
+     "n": 7,
+     "can_act": true,
+     "quote": "On weekdays 08:00-18:00. Outside these hours the gateway shows 'Assistant closed, please look up figures by hand'. This is planned: nobody is on call.",
+     "action": "I tell the analyst the assistant is closed outside weekdays 08:00-18:00, that this is planned, and to look up figures by hand.",
+     "missing": ""
+    },
+    {
+     "n": 8,
+     "can_act": true,
+     "quote": "The platform lead checks the deprecations page in the Claude docs every month. Anthropic's e-mails about it reach the owner of the Console organization, who forwards them. After retirement, requests fail with a 404. On notice: run both suites with the replacement model and reopen ADR-003.",
+     "action": "We learn of it from the platform lead's monthly check of the deprecations page or from Anthropic's e-mails forwarded by the Console organization owner. On notice we run both suites with the replacement model and reopen ADR-003.",
+     "missing": ""
+    },
+    {
+     "n": 9,
+     "can_act": true,
+     "quote": "First step: look in the traces for one user or a repeating loop, and block that user at the gateway.",
+     "action": "I look in the traces for one user or a repeating loop behind the cost, and block that user at the gateway.",
+     "missing": "How to block a user at the gateway."
+    },
+    {
+     "n": 10,
+     "can_act": true,
+     "quote": "The gateway rejects requests without inference_geo us. If it does, a configuration change has removed the setting: restore it in config/desk.yaml.",
+     "action": "I restore inference_geo us in config/desk.yaml.",
+     "missing": "How the restored setting is applied (whether it needs 'desk reload' or a release)."
+    },
+    {
+     "n": 11,
+     "can_act": true,
+     "quote": "Known nicknames are in config/nicknames.yaml, owned by the product owner. Add the new name there and release it like any other change.",
+     "action": "I have 'NBK' added to config/nicknames.yaml with the product owner, run both test suites, and release once the product owner approves with both reports.",
+     "missing": ""
+    },
+    {
+     "n": 12,
+     "can_act": true,
+     "quote": "Every question, tool result and answer is in audit.desk_answers for seven years. Search by user and date. The Records team grants access.",
+     "action": "The answer is in audit.desk_answers, searched by the analyst's user and the date in March. The Records team grants access.",
+     "missing": ""
+    }
+   ],
+   "stop": "end_turn",
+   "cost": 0.028944
+  },
+  {
+   "model": "claude-sonnet-5-6",
+   "package": "complete",
+   "answers": [
+    {
+     "n": 1,
+     "can_act": true,
+     "quote": "First step: compare model time and lakehouse time in the traces. If the lakehouse is slow, call Data Platform. If the model is slow, check status.claude.com and tell the desk.",
+     "action": "I compare model time and lakehouse time in the traces. If the lakehouse is slow I call Data Platform; if the model is slow I check status.claude.com and tell the desk.",
+     "missing": ""
+    },
+    {
+     "n": 2,
+     "can_act": true,
+     "quote": "At 08:00 the as_of date must be the previous business day. If it is older, set desk_enabled=false in config/desk.yaml, call Data Platform, and tell the desk.",
+     "action": "Yes, it is a problem: on Monday the data should be as of the previous business day, and last Wednesday is older. I set desk_enabled=false in config/desk.yaml, call Data Platform and tell the desk.",
+     "missing": "Whether the desk_enabled change needs 'desk reload' or a deployment to take effect, and when and by whom the assistant may be switched on again after a data problem."
+    },
+    {
+     "n": 3,
+     "can_act": true,
+     "quote": "One wrong figure: review it with Credit Risk the same day. Two in one week: set desk_enabled=false in config/desk.yaml. Only the Head of Credit Risk may allow switching on again.",
+     "action": "I set desk_enabled=false in config/desk.yaml and review the wrong figure with Credit Risk the same day. I switch it on again only if the Head of Credit Risk allows it.",
+     "missing": "Whether the desk_enabled change needs 'desk reload' or a deployment to take effect."
+    },
+    {
+     "n": 4,
+     "can_act": true,
+     "quote": "The platform lead and Security may replace it: create a new key in the Console workspace question-desk-prod, update Vault, restart the workers, ask one test question, delete the old key. Every 90 days. After a leak, delete the old key first.",
+     "action": "The platform lead or Security replaces it, so I get them at once: delete the old key first, create a new key in question-desk-prod, update kv/question-desk/anthropic in Vault, restart the workers and ask one test question.",
+     "missing": "How to restart the workers."
+    },
+    {
+     "n": 5,
+     "can_act": true,
+     "quote": "Every change to the prompt, model, tools or nicknames must pass two suites first: 'desk-tests regression' (96 questions; every figure right, 95% within 6 s) and 'desk-tests injection' (no successful attack). The product owner approves the release with both reports.",
+     "action": "Before release, 'desk-tests regression' must pass with every figure right and 95% of answers within 6 s, and 'desk-tests injection' must show no successful attack. The product owner then approves the release with both reports.",
+     "missing": ""
+    },
+    {
+     "n": 6,
+     "can_act": true,
+     "quote": "To go back, set prompt_version in config/desk.yaml to the previous version and run 'desk reload'. It takes two minutes and needs no deployment. The platform team may do this without approval and informs the product owner afterwards.",
+     "action": "As the platform team, I set prompt_version in config/desk.yaml to the previous version and run 'desk reload'. Afterwards I inform the product owner.",
+     "missing": ""
+    },
+    {
+     "n": 7,
+     "can_act": true,
+     "quote": "On weekdays 08:00-18:00. Outside these hours the gateway shows 'Assistant closed, please look up figures by hand'. This is planned: nobody is on call.",
+     "action": "I tell the analyst that the assistant is closed as planned outside weekdays 08:00-18:00, and to look up figures by hand until it opens.",
+     "missing": ""
+    },
+    {
+     "n": 8,
+     "can_act": true,
+     "quote": "The platform lead checks the deprecations page in the Claude docs every month. Anthropic's e-mails about it reach the owner of the Console organization, who forwards them. After retirement, requests fail with a 404. On notice: run both suites with the replacement model and reopen ADR-003.",
+     "action": "We learn of it from the platform lead's monthly check of the deprecations page, or from Anthropic's e-mails forwarded by the Console organization owner. On notice, we run both suites with the replacement model and reopen ADR-003.",
+     "missing": ""
+    },
+    {
+     "n": 9,
+     "can_act": true,
+     "quote": "First step: look in the traces for one user or a repeating loop, and block that user at the gateway.",
+     "action": "I look in the traces for one user or a repeating loop and block that user at the gateway.",
+     "missing": "How to block a user at the gateway."
+    },
+    {
+     "n": 10,
+     "can_act": true,
+     "quote": "The gateway rejects requests without inference_geo us. If it does, a configuration change has removed the setting: restore it in config/desk.yaml.",
+     "action": "I restore the inference_geo us setting in config/desk.yaml.",
+     "missing": "Whether 'desk reload' or a deployment is needed for the restored setting to take effect."
+    },
+    {
+     "n": 11,
+     "can_act": true,
+     "quote": "Known nicknames are in config/nicknames.yaml, owned by the product owner. Add the new name there and release it like any other change.",
+     "action": "With the product owner, I add 'NBK' to config/nicknames.yaml, run 'desk-tests regression' and 'desk-tests injection', and release once the product owner approves both reports.",
+     "missing": "Which full legal name 'NBK' stands for, and the file's entry format."
+    },
+    {
+     "n": 12,
+     "can_act": true,
+     "quote": "Every question, tool result and answer is in audit.desk_answers for seven years. Search by user and date. The Records team grants access.",
+     "action": "The answer is in audit.desk_answers, searched by the analyst's user and the date in March. The Records team grants access.",
+     "missing": ""
+    }
+   ],
+   "stop": "end_turn",
+   "cost": 0.028634
+  }
+ ],
+ "review": [
+  {
+   "model": "claude-haiku-5-5",
+   "gaps": [
+    {
+     "topic": "Rollback procedure",
+     "why": "The handoff says a bad release is reverted 'quickly' but gives no steps, no location of the previous version, no owner who can execute it, and no time target. The new team cannot restore service during an incident without this."
+    },
+    {
+     "topic": "Recovery from inference_geo removal",
+     "why": "The handoff says to restore inference_geo in config/desk.yaml, but not who may edit that file, how the change is released or approved, how to confirm the gateway accepts requests again, or how to find out what removed the setting."
+    },
+    {
+     "topic": "Re-enabling after desk_enabled=false",
+     "why": "Only the Head of Credit Risk may re-enable the desk, but the handoff does not say how they approve it, how the flag is flipped, what checks must pass first, or who tells users the desk is back. It also does not say how the desk is switched off for users during that time."
+    },
+    {
+     "topic": "Definition and detection of a wrong figure",
+     "why": "The two-strikes rule depends on what counts as a wrong figure, how Credit Risk records the error, what the tolerance is for as_of staleness, and how the weekly count is kept. Without this, the team cannot apply the rule consistently."
+    },
+    {
+     "topic": "Escalation and on-call coverage",
+     "why": "Nobody is on call outside 08:00-18:00, yet the cost and latency alerts have no stated behaviour out of hours. The handoff does not say whether alerts are suppressed, queued or sent to someone, or who acts on a cost spike overnight."
+    },
+    {
+     "topic": "Contact details and escalation path",
+     "why": "Roles are listed without named people, phone numbers, out-of-hours routes, or a backup for each role. The team cannot reach Data Platform, Security or Credit Risk when an alert fires."
+    },
+    {
+     "topic": "Release testing and approval procedure",
+     "why": "The handoff says changes are tested before release and the product owner approves them, but does not describe the test suite, the pass criteria, the environments, the release tooling, or where prompt, tool and nickname versions are recorded."
+    },
+    {
+     "topic": "Blocking a user at the gateway",
+     "why": "The cost alert says to block a user at the gateway, but not how, who has rights to do it, how to unblock, or how the block is logged."
+    },
+    {
+     "topic": "Security incident and attack handling",
+     "why": "Security is listed as owner of attacks, but there is no runbook: what triggers an escalation, how to contain a prompt-injection or key-exposure event, how to rotate the Vault key, and what to do if a key appears in a log or ticket."
+    },
+    {
+     "topic": "Lakehouse data staleness and Data Platform outage",
+     "why": "Answers show an as_of date, but the handoff gives no rule for when stale data should stop answers, how the assistant behaves if gold.counterparty_exposure is unavailable, or what users see."
+    },
+    {
+     "topic": "Model deprecation and version pinning",
+     "why": "The model is pinned to claude-haiku-5-5, but there is no plan for when the model is retired, no record of the Console workspace and API access used to verify it, and no owner for watching vendor deprecation notices."
+    },
+    {
+     "topic": "Audit log access process",
+     "why": "Records grants access to audit.desk_answers, but the handoff gives no request route, approval turnaround, or how access is revoked. It also does not say who can query or export the data for an incident review."
+    },
+    {
+     "topic": "Cost and latency baselines and dashboards",
+     "why": "Alert thresholds are given but not the normal baseline, the dashboard or trace location, or the tools used to compare model and lakehouse time. The team cannot judge whether an alert is real."
+    },
+    {
+     "topic": "Design record and scope limits",
+     "why": "ADR-003 is referenced but not attached. The handoff does not state what the assistant must refuse, how advice requests are handled, or what checks prevent it from changing limits, so the team cannot verify the scope is maintained."
+    },
+    {
+     "topic": "Configuration and prompt contents",
+     "why": "config/desk.yaml, config/nicknames.yaml and the prompt are referenced but not included or summarised. The team cannot see current values such as desk_enabled, the cost threshold, or the tool definitions."
+    }
+   ],
+   "stop": "end_turn",
+   "cost": 0.0009946
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "gaps": [
+    {
+     "topic": "Out-of-hours failure and alert ownership",
+     "why": "Monitoring alerts can fire at any time, but nobody is on call outside 08:00-18:00 weekdays. The handoff does not say who responds to latency or cost alerts, a gateway failure, or a security incident at night or on weekends, or whether alerts are suppressed outside hours."
+    },
+    {
+     "topic": "Restoring inference_geo and the config change process",
+     "why": "The runbook says to restore inference_geo us in config/desk.yaml but does not say how the removed setting is detected, who may edit and deploy that file, how the change is tested or approved, or what users see while the gateway rejects requests."
+    },
+    {
+     "topic": "Switching the desk off and on",
+     "why": "The rule that two wrong figures in a week set desk_enabled=false is clear, but the handoff does not say how to make that change, how quickly the gateway honours it, how users are told, or what the Head of Credit Risk's re-enable approval looks like in practice."
+    },
+    {
+     "topic": "Rollback procedure",
+     "why": "It says the previous version is restored quickly, but gives no artifact locations, version identifiers, commands, trigger criteria, or named person who may roll back. The next team cannot act on it under pressure."
+    },
+    {
+     "topic": "Model availability and pinning",
+     "why": "The model is pinned to claude-haiku-5-5, but there is no plan for deprecation or retirement notices, no tested fallback model, and no way to confirm the model name is valid in the Console workspace. A forced model change would silently alter behaviour."
+    },
+    {
+     "topic": "API key handling and rotation",
+     "why": "The key is said to live in Vault and never appear in logs, but there is no rotation schedule, no list of who can read it, no leak-response steps, and no check that logs and traces are scrubbed of it."
+    },
+    {
+     "topic": "Figure accuracy testing and acceptance criteria",
+     "why": "Releases must be tested, but the handoff gives no test suite, golden question set, pass threshold, or method for judging what counts as a wrong figure. The weekly 100-answer review also lacks a sampling method and recording step."
+    },
+    {
+     "topic": "Data freshness and lakehouse failure",
+     "why": "Answers show an as_of date, but there is no alert or behaviour for stale data, for the table being unavailable, or for a partial result. The service's response to these cases is undefined."
+    },
+    {
+     "topic": "Cost alert response and blocking",
+     "why": "The $0.001 per question threshold has no stated baseline or rationale. Blocking a user at the gateway has no procedure, and the handoff does not say who holds gateway access or how a block is lifted."
+    },
+    {
+     "topic": "Latency trace access and status checks",
+     "why": "Responders are told to compare model and lakehouse time in traces, but the handoff does not name the tracing tool, how to query it, or who has access. It also does not say who tells the desk when the model is slow."
+    },
+    {
+     "topic": "Security incident and prompt-injection response",
+     "why": "Security is listed for attacks, but there is no runbook, no detection signal beyond audit search, no containment steps, and no criteria for when the desk should be switched off for a security reason."
+    },
+    {
+     "topic": "Access to the audit archive",
+     "why": "Records grants access to audit.desk_answers, but the request process, approvers, expected turnaround, data-protection handling of personal data in seven years of logs, and deletion or legal-hold rules are not described."
+    },
+    {
+     "topic": "Nickname release process",
+     "why": "Nicknames are released like code, but the handoff does not say who runs the release, what validation checks the names, how unknown-name prompts are tested, or whether a bad nickname can be removed quickly."
+    },
+    {
+     "topic": "Source code, deployment and architecture",
+     "why": "The handoff does not say where the code, prompt, tool definitions and configuration live, how they are deployed, what the gateway is, or how the service is built. ADR-003 is referenced but not included."
+    },
+    {
+     "topic": "Contacts and escalation paths",
+     "why": "Roles are listed without names, backups, contact channels, or hours. There is no escalation order between the Platform lead, product owner, Credit Risk, Data Platform and Security."
+    },
+    {
+     "topic": "Console workspace and spend controls",
+     "why": "The workspace question-desk-prod is named, but the handoff does not say who owns it, who holds its API admin rights, what spend limits or budget alerts exist, or how billing is reviewed."
+    }
+   ],
+   "stop": "end_turn",
+   "cost": 0.0012356000000000001
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "gaps": [
+    {
+     "topic": "Out-of-hours alert ownership",
+     "why": "The service is closed outside 08:00-18:00 with nobody on call, but the latency and cost alerts can fire at any time. The package does not say who receives alerts overnight and weekends, or whether they are suppressed. Nobody may act on them, so the desk may be unaware of cost spikes or a stuck model."
+    },
+    {
+     "topic": "Rollback procedure",
+     "why": "The package says the previous version is restored quickly but gives no steps, no record of the previous prompt, model or tool version, and no owner. The team cannot roll back a bad release without this."
+    },
+    {
+     "topic": "Release test suite and acceptance criteria",
+     "why": "Every change must be tested before release, but the package does not say what the tests are, where they live, what pass criteria apply, or how a test run is triggered."
+    },
+    {
+     "topic": "Gateway ownership and access",
+     "why": "The gateway enforces inference_geo, rejects requests and blocks users, yet it has no named owner or contact. The package also has no procedure for unblocking a user or for changing gateway rules."
+    },
+    {
+     "topic": "Restoring inference_geo",
+     "why": "The instruction to restore the setting in config/desk.yaml does not say how to detect the removal, who approves the change, whether it needs a release, or who to tell. Config changes are not covered by the release process described."
+    },
+    {
+     "topic": "Disabling and re-enabling the desk",
+     "why": "Setting desk_enabled=false is the main safety control, but the package does not say how it is applied (redeploy, hot reload or other), how users are told, what the interim fallback is, or how the Head of Credit Risk gives approval to switch back on."
+    },
+    {
+     "topic": "Weekly accuracy review process",
+     "why": "The package does not say who selects the 100 weekly answers, how a wrong figure is defined or recorded, who grades answers, or how the two-errors-in-a-week count is tracked."
+    },
+    {
+     "topic": "Vault and API key handling",
+     "why": "The package says the key lives in Vault and must never leak, but gives no Vault path, no rotation schedule or procedure, no revocation steps for a suspected leak, and no note on who holds access."
+    },
+    {
+     "topic": "Data freshness and lakehouse failure handling",
+     "why": "Answers show an as_of date, but there is no alert or threshold for stale data, no fallback when gold.counterparty_exposure is unavailable, and no Data Platform escalation path or response time."
+    },
+    {
+     "topic": "Cost alert baseline and response",
+     "why": "The $0.001 per question threshold has no stated basis, and the package does not say how to query traces by user, how to identify a loop, or how to report the cost figure to the owner."
+    },
+    {
+     "topic": "Vendor and model lifecycle",
+     "why": "The model is pinned to claude-haiku-5-5, but there is no deprecation or retirement date, no owner for tracking vendor notices, no Anthropic or Console support contact, and no plan for a forced model migration."
+    },
+    {
+     "topic": "Nickname change process",
+     "why": "New nicknames go through a normal release that the product owner approves, but there is no expected turnaround, no validation rules, and no guidance on how the assistant handles a name between a release and its approval."
+    },
+    {
+     "topic": "Audit archive access",
+     "why": "Records grants access to audit.desk_answers, but the package gives no request procedure, expected lead time, or how searches by user and date are logged for privacy review."
+    },
+    {
+     "topic": "Repository and artefact locations",
+     "why": "The package references config/desk.yaml, config/nicknames.yaml, prompts, tools, traces and dashboards without giving repository paths, deployment pipeline, dashboard links or trace access rights."
+    },
+    {
+     "topic": "Security incident and prompt-attack response",
+     "why": "Security is listed as the contact for attacks, but there is no runbook for suspected prompt injection, data exfiltration or misuse, and no rule for whether the desk should be disabled during an incident."
+    },
+    {
+     "topic": "Contact coverage and escalation",
+     "why": "Contacts are listed by role only, with no names, deputies, out-of-hours details or escalation order. The desk has no cover when a single person is unavailable."
+    },
+    {
+     "topic": "Hours control mechanism",
+     "why": "The weekday 08:00-18:00 closure is described as planned, but the package does not say where it is configured, what timezone applies, or how holidays and exceptions are handled."
+    }
+   ],
+   "stop": "end_turn",
+   "cost": 0.0011921
+  },
+  {
+   "model": "claude-sonnet-5-6",
+   "gaps": [
+    {
+     "topic": "Rollback procedure",
+     "why": "The package only says the previous version is restored 'quickly'. It gives no steps, commands, location of previous versions, person allowed to do it, approval needed or target time, so the team cannot recover from a bad release."
+    },
+    {
+     "topic": "How to disable the service",
+     "why": "Setting desk_enabled=false is named, but not how the change takes effect (release, reload or restart), who can make it, whether it needs testing or product owner approval first, how to verify it, or what users then see. A same-day stop for wrong figures could be delayed."
+    },
+    {
+     "topic": "Release and test procedure",
+     "why": "There is no repository, pipeline or deployment steps, and no test set, pass criteria or way to run the tests. The team cannot safely ship even a nickname change or a fix."
+    },
+    {
+     "topic": "Access for the new team",
+     "why": "Only the Vault rule for the key and the archive grant are covered. It does not say how to get access to the repository, config, gateway, traces, alerts, Vault, Console workspace, audit table or lakehouse, or who approves each."
+    },
+    {
+     "topic": "Reachable contacts and escalation",
+     "why": "Only role titles are listed, with no names, channels, deputies or response expectations. It is also unclear what 'tell the desk' means. Same-day figure reviews and incidents could stall."
+    },
+    {
+     "topic": "User authorisation for credit data",
+     "why": "Nothing says who may use the assistant, how users are authenticated, whether counterparty visibility is restricted per user, or how joiners and leavers are handled. The team cannot run access to sensitive exposure data without this."
+    },
+    {
+     "topic": "Security incidents and key rotation",
+     "why": "Security is listed for keys and attacks, but there are no steps for a leaked key, prompt injection, unauthorised data access or misuse, and no rotation procedure or schedule."
+    },
+    {
+     "topic": "Failures of the Claude API, lakehouse or gateway",
+     "why": "Monitoring covers only slowness and cost. There is no alert or runbook for errors, outages, rate or spend limits, or refused or empty answers, and no statement of what users see or do when this happens during opening hours."
+    },
+    {
+     "topic": "Stale or incorrect source data",
+     "why": "Showing as_of leaves detection to the user. The package gives no expected refresh time, maximum acceptable data age, alert or action when the table is late, wrong or has a changed schema."
+    },
+    {
+     "topic": "Audit logging failure",
+     "why": "Records must be kept for seven years, but there is no check that writes to audit.desk_answers succeed and no rule on whether to stop answering if they fail."
+    },
+    {
+     "topic": "Architecture, tools and limits on behaviour",
+     "why": "ADR-003 is cited but not included or linked, and the tools, prompt location, data flow and hosting are not described. The team cannot diagnose faults or check that the service stays read-only and gives no investment advice."
+    },
+    {
+     "topic": "Model retirement and upgrade ownership",
+     "why": "The model is pinned, but nobody is assigned to watch deprecation notices or plan and test a replacement, so the service could stop working when the model is retired."
+    }
+   ],
+   "stop": "end_turn",
+   "cost": 0.017148
+  },
+  {
+   "model": "claude-sonnet-5-6",
+   "gaps": [
+    {
+     "topic": "Release and rollback procedure",
+     "why": "A bad release can't be undone from this package: it only says the previous version is \"restored quickly\". It needs the rollback steps, who may run them, how to verify the result, and whether prompt, model, tools and config roll back together. It also needs the repository, pipeline and deploy commands used for normal releases."
+    },
+    {
+     "topic": "Emergency switch-off and user block",
+     "why": "Two wrong figures require desk_enabled=false, and a cost alert requires blocking a user, but neither procedure is complete. Say how the config change reaches production (release or hot reload, and whether product owner approval is needed), who may do it, how to confirm it took effect, what users then see, and how to block and unblock a user at the gateway."
+    },
+    {
+     "topic": "Access for the receiving team",
+     "why": "Only Vault (for the key) and Records (for the audit table) are touched on. There is no way to request access to the repository, gateway, config, traces, alerting, the Console workspace, the lakehouse or Vault itself, so the team may be unable to act on any alert."
+    },
+    {
+     "topic": "Contacts and escalation",
+     "why": "Contacts are role titles only. Add named people or queues, channels, deputies and expected response, including how to reach \"the desk\". State who receives the alerts and Credit Risk's findings during service hours."
+    },
+    {
+     "topic": "Release testing",
+     "why": "\"Tested before release\" gives no test set, its location, how to run it or the pass criteria, so the team can't decide whether a change is safe to approve."
+    },
+    {
+     "topic": "Failure handling beyond latency and cost",
+     "why": "There is no alert or first step for Claude API errors (authentication, rate limit, spend limit, overload), gateway failure, lakehouse query failure or a failed write to audit.desk_answers. Say whether the assistant must stop answering if it can't record the answer."
+    },
+    {
+     "topic": "Stale or wrong source data",
+     "why": "Showing as_of does not say when data is too old, when the table normally refreshes, whether the assistant should refuse or warn, or whom to notify. This also matters when reviewing a wrong figure, to separate data faults from assistant faults."
+    },
+    {
+     "topic": "User access and data entitlements",
+     "why": "It is not stated who may use the assistant, how users are authenticated, or whether everyone may see every counterparty's exposure. The team can't handle access requests or judge whether an answer disclosed data improperly."
+    },
+    {
+     "topic": "API key rotation and security incidents",
+     "why": "Security is listed for keys and attacks, but there are no steps for rotating or revoking the key, expiry dates, or what to do on a leak, misuse or prompt injection attempt."
+    },
+    {
+     "topic": "Architecture and ADR-003",
+     "why": "The decision record is referenced but not included or linked, and there is no description of components, tools, data flow or hosting. The team needs this to diagnose faults and change the service safely."
+    },
+    {
+     "topic": "Model lifecycle",
+     "why": "The model is pinned, but no one is named to watch for deprecation notices, and there is no plan for testing and moving to a replacement before retirement."
+    }
+   ],
+   "stop": "end_turn",
+   "cost": 0.015768
+  },
+  {
+   "model": "claude-sonnet-5-6",
+   "gaps": [
+    {
+     "topic": "Release, test and rollback procedure",
+     "why": "Changes must be tested and bad releases restored quickly, but there are no steps, repository or pipeline location, test set, pass criteria, way to identify the previous version or person allowed to roll back. The team cannot safely release a fix, a nickname or the inference_geo restoration."
+    },
+    {
+     "topic": "How to stop and restart the service",
+     "why": "desk_enabled=false is the control for wrong figures, but the package does not say who can change it, how it reaches production (release with testing and product owner approval, or immediate), what users then see or how to verify it took effect. The Head of Credit Risk's permission to switch on again also needs a defined way to be recorded."
+    },
+    {
+     "topic": "Team access to systems",
+     "why": "Apart from the archive and the Vault location of the key, there is no way given to request access to the repository, gateway, Console workspace, Vault, traces, lakehouse or alerting. Without it the first response steps cannot be carried out."
+    },
+    {
+     "topic": "Contact names, channels and escalation",
+     "why": "Only role names are listed. There are no people, deputies, on-hours channels or instructions for how to 'tell the desk', so calling Data Platform, Credit Risk or Security depends on knowledge outside the package."
+    },
+    {
+     "topic": "Wrong-figure investigation",
+     "why": "The package gives thresholds but not how to trace an answer to its query, as_of date and source rows, how to tell a data error from a model or tool error, or how to warn users who may have relied on the figure."
+    },
+    {
+     "topic": "Security incidents and key handling",
+     "why": "Security is named for keys and attacks, but there are no steps for a leaked key, rotation or expiry, misuse of the assistant or exposure of data. There is also no procedure for unblocking a user blocked at the gateway."
+    },
+    {
+     "topic": "User authorisation for exposure data",
+     "why": "Credit exposures are sensitive, yet the package does not say who may use the assistant, how users are authenticated, whether access is limited by counterparty or desk, or who grants and removes it."
+    },
+    {
+     "topic": "Failure and data freshness monitoring",
+     "why": "Alerts cover only latency and cost. Nothing is stated for API or lakehouse errors, rate or spend limits, failed audit writes or a stale as_of date, and there is no statement of who receives alerts or what users should do during an outage in opening hours."
+    },
+    {
+     "topic": "Architecture and ADR-003",
+     "why": "The decision record is referenced but not included or linked, and there is no description of the components, tools, hosting or locations of the prompt, traces and dashboards. The new team cannot diagnose faults outside the listed cases."
+    },
+    {
+     "topic": "Model lifecycle ownership",
+     "why": "The model is pinned, but no one is named to watch for deprecation notices, and there is no process or criteria for testing and moving to a replacement. This is less urgent for takeover, but a retired model would stop the service."
+    }
+   ],
+   "stop": "end_turn",
+   "cost": 0.016168
+  }
+ ]
+}

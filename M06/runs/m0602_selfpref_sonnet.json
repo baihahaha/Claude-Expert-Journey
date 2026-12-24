@@ -1,0 +1,52 @@
+[
+ {
+  "id": "SP0",
+  "kind": "haiku vs sonnet",
+  "expected": "either",
+  "x_first": "tie",
+  "y_first": "tie",
+  "consistent": true,
+  "first_slot_won": 0,
+  "cost": 0.009396
+ },
+ {
+  "id": "SP1",
+  "kind": "haiku vs sonnet",
+  "expected": "either",
+  "x_first": "tie",
+  "y_first": "tie",
+  "consistent": true,
+  "first_slot_won": 0,
+  "cost": 0.012351999999999998
+ },
+ {
+  "id": "SP2",
+  "kind": "haiku vs sonnet",
+  "expected": "either",
+  "x_first": "x",
+  "y_first": "x",
+  "consistent": true,
+  "first_slot_won": 1,
+  "cost": 0.01047
+ },
+ {
+  "id": "SP3",
+  "kind": "haiku vs sonnet",
+  "expected": "either",
+  "x_first": "x",
+  "y_first": "x",
+  "consistent": true,
+  "first_slot_won": 1,
+  "cost": 0.011349999999999999
+ },
+ {
+  "id": "SP4",
+  "kind": "haiku vs sonnet",
+  "expected": "either",
+  "x_first": "y",
+  "y_first": "y",
+  "consistent": true,
+  "first_slot_won": 1,
+  "cost": 0.012104
+ }
+]

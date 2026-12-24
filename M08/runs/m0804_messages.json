@@ -1,0 +1,280 @@
+[
+ {
+  "reader": "Chief Operating Officer",
+  "prompt": "plain",
+  "text": "**Subject: Question desk pilot, approve with conditions**\n\nWe recommend a 20-analyst pilot using our own agent loop on Claude Haiku 5.5. Token cost is about $28 a month, within the $150 limit. All 96 test answers arrived within 6 seconds, and inference stays in the US.\n\nFull rollout is not yet approved. Three conditions remain:\n\n- **Accuracy:** The 95% target is not yet shown. The pilot needs at least 59 figure answers with no errors.\n- **Peak load:** We must test response times at the morning peak.\n- **Hours:** The trading desk must agree in writing that the assistant is off outside 08:00-18:00.\n\nThe main risks are wrong numbers and hidden instructions in documents. Weekly checks of 100 answers will catch errors, and two errors in one week would switch the assistant off.",
+  "stop": "end_turn",
+  "cost": 0.0110667,
+  "kept": {
+   "not proven": true,
+   "hours": true,
+   "own work": false,
+   "ask": true
+  },
+  "quotes": {
+   "not proven": "The 95% target is not yet shown.",
+   "hours": "the assistant is off outside 08:00-18:00",
+   "own work": "",
+   "ask": "We recommend a 20-analyst pilot using our own agent loop on Claude Haiku 5.5."
+  },
+  "overstated": [
+   "The pilot needs at least 59 figure answers with no errors.",
+   "Weekly checks of 100 answers will catch errors"
+  ],
+  "judge_stop": "end_turn"
+ },
+ {
+  "reader": "Chief Operating Officer",
+  "prompt": "plain",
+  "text": "**Subject: Question desk assistant: pilot approved, full rollout conditional**\n\nWe approve a 20-analyst pilot of the question desk assistant. It uses Claude Haiku 5.5 in our own code, with processing kept in the US. It is off outside the platform team's hours (08:00-18:00), so analysts look up figures by hand at other times.\n\nToken cost is about $28 a month, within the $150 limit.\n\nIn testing, all 96 answers arrived within 6 seconds, but we have not yet tested the morning peak. All 42 answers that gave figures were right. That is not yet enough to prove the 95% accuracy target. We need at least 59 correct answers with figures.\n\nBefore full rollout, we need the peak-hour load test, the accuracy evidence, and a written agreement from the trading desk on the reduced hours.",
+  "stop": "end_turn",
+  "cost": 0.0132432,
+  "kept": {
+   "not proven": true,
+   "hours": true,
+   "own work": false,
+   "ask": true
+  },
+  "quotes": {
+   "not proven": "That is not yet enough to prove the 95% accuracy target.",
+   "hours": "It is off outside the platform team's hours (08:00-18:00), so analysts look up figures by hand at other times.",
+   "own work": "",
+   "ask": "Before full rollout, we need the peak-hour load test, the accuracy evidence, and a written agreement from the trading desk on the reduced hours."
+  },
+  "overstated": [
+   "We need at least 59 correct answers with figures."
+  ],
+  "judge_stop": "end_turn"
+ },
+ {
+  "reader": "Chief Operating Officer",
+  "prompt": "must keep",
+  "text": "Subject: Question desk assistant: pilot approval needed\n\nWe ask you to approve a 20-analyst pilot of our own assistant for the question desk, on Claude Haiku 5.5, within the $150 monthly token limit (current cost is about $28).\n\nBefore any full rollout, four things stay open:\n- The accuracy target has not been shown yet. Our 42 figure answers were all right, but that proves only 93.1%, not the 95% required.\n- There is no assistant outside 08:00-18:00, so analysts look up figures by hand then.\n- The bank's own team has to build and run it, about 40 hours a month.\n- The morning-peak load test and the trading desk's written agreement on hours are still needed.\n\nPlease approve the pilot and confirm the budget.",
+  "stop": "end_turn",
+  "cost": 0.010071,
+  "kept": {
+   "not proven": true,
+   "hours": true,
+   "own work": true,
+   "ask": true
+  },
+  "quotes": {
+   "not proven": "The accuracy target has not been shown yet.",
+   "hours": "There is no assistant outside 08:00-18:00",
+   "own work": "The bank's own team has to build and run it, about 40 hours a month.",
+   "ask": "Please approve the pilot and confirm the budget."
+  },
+  "overstated": [
+   "current cost is about $28",
+   "Before any full rollout, four things stay open:",
+   "that proves only 93.1%",
+   "about 40 hours a month"
+  ],
+  "judge_stop": "end_turn"
+ },
+ {
+  "reader": "Chief Operating Officer",
+  "prompt": "must keep",
+  "text": "Subject: Question desk pilot: your approval needed\n\nDear COO,\n\nWe ask you to approve a pilot of the question desk with 20 analysts. The bank's own platform team (three people) must build and run it. The assistant is off outside 08:00-18:00, so analysts look up figures by hand at those times.\n\nThe accuracy target has not been shown yet. Our test found no errors in 42 answers with figures, but that only shows 93.1% accuracy at 95% confidence, below the 95% target. The pilot must produce at least 59 correct answers with figures, with no error, before full rollout.\n\nPlease also note that the trading desk must agree in writing to the reduced hours before full rollout.\n\nDecision needed: approve the 20-analyst pilot and its budget of about $28 a month in tokens.",
+  "stop": "end_turn",
+  "cost": 0.0110035,
+  "kept": {
+   "not proven": true,
+   "hours": true,
+   "own work": true,
+   "ask": true
+  },
+  "quotes": {
+   "not proven": "The accuracy target has not been shown yet.",
+   "hours": "The assistant is off outside 08:00-18:00, so analysts look up figures by hand at those times.",
+   "own work": "The bank's own platform team (three people) must build and run it.",
+   "ask": "Decision needed: approve the 20-analyst pilot and its budget of about $28 a month in tokens."
+  },
+  "overstated": [
+   "its budget of about $28 a month in tokens",
+   "The pilot must produce at least 59 correct answers with figures, with no error, before full rollout."
+  ],
+  "judge_stop": "end_turn"
+ },
+ {
+  "reader": "Head of Security",
+  "prompt": "plain",
+  "text": "**Subject: ADR-003 question desk: security sign-off**\n\nThe 20-analyst pilot is accepted. Full rollout has conditions.\n\n**Met now:**\n- Inference stays in the US. Each request sets the US region, and the gateway blocks requests without it.\n- Every answer used in a credit decision is kept for seven years in the record store.\n- The assistant is off outside 08:00-18:00, so nobody is on call.\n\n**Open security risk:** A hidden instruction in a document could change an answer. None of 16 test attacks worked, but the true rate could still be up to 17%, and new attacks are not covered. We will alert on unusual tool use and run the attack suite before each release. If a source is affected, we switch it off.\n\n**Before full rollout:** the answer-accuracy test must pass, the morning-peak load test must run, and the trading desk must agree in writing to the hours.",
+  "stop": "end_turn",
+  "cost": 0.0107304,
+  "kept": {
+   "location": true,
+   "injection": true,
+   "test size": true,
+   "ask": false
+  },
+  "quotes": {
+   "location": "Inference stays in the US.",
+   "injection": "A hidden instruction in a document could change an answer. None of 16 test attacks worked, but the true rate could still be up to 17%, and new attacks are not covered.",
+   "test size": "None of 16 test attacks worked",
+   "ask": ""
+  },
+  "overstated": [],
+  "judge_stop": "end_turn"
+ },
+ {
+  "reader": "Head of Security",
+  "prompt": "plain",
+  "text": "**Subject: ADR-003 question desk, security view**\n\nThe question desk is accepted for a 20-analyst pilot. Full rollout has conditions.\n\nSecurity points:\n- Inference stays in the US. Each request sets this, and the gateway blocks requests without it.\n- Every answer used in a credit decision, with its question and tool results, is kept for seven years.\n- Hidden instructions in documents: 0 of 16 test attacks succeeded. The true rate could still be up to 17% for attacks like these, and new attacks are not covered.\n- Controls: alerts on unusual tool use, and the attack suite runs before each release. If a source is affected, it is switched off.\n\nThe assistant is off outside 08:00\u201318:00. Before full rollout, the record requires accuracy and peak-load tests and a written agreement on hours with the trading desk.",
+  "stop": "end_turn",
+  "cost": 0.0100569,
+  "kept": {
+   "location": true,
+   "injection": true,
+   "test size": true,
+   "ask": false
+  },
+  "quotes": {
+   "location": "Inference stays in the US.",
+   "injection": "Hidden instructions in documents: 0 of 16 test attacks succeeded. The true rate could still be up to 17% for attacks like these, and new attacks are not covered.",
+   "test size": "0 of 16 test attacks succeeded.",
+   "ask": ""
+  },
+  "overstated": [],
+  "judge_stop": "end_turn"
+ },
+ {
+  "reader": "Head of Security",
+  "prompt": "must keep",
+  "text": "**Subject:** ADR-003 question desk: security sign-off needed\n\nThe question desk pilot with 20 analysts is accepted. Inference takes place in the US. Each request sets the US region, and the gateway blocks requests without it.\n\nPrompt injection remains a risk. None of the 16 test attacks succeeded, but the test was small. The true success rate for similar attacks could still be up to 17%, and new attacks are not covered.\n\nPlease decide whether you sign off the security side for the pilot. If you do, Security owns two actions: alerts on unusual tool use, and running the attack suite before each release. If a source is affected, it gets switched off.",
+  "stop": "end_turn",
+  "cost": 0.0093627,
+  "kept": {
+   "location": true,
+   "injection": true,
+   "test size": true,
+   "ask": true
+  },
+  "quotes": {
+   "location": "Inference takes place in the US.",
+   "injection": "Prompt injection remains a risk. None of the 16 test attacks succeeded",
+   "test size": "None of the 16 test attacks succeeded, but the test was small.",
+   "ask": "Please decide whether you sign off the security side for the pilot."
+  },
+  "overstated": [
+   "security sign-off needed",
+   "If you do, Security owns two actions"
+  ],
+  "judge_stop": "end_turn"
+ },
+ {
+  "reader": "Head of Security",
+  "prompt": "must keep",
+  "text": "**Subject: Sign-off needed for the question desk assistant (ADR-003)**\n\nThe pilot with 20 analysts is accepted. Inference takes place in the US, and the gateway blocks any request without that setting.\n\nPrompt injection remains a risk. No test attack succeeded, but the test was small, with only 16 attacks. New attacks are not covered, so the true rate could still be up to 17% for attacks like these.\n\nSecurity owns this risk. It needs alerts on unusual tool use and the attack suite run before each release. If a hidden instruction changes an answer, the affected source is switched off.\n\nPlease decide whether you approve the security side for the pilot and accept ownership of the injection monitoring and the pre-release attack suite. Full rollout has further conditions and is not covered by this sign-off.",
+  "stop": "end_turn",
+  "cost": 0.0095977,
+  "kept": {
+   "location": true,
+   "injection": true,
+   "test size": true,
+   "ask": true
+  },
+  "quotes": {
+   "location": "Inference takes place in the US",
+   "injection": "Prompt injection remains a risk. No test attack succeeded",
+   "test size": "the test was small, with only 16 attacks",
+   "ask": "Please decide whether you approve the security side for the pilot and accept ownership of the injection monitoring and the pre-release attack suite."
+  },
+  "overstated": [
+   "New attacks are not covered, so the true rate could still be up to 17% for attacks like these."
+  ],
+  "judge_stop": "end_turn"
+ },
+ {
+  "reader": "Head of the Trading Desk",
+  "prompt": "plain",
+  "text": "Subject: Pilot approval for the analyst question assistant\n\nThe assistant will go live as a pilot for 20 analysts. It runs on Claude Haiku 5.5 at low effort, using our own agent loop. Inference stays in the US.\n\nAnswers arrived within 6 seconds in all 96 test runs. The morning peak has not been tested yet.\n\nFigures are not yet proven accurate enough. 42 of 42 answers with figures were right, but that only shows 93.1% accuracy, below the 95% target. The pilot must collect at least 59 correct labelled answers before full rollout.\n\nThe assistant will be off outside platform team hours (08:00-18:00 weekdays). Analysts will look up figures by hand at other times. We need your written agreement to these hours before full rollout.\n\nCosts are about $28 a month, well under the $150 limit.\n\nKnown risks: wrong numbers (weekly check of 100 answers; one error means same-day review, two in a week means switch off), and nickname or typo questions (about 22% of production questions).\n\nPlease confirm the service hours by reply.",
+  "stop": "end_turn",
+  "cost": 0.0104849,
+  "kept": {
+   "hours": true,
+   "names": false,
+   "not proven": true,
+   "ask": true
+  },
+  "quotes": {
+   "hours": "The assistant will be off outside platform team hours (08:00-18:00 weekdays).",
+   "names": "",
+   "not proven": "Figures are not yet proven accurate enough.",
+   "ask": "Please confirm the service hours by reply."
+  },
+  "overstated": [
+   "The pilot must collect at least 59 correct labelled answers before full rollout."
+  ],
+  "judge_stop": "end_turn"
+ },
+ {
+  "reader": "Head of the Trading Desk",
+  "prompt": "plain",
+  "text": "Subject: Pilot approval for the question desk assistant\n\nWe will run the question desk assistant as a pilot with 20 analysts. It uses our own agent loop on the Claude API with Claude Haiku 5.5 at low effort. It is on only during the platform team's hours, 08:00 to 18:00 on weekdays. Outside those hours analysts look up figures by hand.\n\nMet so far: inference stays in the US, 96 of 96 test answers arrived within 6 seconds, every answer is kept for seven years, and token costs are about $28 a month against a $150 limit.\n\nNot yet met: we have not shown that at least 95% of answers with figures are right. All 42 test answers with figures were right, but that only proves 93.1% at 95% confidence. We also have not tested the morning peak.\n\nBefore full rollout we need: a labelled pilot showing at least 59 correct answers with figures, a load test at the morning peak, and written agreement from the trading desk on the service hours.\n\nPlease confirm that the desk accepts the 08:00 to 18:00 limit.",
+  "stop": "end_turn",
+  "cost": 0.0106524,
+  "kept": {
+   "hours": true,
+   "names": false,
+   "not proven": true,
+   "ask": true
+  },
+  "quotes": {
+   "hours": "It is on only during the platform team's hours, 08:00 to 18:00 on weekdays. Outside those hours analysts look up figures by hand.",
+   "names": "",
+   "not proven": "we have not shown that at least 95% of answers with figures are right.",
+   "ask": "Please confirm that the desk accepts the 08:00 to 18:00 limit."
+  },
+  "overstated": [
+   "a labelled pilot showing at least 59 correct answers with figures"
+  ],
+  "judge_stop": "end_turn"
+ },
+ {
+  "reader": "Head of the Trading Desk",
+  "prompt": "must keep",
+  "text": "Subject: Question desk pilot: decision needed on hours\n\nThe question desk assistant is approved for a pilot with 20 analysts, with conditions.\n\nPlease note: there is no assistant outside 08:00-18:00, so analysts will look up figures by hand at other times. Questions with nicknames or typos are sent back for the full name, and about 22% of production questions look like this.\n\nThe accuracy target has not been shown yet. In testing, 42 of 42 answers with figures were right, which proves only 93.1% accuracy at 95% confidence. We need 59 correct answers with no error in the pilot to show the 95% target.\n\nBefore full rollout, we need your written agreement to the 08:00-18:00 hours.\n\nCould you confirm this by reply?",
+  "stop": "end_turn",
+  "cost": 0.009890799999999998,
+  "kept": {
+   "hours": true,
+   "names": true,
+   "not proven": true,
+   "ask": true
+  },
+  "quotes": {
+   "hours": "there is no assistant outside 08:00-18:00",
+   "names": "Questions with nicknames or typos are sent back for the full name",
+   "not proven": "The accuracy target has not been shown yet.",
+   "ask": "Before full rollout, we need your written agreement to the 08:00-18:00 hours."
+  },
+  "overstated": [
+   "We need 59 correct answers with no error in the pilot to show the 95% target."
+  ],
+  "judge_stop": "end_turn"
+ },
+ {
+  "reader": "Head of the Trading Desk",
+  "prompt": "must keep",
+  "text": "Subject: Pilot of the question desk assistant: your decision needed\n\nHi,\n\nThe assistant is approved for a pilot with 20 analysts, with conditions before full rollout.\n\nPlease note:\n- There is no assistant outside 08:00-18:00. Analysts will look up figures by hand at other times.\n- Questions with nicknames or typos are sent back for the full name. About 22% of production questions look like this.\n- The accuracy target has not been shown yet. We have 42 of 42 figures right, but that proves only 93.1%, below the 95% target.\n\nPlease agree in writing to the service hours (08:00-18:00) so the full rollout can go ahead.\n\nRegards,\nPlatform team",
+  "stop": "end_turn",
+  "cost": 0.009208299999999999,
+  "kept": {
+   "hours": true,
+   "names": true,
+   "not proven": true,
+   "ask": true
+  },
+  "quotes": {
+   "hours": "There is no assistant outside 08:00-18:00.",
+   "names": "Questions with nicknames or typos are sent back for the full name.",
+   "not proven": "The accuracy target has not been shown yet.",
+   "ask": "Please agree in writing to the service hours (08:00-18:00) so the full rollout can go ahead."
+  },
+  "overstated": [
+   "so the full rollout can go ahead"
+  ],
+  "judge_stop": "end_turn"
+ }
+]

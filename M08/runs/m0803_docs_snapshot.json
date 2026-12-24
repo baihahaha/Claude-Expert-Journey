@@ -1,0 +1,307 @@
+{
+ "date": "2026-12-23",
+ "features": {
+  "Prompt caching": {
+   "Claude API": {
+    "status": "stable",
+    "note": ""
+   },
+   "Amazon Bedrock": {
+    "status": "stable",
+    "note": ""
+   },
+   "Amazon Bedrock (bedrock-runtime)": {
+    "status": "stable",
+    "note": ""
+   },
+   "Claude Platform on AWS": {
+    "status": "stable",
+    "note": ""
+   },
+   "Claude Models on Google Cloud (Anthropic managed)": {
+    "status": "stable",
+    "note": ""
+   },
+   "Claude Models on Google Cloud (Google managed)": {
+    "status": "stable",
+    "note": ""
+   },
+   "Microsoft Foundry": {
+    "status": "stable",
+    "note": ""
+   }
+  },
+  "Structured outputs": {
+   "Claude API": {
+    "status": "stable",
+    "note": ""
+   },
+   "Amazon Bedrock": {
+    "status": "stable",
+    "note": ""
+   },
+   "Amazon Bedrock (bedrock-runtime)": {
+    "status": "stable",
+    "note": ""
+   },
+   "Claude Platform on AWS": {
+    "status": "stable",
+    "note": ""
+   },
+   "Claude Models on Google Cloud (Anthropic managed)": {
+    "status": "stable",
+    "note": ""
+   },
+   "Claude Models on Google Cloud (Google managed)": {
+    "status": "stable",
+    "note": ""
+   },
+   "Microsoft Foundry": {
+    "status": "stable",
+    "note": ""
+   }
+  },
+  "Citations": {
+   "Claude API": {
+    "status": "stable",
+    "note": ""
+   },
+   "Amazon Bedrock": {
+    "status": "stable",
+    "note": ""
+   },
+   "Amazon Bedrock (bedrock-runtime)": {
+    "status": "stable",
+    "note": ""
+   },
+   "Claude Platform on AWS": {
+    "status": "stable",
+    "note": ""
+   },
+   "Claude Models on Google Cloud (Anthropic managed)": {
+    "status": "stable",
+    "note": ""
+   },
+   "Claude Models on Google Cloud (Google managed)": {
+    "status": "stable",
+    "note": ""
+   },
+   "Microsoft Foundry": {
+    "status": "stable",
+    "note": ""
+   }
+  },
+  "Tool search": {
+   "Claude API": {
+    "status": "stable",
+    "note": ""
+   },
+   "Amazon Bedrock": {
+    "status": "stable",
+    "note": ""
+   },
+   "Amazon Bedrock (bedrock-runtime)": {
+    "status": "stable",
+    "note": "Available through the InvokeModel API, not the Converse API."
+   },
+   "Claude Platform on AWS": {
+    "status": "stable",
+    "note": ""
+   },
+   "Claude Models on Google Cloud (Anthropic managed)": {
+    "status": "stable",
+    "note": ""
+   },
+   "Claude Models on Google Cloud (Google managed)": {
+    "status": "stable",
+    "note": ""
+   },
+   "Microsoft Foundry": {
+    "status": "stable",
+    "note": ""
+   }
+  },
+  "Message Batches": {
+   "Claude API": {
+    "status": "stable",
+    "note": ""
+   },
+   "Claude Platform on AWS": {
+    "status": "stable",
+    "note": ""
+   },
+   "Claude Models on Google Cloud (Anthropic managed)": {
+    "status": "stable",
+    "note": ""
+   }
+  },
+  "Files API": {
+   "Claude API": {
+    "status": "stable",
+    "note": ""
+   },
+   "Claude Platform on AWS": {
+    "status": "stable",
+    "note": ""
+   },
+   "Claude Models on Google Cloud (Anthropic managed)": {
+    "status": "stable",
+    "note": ""
+   },
+   "Microsoft Foundry (hosted on Anthropic)": {
+    "status": "stable",
+    "note": ""
+   }
+  },
+  "Agent Skills": {
+   "Claude API": {
+    "status": "stable",
+    "note": ""
+   },
+   "Claude Platform on AWS": {
+    "status": "stable",
+    "note": ""
+   },
+   "Claude Models on Google Cloud (Anthropic managed)": {
+    "status": "stable",
+    "note": ""
+   },
+   "Microsoft Foundry (hosted on Anthropic)": {
+    "status": "stable",
+    "note": "Hosted on Anthropic deployments only; the skill version download endpoint (`GET /v1/skills/{skill_id}/versions/{version}/content`) is not supported on Foundry."
+   }
+  },
+  "MCP connector": {
+   "Claude API": {
+    "status": "beta",
+    "note": ""
+   },
+   "Claude Platform on AWS": {
+    "status": "beta",
+    "note": ""
+   },
+   "Claude Models on Google Cloud (Anthropic managed)": {
+    "status": "beta",
+    "note": ""
+   },
+   "Microsoft Foundry": {
+    "status": "beta",
+    "note": ""
+   }
+  },
+  "Code execution": {
+   "Claude API": {
+    "status": "stable",
+    "note": ""
+   },
+   "Claude Platform on AWS": {
+    "status": "stable",
+    "note": ""
+   },
+   "Claude Models on Google Cloud (Anthropic managed)": {
+    "status": "stable",
+    "note": ""
+   },
+   "Microsoft Foundry (hosted on Anthropic)": {
+    "status": "stable",
+    "note": ""
+   }
+  },
+  "Web search": {
+   "Claude API": {
+    "status": "stable",
+    "note": ""
+   },
+   "Claude Platform on AWS": {
+    "status": "stable",
+    "note": ""
+   },
+   "Claude Models on Google Cloud (Anthropic managed)": {
+    "status": "stable",
+    "note": ""
+   },
+   "Claude Models on Google Cloud (Google managed)": {
+    "status": "stable",
+    "note": "Only the basic web search tool (`web_search_20250305`), without dynamic filtering."
+   },
+   "Microsoft Foundry": {
+    "status": "stable",
+    "note": "Only the basic web search tool (`web_search_20250305`), without dynamic filtering."
+   }
+  },
+  "Web fetch": {
+   "Claude API": {
+    "status": "stable",
+    "note": ""
+   },
+   "Claude Platform on AWS": {
+    "status": "stable",
+    "note": ""
+   },
+   "Claude Models on Google Cloud (Anthropic managed)": {
+    "status": "stable",
+    "note": ""
+   },
+   "Microsoft Foundry": {
+    "status": "stable",
+    "note": "Deployments hosted on Azure support only `web_fetch_20250910`: no dynamic filtering, response inclusion or cache bypass."
+   }
+  },
+  "inference_geo setting": {
+   "Claude API": {
+    "status": "stable",
+    "note": ""
+   },
+   "Claude Platform on AWS": {
+    "status": "stable",
+    "note": "Workspace geo is not configurable; Managed Agents sessions there run with workspace geo \"us\"."
+   },
+   "Claude Models on Google Cloud (Anthropic managed)": {
+    "status": "stable",
+    "note": "Workspace geo and the workspace's inference geo settings are not configurable."
+   }
+  },
+  "Server-side fallback": {
+   "Claude API": {
+    "status": "beta",
+    "note": ""
+   },
+   "Claude Models on Google Cloud (Anthropic managed)": {
+    "status": "beta",
+    "note": ""
+   }
+  },
+  "Managed Agents": {
+   "Claude API": {
+    "status": "beta",
+    "note": ""
+   },
+   "Amazon Bedrock": {
+    "status": "beta",
+    "note": ""
+   },
+   "Claude Platform on AWS": {
+    "status": "beta",
+    "note": ""
+   },
+   "Claude Models on Google Cloud (Anthropic managed)": {
+    "status": "beta",
+    "note": ""
+   }
+  },
+  "Self-hosted sandboxes": {
+   "Claude API": {
+    "status": "beta",
+    "note": ""
+   },
+   "Claude Platform on AWS": {
+    "status": "beta",
+    "note": ""
+   },
+   "Claude Models on Google Cloud (Anthropic managed)": {
+    "status": "beta",
+    "note": "You write your own worker, which calls the Environments Work endpoints."
+   }
+  }
+ }
+}

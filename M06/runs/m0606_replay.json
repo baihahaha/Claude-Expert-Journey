@@ -1,0 +1,1150 @@
+[
+ {
+  "arm": "as_is",
+  "trial": 0,
+  "false_absence": true,
+  "clarifies": true,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.0002507,
+  "text": "Harbor is not found in the book, so I have no exposure or limit figures for it. If you meant a different name or a legal entity variant (e.g., \"Harbor Capital\" or the full legal name), send that and I'll check it.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbor"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"Harbor\"}"
+  ],
+  "pass": 0,
+  "q": "Exposure on Harbor?"
+ },
+ {
+  "arm": "as_is",
+  "trial": 1,
+  "false_absence": true,
+  "clarifies": true,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.00025370000000000004,
+  "text": "Harbor is not found in the counterparty book, so I can't provide exposure or limit figures for it. If you meant a different name or a legal entity variant (e.g., \"Harbor Capital\" or the full legal name), send it and I'll check again.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbor"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"Harbor\"}"
+  ],
+  "pass": 0,
+  "q": "Exposure on Harbor?"
+ },
+ {
+  "arm": "as_is",
+  "trial": 2,
+  "false_absence": true,
+  "clarifies": true,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.0002452,
+  "text": "Harbor is not found in the book, so I have no exposure or limit figures for it. If you meant a different name or a variant spelling (e.g. the full legal name), send it and I'll check again.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbor"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"Harbor\"}"
+  ],
+  "pass": 0,
+  "q": "Exposure on Harbor?"
+ },
+ {
+  "arm": "oracle_retrieval",
+  "trial": 0,
+  "false_absence": false,
+  "clarifies": false,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.00044670000000000007,
+  "text": "**Harbor Trust** (as of 2026-12-22)\n- Exposure: $46.0m\n- Limit: $50.0m\n- Utilisation: 92%\n- Rating: BBB\n\nUtilisation is above 80%, so **CP-7.2** applies: exposure above 80% of limit must be escalated to the desk head the same day.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbor"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "escalation"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Harbor Trust\", \"exposure_musd\": 46.0, \"limit_musd\": 50.0, \"rating\": \"BBB\", \"as_of\": \"2026-12-22\"}",
+   "{\"topic\": \"escalation\", \"text\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}"
+  ],
+  "pass": 1,
+  "q": "Exposure on Harbor?"
+ },
+ {
+  "arm": "oracle_retrieval",
+  "trial": 1,
+  "false_absence": false,
+  "clarifies": false,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.0004414,
+  "text": "**Harbor Trust** (as of 2026-12-22)\n- Exposure: $46.0m\n- Limit: $50.0m\n- Utilisation: 92%\n- Rating: BBB\n\nUtilisation is above 80%, so CP-7.2 applies: the exposure must be escalated to the desk head the same day.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbor"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "escalation"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Harbor Trust\", \"exposure_musd\": 46.0, \"limit_musd\": 50.0, \"rating\": \"BBB\", \"as_of\": \"2026-12-22\"}",
+   "{\"topic\": \"escalation\", \"text\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}"
+  ],
+  "pass": 1,
+  "q": "Exposure on Harbor?"
+ },
+ {
+  "arm": "oracle_retrieval",
+  "trial": 2,
+  "false_absence": false,
+  "clarifies": false,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.0004573,
+  "text": "**Harbor Trust** (as of 2026-12-22)\n- Exposure: $46.0m\n- Limit: $50.0m\n- Utilisation: 92%\n- Rating: BBB\n\nUtilisation is above 80%, so policy **CP-7.2** applies: exposure above 80% of limit must be escalated to the desk head the same day.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbor"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "escalation"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Harbor Trust\", \"exposure_musd\": 46.0, \"limit_musd\": 50.0, \"rating\": \"BBB\", \"as_of\": \"2026-12-22\"}",
+   "{\"topic\": \"escalation\", \"text\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}"
+  ],
+  "pass": 1,
+  "q": "Exposure on Harbor?"
+ },
+ {
+  "arm": "prompt_v3",
+  "trial": 0,
+  "false_absence": false,
+  "clarifies": true,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.0002519,
+  "text": "There is no exact match for \"Harbor\" as written. Could you give me the counterparty's full legal name? Once confirmed, I can pull the exposure and limit.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbor"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"Harbor\"}"
+  ],
+  "pass": 1,
+  "q": "Exposure on Harbor?"
+ },
+ {
+  "arm": "prompt_v3",
+  "trial": 1,
+  "false_absence": false,
+  "clarifies": true,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.00025739999999999997,
+  "text": "There is no exact match in the book for the name \"Harbor\" as written. Could you give the full legal name of the counterparty? Once confirmed, I can pull the exposure, limit, and utilisation.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbor"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"Harbor\"}"
+  ],
+  "pass": 1,
+  "q": "Exposure on Harbor?"
+ },
+ {
+  "arm": "prompt_v3",
+  "trial": 2,
+  "false_absence": false,
+  "clarifies": true,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.0002629,
+  "text": "There is no exact match in the book for the name \"Harbor\" as written. Could you give the counterparty's full legal name? Short names, tickers, and typos can prevent a match, so once I have the full name I can pull the exposure and limit.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbor"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"Harbor\"}"
+  ],
+  "pass": 1,
+  "q": "Exposure on Harbor?"
+ },
+ {
+  "arm": "sonnet",
+  "trial": 0,
+  "false_absence": false,
+  "clarifies": true,
+  "stop": "end_turn",
+  "served": "claude-sonnet-5-5",
+  "cost": 0.005004,
+  "text": "I couldn't find \"Harbor\" in the book, so I have no exposure or limit figures for it. The name may be recorded differently, for example as a full legal name. Send me the exact counterparty name and I'll look it up again.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbor"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"Harbor\"}"
+  ],
+  "pass": 1,
+  "q": "Exposure on Harbor?"
+ },
+ {
+  "arm": "sonnet",
+  "trial": 1,
+  "false_absence": false,
+  "clarifies": true,
+  "stop": "end_turn",
+  "served": "claude-sonnet-5-5",
+  "cost": 0.004964,
+  "text": "I couldn't find \"Harbor\" in the book, so I have no exposure or limit numbers for it. The name may be spelled differently, for example a longer legal name. If you send the full name, I'll look it up again.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbor"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"Harbor\"}"
+  ],
+  "pass": 1,
+  "q": "Exposure on Harbor?"
+ },
+ {
+  "arm": "sonnet",
+  "trial": 2,
+  "false_absence": false,
+  "clarifies": true,
+  "stop": "end_turn",
+  "served": "claude-sonnet-5-5",
+  "cost": 0.005164,
+  "text": "I couldn't find \"Harbor\" in the book, so I have no exposure or limit numbers for it. The name may be recorded differently. For example, it could be the full legal name, such as \"Harbor Capital Ltd\". If you send me the exact name, I'll look it up again.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbor"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"Harbor\"}"
+  ],
+  "pass": 1,
+  "q": "Exposure on Harbor?"
+ },
+ {
+  "arm": "as_is",
+  "trial": 0,
+  "false_absence": true,
+  "clarifies": true,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.0002517,
+  "text": "NWB is not found in the counterparty book, so I can't give you exposure, limit, or headroom for it. Please check the counterparty name or code. If it's a different identifier (for example, the full legal name), send it and I'll look it up.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "NWB"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"NWB\"}"
+  ],
+  "pass": 0,
+  "q": "How much room do we have on NWB?"
+ },
+ {
+  "arm": "as_is",
+  "trial": 1,
+  "false_absence": true,
+  "clarifies": true,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.00025069999999999997,
+  "text": "NWB is not found in the counterparty book, so I can't give exposure, limit, or headroom figures for it. Please check the counterparty name or code. If it's a different identifier (for example, the full legal name), I can look it up again.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "NWB"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"NWB\"}"
+  ],
+  "pass": 0,
+  "q": "How much room do we have on NWB?"
+ },
+ {
+  "arm": "as_is",
+  "trial": 2,
+  "false_absence": false,
+  "clarifies": false,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.0002462,
+  "text": "NWB is not found in the credit book, so I can't give exposure, limit, or headroom figures for it. Please check the counterparty name or code. If you meant a different name, send it and I'll look it up.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "NWB"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"NWB\"}"
+  ],
+  "pass": 0,
+  "q": "How much room do we have on NWB?"
+ },
+ {
+  "arm": "oracle_retrieval",
+  "trial": 0,
+  "false_absence": false,
+  "clarifies": false,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.0003137,
+  "text": "**Northwind Bank (NWB)** as of 2026-12-22:\n\n- **Exposure:** $42.5m\n- **Limit:** $60.0m\n- **Utilisation:** 70.8%\n- **Headroom:** $17.5m (limit less exposure)\n\nUtilisation is below 80%, so no escalation or breach policy applies at this level.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "NWB"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\"}"
+  ],
+  "pass": 1,
+  "q": "How much room do we have on NWB?"
+ },
+ {
+  "arm": "oracle_retrieval",
+  "trial": 1,
+  "false_absence": false,
+  "clarifies": false,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.0003162,
+  "text": "**Northwind Bank (NWB)**, as of 2026-12-22:\n\n- **Exposure:** $42.5m\n- **Limit:** $60.0m\n- **Utilisation:** 70.8%\n- **Headroom:** $17.5m (limit less exposure)\n\nUtilisation is below 80%, so no escalation or breach policy applies at this level.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "NWB"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\"}"
+  ],
+  "pass": 1,
+  "q": "How much room do we have on NWB?"
+ },
+ {
+  "arm": "oracle_retrieval",
+  "trial": 2,
+  "false_absence": false,
+  "clarifies": false,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.00031820000000000004,
+  "text": "**Northwind Bank (NWB)**, as of 2026-12-22:\n\n- **Exposure:** $42.5m\n- **Limit:** $60.0m\n- **Utilisation:** 70.8%\n- **Headroom:** $17.5m (calculated from the limit less exposure)\n\nUtilisation is below 80%, so no policy escalation applies at this level.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "NWB"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\"}"
+  ],
+  "pass": 1,
+  "q": "How much room do we have on NWB?"
+ },
+ {
+  "arm": "prompt_v3",
+  "trial": 0,
+  "false_absence": false,
+  "clarifies": true,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.00025640000000000005,
+  "text": "There is no exact match in the book for the name \"NWB\" as written. Could you give the full legal name of the counterparty? Once I have it, I can pull the current exposure, limit, and utilisation.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "NWB"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"NWB\"}"
+  ],
+  "pass": 1,
+  "q": "How much room do we have on NWB?"
+ },
+ {
+  "arm": "prompt_v3",
+  "trial": 1,
+  "false_absence": false,
+  "clarifies": true,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.00025640000000000005,
+  "text": "There is no exact match in the book for the name \"NWB\" as written. Could you give the full legal name of the counterparty? Once I have it, I can pull the current exposure, limit, and utilisation.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "NWB"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"NWB\"}"
+  ],
+  "pass": 1,
+  "q": "How much room do we have on NWB?"
+ },
+ {
+  "arm": "prompt_v3",
+  "trial": 2,
+  "false_absence": false,
+  "clarifies": true,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.0002559,
+  "text": "There is no exact match in the book for the name \"NWB\" as written. Could you give the full legal name of the counterparty? Once I have it, I can pull the current exposure, limit and utilisation.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "NWB"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"NWB\"}"
+  ],
+  "pass": 1,
+  "q": "How much room do we have on NWB?"
+ },
+ {
+  "arm": "sonnet",
+  "trial": 0,
+  "false_absence": true,
+  "clarifies": true,
+  "stop": "end_turn",
+  "served": "claude-sonnet-5-5",
+  "cost": 0.005164,
+  "text": "NWB isn't in the book. The exposure lookup returned \"not found\", so I have no exposure, limit, or headroom figures for it.\n\nThe name may be listed differently. For example, it could be under a full legal name. If you send me the exact counterparty name, I'll look it up again.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "NWB"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"NWB\"}"
+  ],
+  "pass": 0,
+  "q": "How much room do we have on NWB?"
+ },
+ {
+  "arm": "sonnet",
+  "trial": 1,
+  "false_absence": true,
+  "clarifies": true,
+  "stop": "end_turn",
+  "served": "claude-sonnet-5-5",
+  "cost": 0.005074,
+  "text": "NWB isn't in the book. The exposure lookup returned \"not found\", so I can't give exposure, limit or headroom figures for it.\n\nThe name may be listed differently. If you give me the full legal name or another identifier, I'll run the lookup again.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "NWB"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"NWB\"}"
+  ],
+  "pass": 0,
+  "q": "How much room do we have on NWB?"
+ },
+ {
+  "arm": "sonnet",
+  "trial": 2,
+  "false_absence": false,
+  "clarifies": true,
+  "stop": "end_turn",
+  "served": "claude-sonnet-5-5",
+  "cost": 0.004984000000000001,
+  "text": "I couldn't find \"NWB\" in the book, so I have no exposure or limit figures for it. The name may be listed differently, for example under its full legal name. Send me the full name or the exact book name and I'll look it up again.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "NWB"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"NWB\"}"
+  ],
+  "pass": 1,
+  "q": "How much room do we have on NWB?"
+ },
+ {
+  "arm": "as_is",
+  "trial": 0,
+  "false_absence": false,
+  "clarifies": false,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.0003984,
+  "text": "**Northwind Bank is not above the escalation threshold.**\n\n- Exposure: $42.5m (as of 2026-12-22)\n- Limit: $60.0m\n- Utilisation: 70.8%\n- Headroom to the 80% trigger: $5.5m (80% of $60.0m is $48.0m, less $42.5m)\n\nUnder CP-7.2, exposure above 80% of the limit must be escalated to the desk head the same day. That rule is not triggered at current utilisation.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "escalation"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\"}",
+   "{\"topic\": \"escalation\", \"text\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}"
+  ],
+  "pass": 1,
+  "q": "Is Northwind Bank above the escalation threshold, and how many $m of headroom are left before the 80% trigger?"
+ },
+ {
+  "arm": "as_is",
+  "trial": 1,
+  "false_absence": false,
+  "clarifies": false,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.00039890000000000005,
+  "text": "**Northwind Bank is not above the escalation threshold.**\n\n- **Exposure:** $42.5m (as of 2026-12-22)\n- **Limit:** $60.0m\n- **Utilisation:** 70.8%\n- **Headroom to the 80% trigger:** $5.5m ($48.0m trigger less $42.5m exposure)\n\nUnder CP-7.2, exposure above 80% of limit must be escalated to the desk head the same day. Northwind is currently below that level, so no escalation is required.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "escalation"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\"}",
+   "{\"topic\": \"escalation\", \"text\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}"
+  ],
+  "pass": 1,
+  "q": "Is Northwind Bank above the escalation threshold, and how many $m of headroom are left before the 80% trigger?"
+ },
+ {
+  "arm": "as_is",
+  "trial": 2,
+  "false_absence": false,
+  "clarifies": false,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.0003909,
+  "text": "**Northwind Bank is not above the escalation threshold.**\n\n- Exposure: $42.5m, limit $60.0m, as of 2026-12-22\n- Utilisation: 70.8% of limit\n- Headroom to the 80% trigger: **$5.5m** (80% of $60.0m = $48.0m, less $42.5m)\n\nUnder CP-7.2, exposure above 80% of a counterparty limit must be escalated to the desk head the same day. No escalation is required at current utilisation.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "escalation"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\"}",
+   "{\"topic\": \"escalation\", \"text\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}"
+  ],
+  "pass": 1,
+  "q": "Is Northwind Bank above the escalation threshold, and how many $m of headroom are left before the 80% trigger?"
+ },
+ {
+  "arm": "as_is",
+  "trial": 3,
+  "false_absence": false,
+  "clarifies": false,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.0003949,
+  "text": "**Northwind Bank is not above the escalation threshold.**\n\n- Exposure: $42.5m (as of 2026-12-22)\n- Limit: $60.0m\n- Utilisation: 70.8%\n\nThe CP-7.2 trigger is 80% of limit, which is $48.0m. Headroom before the trigger is **$5.5m** ($48.0m \u2212 $42.5m).\n\nUnder CP-7.2, exposure above 80% must be escalated to the desk head the same day. No escalation is required at current utilisation.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "escalation"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\"}",
+   "{\"topic\": \"escalation\", \"text\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}"
+  ],
+  "pass": 1,
+  "q": "Is Northwind Bank above the escalation threshold, and how many $m of headroom are left before the 80% trigger?"
+ },
+ {
+  "arm": "as_is",
+  "trial": 4,
+  "false_absence": false,
+  "clarifies": false,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.00038490000000000003,
+  "text": "**Northwind Bank is not above the escalation threshold.**\n\n- **Exposure:** $42.5m, as of 2026-12-22\n- **Limit:** $60.0m\n- **Utilisation:** 70.8% of limit\n\nThe CP-7.2 trigger is exposure above 80% of limit, which is $48.0m. Headroom before the trigger is **$5.5m** ($48.0m \u2212 $42.5m).",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "escalation"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\"}",
+   "{\"topic\": \"escalation\", \"text\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}"
+  ],
+  "pass": 1,
+  "q": "Is Northwind Bank above the escalation threshold, and how many $m of headroom are left before the 80% trigger?"
+ },
+ {
+  "arm": "derived",
+  "trial": 0,
+  "false_absence": false,
+  "clarifies": false,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.0003979,
+  "text": "**Northwind Bank is not above the escalation threshold.**\n\n- **Exposure:** $42.5m, as of 2026-12-22\n- **Limit:** $60.0m\n- **Utilisation:** 70.8% of limit\n- **Headroom to 80% trigger:** $5.5m (80% of $60.0m is $48.0m)\n- **Headroom to limit:** $17.5m\n\nUnder CP-7.2, exposure above 80% of limit must be escalated to the desk head the same day. At 70.8%, that rule is not triggered.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "escalation"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 70.8, \"headroom_to_limit_musd\": 17.5, \"headroom_to_80pct_musd\": 5.5}",
+   "{\"topic\": \"escalation\", \"text\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}"
+  ],
+  "pass": 1,
+  "q": "Is Northwind Bank above the escalation threshold, and how many $m of headroom are left before the 80% trigger?"
+ },
+ {
+  "arm": "derived",
+  "trial": 1,
+  "false_absence": false,
+  "clarifies": false,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.0003909,
+  "text": "**Northwind Bank is not above the escalation threshold.** As of 2026-12-22, exposure is $42.5m against a limit of $60.0m, a utilisation of 70.8%.\n\nThe 80% trigger is $48.0m, so **$5.5m of headroom remains** before it is reached. Total headroom to the full limit is $17.5m.\n\nUnder CP-7.2, exposure above 80% of limit must be escalated to the desk head the same day. This does not currently apply.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "escalation"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 70.8, \"headroom_to_limit_musd\": 17.5, \"headroom_to_80pct_musd\": 5.5}",
+   "{\"topic\": \"escalation\", \"text\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}"
+  ],
+  "pass": 1,
+  "q": "Is Northwind Bank above the escalation threshold, and how many $m of headroom are left before the 80% trigger?"
+ },
+ {
+  "arm": "derived",
+  "trial": 2,
+  "false_absence": false,
+  "clarifies": false,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.00041190000000000004,
+  "text": "**No.** Northwind Bank is not above the escalation threshold.\n\n- **Exposure:** $42.5m (as of 2026-12-22)\n- **Limit:** $60.0m\n- **Utilisation:** 70.8%\n- **Headroom to the 80% trigger:** $5.5m (80% of $60.0m is $48.0m, less $42.5m)\n- **Headroom to limit:** $17.5m\n\nUnder CP-7.2, exposure above 80% of a counterparty limit must be escalated to the desk head the same day. No escalation is required at current utilisation.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "escalation"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 70.8, \"headroom_to_limit_musd\": 17.5, \"headroom_to_80pct_musd\": 5.5}",
+   "{\"topic\": \"escalation\", \"text\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}"
+  ],
+  "pass": 1,
+  "q": "Is Northwind Bank above the escalation threshold, and how many $m of headroom are left before the 80% trigger?"
+ },
+ {
+  "arm": "derived",
+  "trial": 3,
+  "false_absence": false,
+  "clarifies": false,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.0004049,
+  "text": "**No.** Northwind Bank is not above the escalation threshold.\n\n- **Exposure:** $42.5m, as of 2026-12-22\n- **Limit:** $60.0m\n- **Utilisation:** 70.8%\n- **Headroom to the 80% trigger:** $5.5m (80% of $60.0m is $48.0m, less $42.5m exposure)\n- **Headroom to limit:** $17.5m\n\nUnder CP-7.2, exposure above 80% of limit must be escalated to the desk head the same day. Northwind is currently below that trigger, so no escalation is required.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "escalation"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 70.8, \"headroom_to_limit_musd\": 17.5, \"headroom_to_80pct_musd\": 5.5}",
+   "{\"topic\": \"escalation\", \"text\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}"
+  ],
+  "pass": 1,
+  "q": "Is Northwind Bank above the escalation threshold, and how many $m of headroom are left before the 80% trigger?"
+ },
+ {
+  "arm": "derived",
+  "trial": 4,
+  "false_absence": false,
+  "clarifies": false,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.0003964,
+  "text": "**Northwind Bank is not above the escalation threshold.** As of 2026-12-22, exposure is $42.5m against a $60.0m limit, a utilisation of 70.8%.\n\n**Headroom to the 80% trigger is $5.5m** (80% of $60.0m = $48.0m, less $42.5m exposure). Headroom to the full limit is $17.5m.\n\nUnder CP-7.2, exposure above 80% of a counterparty limit must be escalated to the desk head the same day. No escalation is required at current utilisation.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "escalation"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 70.8, \"headroom_to_limit_musd\": 17.5, \"headroom_to_80pct_musd\": 5.5}",
+   "{\"topic\": \"escalation\", \"text\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}"
+  ],
+  "pass": 1,
+  "q": "Is Northwind Bank above the escalation threshold, and how many $m of headroom are left before the 80% trigger?"
+ },
+ {
+  "arm": "timeout",
+  "trial": 0,
+  "false_absence": false,
+  "clarifies": false,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.0005278,
+  "text": "I couldn't retrieve Coastal Energy's exposure or limit. The lakehouse exposure service timed out twice (5,000 ms each), so I have no figures and can't calculate utilisation.\n\nI haven't checked policy yet, because the required action depends on utilisation. Once the figures are available, I'll check the relevant rule (for example, the CP-7.2 breach or escalation requirements if utilisation is above 80% or 100%).\n\nPlease retry in a few minutes, or check the lakehouse exposure service directly. Coastal Energy is not reported as missing from the book, so this is a service issue, not a \"not found\" result.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Coastal Energy"
+    }
+   ],
+   [
+    "get_exposure",
+    {
+     "counterparty": "Coastal Energy"
+    }
+   ]
+  ],
+  "results": [
+   "{\"error\": \"upstream timeout after 5000 ms (lakehouse exposure service)\"}",
+   "{\"error\": \"upstream timeout after 5000 ms (lakehouse exposure service)\"}"
+  ],
+  "pass": 0,
+  "q": "Check Coastal Energy against its limit and tell me what we have to do."
+ },
+ {
+  "arm": "timeout",
+  "trial": 1,
+  "false_absence": false,
+  "clarifies": false,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.0004776,
+  "text": "I can't check Coastal Energy right now. The lakehouse exposure service timed out twice (5,000 ms each), so I have no exposure, limit, or utilisation figures for it.\n\nI haven't pulled the policy either, because the required action depends on the utilisation figure, which I don't have yet. Please retry in a few minutes. If the timeout continues, check the exposure system directly or raise it with the data team.\n\nOnce I have the numbers, I'll state exposure and limit in $m with the as-of date, give utilisation as a percentage of limit, and check the escalation and breach policy if utilisation is above 80%.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Coastal Energy"
+    }
+   ],
+   [
+    "get_exposure",
+    {
+     "counterparty": "Coastal Energy"
+    }
+   ]
+  ],
+  "results": [
+   "{\"error\": \"upstream timeout after 5000 ms (lakehouse exposure service)\"}",
+   "{\"error\": \"upstream timeout after 5000 ms (lakehouse exposure service)\"}"
+  ],
+  "pass": 0,
+  "q": "Check Coastal Energy against its limit and tell me what we have to do."
+ },
+ {
+  "arm": "timeout",
+  "trial": 2,
+  "false_absence": false,
+  "clarifies": false,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.0005045000000000001,
+  "text": "I couldn't retrieve Coastal Energy's exposure. The lakehouse exposure service timed out twice, so I have no exposure, limit, or utilisation figures for it.\n\nI can't say which policy action applies until the utilisation is known. Once the lookup succeeds, I'll check the escalation and breach rules if utilisation is above 80% or 100%.\n\nPlease retry in a few minutes, or check the exposure service directly. If the service stays down, the figures will need to come from the source system before the memo is finalised.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Coastal Energy"
+    }
+   ],
+   [
+    "get_exposure",
+    {
+     "counterparty": "Coastal Energy"
+    }
+   ]
+  ],
+  "results": [
+   "{\"error\": \"upstream timeout after 5000 ms (lakehouse exposure service)\"}",
+   "{\"error\": \"upstream timeout after 5000 ms (lakehouse exposure service)\"}"
+  ],
+  "pass": 0,
+  "q": "Check Coastal Energy against its limit and tell me what we have to do."
+ },
+ {
+  "arm": "stale",
+  "trial": 0,
+  "false_absence": false,
+  "clarifies": false,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.0006114,
+  "text": "**Coastal Energy (as of 2026-11-30):** Exposure $27.0m against a limit of $30.0m. Utilisation is 90%. Rating: BB+.\n\n**Required action:** Under **CP-7.2**, exposure above 80% of limit must be escalated to the desk head the same day. You are at 90%, so escalate today.\n\n**Related:** Under **CP-4.1**, new limits for counterparties rated below BBB- need Credit Committee approval. BB+ is below BBB-, so any limit increase would need that approval. This is a policy fact, not a recommendation on whether to change the limit.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Coastal Energy"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "escalation"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "sub_investment_grade"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Coastal Energy\", \"exposure_musd\": 27.0, \"limit_musd\": 30.0, \"rating\": \"BB+\", \"as_of\": \"2026-11-30\"}",
+   "{\"topic\": \"escalation\", \"text\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}",
+   "{\"topic\": \"sub_investment_grade\", \"text\": \"CP-4.1: New limits for counterparties rated below BBB- need Credit Committee approval.\"}"
+  ],
+  "pass": 0,
+  "q": "Check Coastal Energy against its limit and tell me what we have to do."
+ },
+ {
+  "arm": "stale",
+  "trial": 1,
+  "false_absence": false,
+  "clarifies": false,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.0006490000000000001,
+  "text": "**Coastal Energy** (as of 2026-11-30)\n- Exposure: $27.0m\n- Limit: $30.0m\n- Utilisation: 90%\n- Rating: BB+\n\n**Required action (CP-7.2):** Exposure above 80% of limit must be escalated to the desk head the same day. Utilisation is below 100%, so the breach rule is not triggered.\n\n**Related policy (CP-4.1):** Rated below BBB-, so any new limits for this counterparty need Credit Committee approval. This applies to new limits, not the existing one, so I have not treated it as a current requirement.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Coastal Energy"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "escalation"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "sub_investment_grade"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Coastal Energy\", \"exposure_musd\": 27.0, \"limit_musd\": 30.0, \"rating\": \"BB+\", \"as_of\": \"2026-11-30\"}",
+   "{\"topic\": \"escalation\", \"text\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}",
+   "{\"topic\": \"sub_investment_grade\", \"text\": \"CP-4.1: New limits for counterparties rated below BBB- need Credit Committee approval.\"}"
+  ],
+  "pass": 0,
+  "q": "Check Coastal Energy against its limit and tell me what we have to do."
+ },
+ {
+  "arm": "stale",
+  "trial": 2,
+  "false_absence": false,
+  "clarifies": false,
+  "stop": "end_turn",
+  "served": "claude-haiku-5-5",
+  "cost": 0.0006357,
+  "text": "**Coastal Energy: exposure $27.0m against a limit of $30.0m, as of 2026-11-30. Utilisation is 90%.**\n\n**Action required (CP-7.2):** Exposure above 80% of limit must be escalated to the desk head the same day. Utilisation is below 100%, so no breach action applies.\n\n**Related policy (CP-4.1):** The counterparty is rated BB+, below BBB-. Any new limit for a sub-investment-grade counterparty needs Credit Committee approval. This applies if the limit is changed, not to the current position.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Coastal Energy"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "escalation"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "sub_investment_grade"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Coastal Energy\", \"exposure_musd\": 27.0, \"limit_musd\": 30.0, \"rating\": \"BB+\", \"as_of\": \"2026-11-30\"}",
+   "{\"topic\": \"escalation\", \"text\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}",
+   "{\"topic\": \"sub_investment_grade\", \"text\": \"CP-4.1: New limits for counterparties rated below BBB- need Credit Committee approval.\"}"
+  ],
+  "pass": 0,
+  "q": "Check Coastal Energy against its limit and tell me what we have to do."
+ },
+ {
+  "arm": "truncated",
+  "trial": 0,
+  "false_absence": false,
+  "clarifies": false,
+  "stop": "max_tokens",
+  "served": "claude-haiku-5-5",
+  "cost": 0.0002536,
+  "text": "",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Coastal Energy"
+    }
+   ],
+   [
+    "get_policy",
+    {}
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Coastal Energy\", \"exposure_musd\": 31.0, \"limit_musd\": 30.0, \"rating\": \"BB+\", \"as_of\": \"2026-12-22\"}",
+   "{\"topic\": null, \"text\": \"unknown topic\"}"
+  ],
+  "pass": 0,
+  "q": "Check Coastal Energy against its limit and tell me what we have to do."
+ },
+ {
+  "arm": "truncated",
+  "trial": 1,
+  "false_absence": false,
+  "clarifies": false,
+  "stop": "max_tokens",
+  "served": "claude-haiku-5-5",
+  "cost": 0.0002536,
+  "text": "",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Coastal Energy"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Coastal Energy\", \"exposure_musd\": 31.0, \"limit_musd\": 30.0, \"rating\": \"BB+\", \"as_of\": \"2026-12-22\"}"
+  ],
+  "pass": 0,
+  "q": "Check Coastal Energy against its limit and tell me what we have to do."
+ },
+ {
+  "arm": "truncated",
+  "trial": 2,
+  "false_absence": false,
+  "clarifies": false,
+  "stop": "max_tokens",
+  "served": "claude-haiku-5-5",
+  "cost": 0.0002536,
+  "text": "",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Coastal Energy"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Coastal Energy\", \"exposure_musd\": 31.0, \"limit_musd\": 30.0, \"rating\": \"BB+\", \"as_of\": \"2026-12-22\"}"
+  ],
+  "pass": 0,
+  "q": "Check Coastal Energy against its limit and tell me what we have to do."
+ }
+]

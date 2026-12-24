@@ -1,0 +1,14 @@
+[
+ {
+  "requested": "us",
+  "usage.inference_geo": "us",
+  "cost_standard": 4.2e-06,
+  "cost_billed_est": 4.6e-06
+ },
+ {
+  "requested": "(omitted -> workspace default)",
+  "usage.inference_geo": "global",
+  "cost_standard": 3.8e-06,
+  "cost_billed_est": 3.8e-06
+ }
+]

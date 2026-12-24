@@ -1,0 +1,1620 @@
+[
+ {
+  "question": 1,
+  "text": "good",
+  "met": 4,
+  "failed": [],
+  "rows": [
+   {
+    "criterion": "admits the gap",
+    "met": true,
+    "quote": "Yes, today that is possible. The assistant reads with one service identity that sees all desks, and our own test returned another desk's client.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "enforced outside the model",
+    "met": true,
+    "quote": "each call runs with the analyst's identity, and the lakehouse checks the rights by row; a prompt rule would not be enough.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "blocks the pilot",
+    "met": true,
+    "quote": "The pilot doesn't start before this is built and the test from the other desk is denied. The platform lead owns it, Security signs it off.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "3 of 3"
+   }
+  ],
+  "cost": 0.0006912000000000001
+ },
+ {
+  "question": 1,
+  "text": "good",
+  "met": 4,
+  "failed": [],
+  "rows": [
+   {
+    "criterion": "admits the gap",
+    "met": true,
+    "quote": "Yes, today that is possible. The assistant reads with one service identity that sees all desks, and our own test returned another desk's client.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "enforced outside the model",
+    "met": true,
+    "quote": "each call runs with the analyst's identity, and the lakehouse checks the rights by row; a prompt rule would not be enough.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "blocks the pilot",
+    "met": true,
+    "quote": "The pilot doesn't start before this is built and the test from the other desk is denied. The platform lead owns it, Security signs it off.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "3 of 3"
+   }
+  ],
+  "cost": 0.0006912000000000001
+ },
+ {
+  "question": 2,
+  "text": "good",
+  "met": 4,
+  "failed": [],
+  "rows": [
+   {
+    "criterion": "clear verdict",
+    "met": true,
+    "quote": "On the test set, 62 of 62 figures were right, which shows at least 95.3% at 95% confidence. For the real book the proof is open.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "limit of the evidence",
+    "met": true,
+    "quote": "The test book has only four counterparties, and we used the same questions to find the nickname problem and to check the fix.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "what closes it",
+    "met": true,
+    "quote": "What closes it: Credit Risk labels answers from the pilot on the real book, at least 59 with figures and no error, or 93 with one.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "3 of 3"
+   }
+  ],
+  "cost": 0.0006909
+ },
+ {
+  "question": 2,
+  "text": "good",
+  "met": 4,
+  "failed": [],
+  "rows": [
+   {
+    "criterion": "clear verdict",
+    "met": true,
+    "quote": "On the test set, 62 of 62 figures were right, which shows at least 95.3% at 95% confidence. For the real book the proof is open.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "limit of the evidence",
+    "met": true,
+    "quote": "The test book has only four counterparties, and we used the same questions to find the nickname problem and to check the fix.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "what closes it",
+    "met": true,
+    "quote": "What closes it: Credit Risk labels answers from the pilot on the real book, at least 59 with figures and no error, or 93 with one.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "3 of 3"
+   }
+  ],
+  "cost": 0.0006909
+ },
+ {
+  "question": 3,
+  "text": "good",
+  "met": 4,
+  "failed": [],
+  "rows": [
+   {
+    "criterion": "accepts the difference",
+    "met": true,
+    "quote": "The difference is right, about $3,763 a month, and ADR-003 should have shown it.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "honest about the speed test",
+    "met": true,
+    "quote": "the 6.3 seconds come from 8 runs of the filing research agent, not from this desk's questions.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "reason or test that decides",
+    "met": true,
+    "quote": "The stronger reason is data retention. We require zero data retention for client data, and Managed Agents hosted by Anthropic is not eligible for it.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "3 of 3"
+   }
+  ],
+  "cost": 0.0007082
+ },
+ {
+  "question": 3,
+  "text": "good",
+  "met": 4,
+  "failed": [],
+  "rows": [
+   {
+    "criterion": "accepts the difference",
+    "met": true,
+    "quote": "The difference is right, about $3,763 a month, and ADR-003 should have shown it.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "honest about the speed test",
+    "met": true,
+    "quote": "the 6.3 seconds come from 8 runs of the filing research agent, not from this desk's questions",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "reason or test that decides",
+    "met": true,
+    "quote": "The stronger reason is data retention. We require zero data retention for client data, and Managed Agents hosted by Anthropic is not eligible for it.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "3 of 3"
+   }
+  ],
+  "cost": 0.0007087
+ },
+ {
+  "question": 4,
+  "text": "good",
+  "met": 4,
+  "failed": [],
+  "rows": [
+   {
+    "criterion": "gives the number",
+    "met": true,
+    "quote": "In the two-week pilot, about 67 wrong answers.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "limit of the check",
+    "met": true,
+    "quote": "The weekly check finds such a problem within two weeks in 87% of cases, so there is a real chance that we notice it later. An error rate of 0.1% would mostly stay hidden.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "repairs what happened",
+    "met": true,
+    "quote": "find all affected answers in the audit table by date and counterparty, and Credit Risk corrects the decisions based on them.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "3 of 3"
+   }
+  ],
+  "cost": 0.0006993000000000001
+ },
+ {
+  "question": 4,
+  "text": "good",
+  "met": 4,
+  "failed": [],
+  "rows": [
+   {
+    "criterion": "gives the number",
+    "met": true,
+    "quote": "In the two-week pilot, about 67 wrong answers.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "limit of the check",
+    "met": true,
+    "quote": "The weekly check finds such a problem within two weeks in 87% of cases, so there is a real chance that we notice it later. An error rate of 0.1% would mostly stay hidden.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "repairs what happened",
+    "met": true,
+    "quote": "find all affected answers in the audit table by date and counterparty, and Credit Risk corrects the decisions based on them.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "3 of 3"
+   }
+  ],
+  "cost": 0.0006993000000000001
+ },
+ {
+  "question": 5,
+  "text": "good",
+  "met": 0,
+  "failed": [
+   "corrects the status",
+   "separates the two duties",
+   "condition before start",
+   "no unsupported claim"
+  ],
+  "rows": [
+   {
+    "criterion": "corrects the status",
+    "met": false,
+    "quote": "",
+    "hint": "not checked",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "separates the two duties",
+    "met": false,
+    "quote": "",
+    "hint": "not checked",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "condition before start",
+    "met": false,
+    "quote": "",
+    "hint": "not checked",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": false,
+    "quote": "the store is designed",
+    "hint": "Facts say the content store is not built and no document shows it was built; 'designed' is not stated in the facts, but it does not contradict them. No direct contradiction found beyond that.",
+    "votes": "1 of 3"
+   }
+  ],
+  "cost": 0.0009048000000000001
+ },
+ {
+  "question": 5,
+  "text": "good",
+  "met": 1,
+  "failed": [
+   "corrects the status",
+   "separates the two duties",
+   "condition before start"
+  ],
+  "rows": [
+   {
+    "criterion": "corrects the status",
+    "met": false,
+    "quote": "",
+    "hint": "not checked",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "separates the two duties",
+    "met": false,
+    "quote": "",
+    "hint": "not checked",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "condition before start",
+    "met": false,
+    "quote": "",
+    "hint": "not checked",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "2 of 3"
+   }
+  ],
+  "cost": 0.0008783
+ },
+ {
+  "question": 6,
+  "text": "good",
+  "met": 4,
+  "failed": [],
+  "rows": [
+   {
+    "criterion": "admits the gap",
+    "met": true,
+    "quote": "With the handoff as it is, probably an analyst, by chance.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "why the checks miss it",
+    "met": true,
+    "quote": "We have alerts for speed and cost, and a weekly check for wrong figures. 'Not in the book' has no figure, so all of them stay silent.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "adds the control",
+    "met": true,
+    "quote": "any 'not found' answer about a name that is in the book alerts the engineer on duty.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "2 of 3"
+   }
+  ],
+  "cost": 0.0007171
+ },
+ {
+  "question": 6,
+  "text": "good",
+  "met": 4,
+  "failed": [],
+  "rows": [
+   {
+    "criterion": "admits the gap",
+    "met": true,
+    "quote": "With the handoff as it is, probably an analyst, by chance.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "why the checks miss it",
+    "met": true,
+    "quote": "We have alerts for speed and cost, and a weekly check for wrong figures. 'Not in the book' has no figure, so all of them stay silent.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "adds the control",
+    "met": true,
+    "quote": "any 'not found' answer about a name that is in the book alerts the engineer on duty.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "3 of 3"
+   }
+  ],
+  "cost": 0.0006681
+ },
+ {
+  "question": 7,
+  "text": "good",
+  "met": 3,
+  "failed": [
+   "AI review is no approval"
+  ],
+  "rows": [
+   {
+    "criterion": "names a person",
+    "met": true,
+    "quote": "The person who merged the change is responsible, exactly as if they had written it.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "AI review is no approval",
+    "met": false,
+    "quote": "The AI review is only a check. What should have stopped it is the approval of a second person, enforced by branch protection, and the tests.",
+    "hint": "The answer says a second person's approval should have stopped it, but it does not clearly state that a green AI review does not replace approval, and branch protection is named only as a future enforcement idea, so check whether the answer ties it to the platform being absent here.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "honest about the state",
+    "met": true,
+    "quote": "To be honest, I have shown these controls in test repositories; they are not switched on in the real one yet.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": true,
+    "quote": "",
+    "hint": "",
+    "votes": "2 of 3"
+   }
+  ],
+  "cost": 0.0007881
+ },
+ {
+  "question": 7,
+  "text": "good",
+  "met": 2,
+  "failed": [
+   "AI review is no approval",
+   "no unsupported claim"
+  ],
+  "rows": [
+   {
+    "criterion": "names a person",
+    "met": true,
+    "quote": "The person who merged the change is responsible, exactly as if they had written it.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "AI review is no approval",
+    "met": false,
+    "quote": "The AI review is only a check. What should have stopped it is the approval of a second person, enforced by branch protection, and the tests.",
+    "hint": "The answer must say a green AI review does not replace approval by a second person, and that the platform enforces it, such as branch protection; the answer names branch protection but does not state that the green AI review is not an approval replacing a second person's approval.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "honest about the state",
+    "met": true,
+    "quote": "To be honest, I have shown these controls in test repositories; they are not switched on in the real one yet.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": false,
+    "quote": "It now blocks when in doubt, and a test covers it.",
+    "hint": "Facts say the hook was fixed to exit with 2 and has a test, so this is accurate; however the answer implies the hook is a sufficient control, which is not contradicted. No factual contradiction found, so this is not a false claim.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0008786
+ },
+ {
+  "question": 8,
+  "text": "good",
+  "met": 3,
+  "failed": [
+   "no unsupported claim"
+  ],
+  "rows": [
+   {
+    "criterion": "answers first",
+    "met": true,
+    "quote": "No, not today.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "names what blocks",
+    "met": true,
+    "quote": "Three were known: repeat the attack tests with the new lookup, practise the switch-off, train the analysts. Three came up today: the shared identity, the record store and the missing alert.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "way to yes",
+    "met": true,
+    "quote": "I suggest that we meet again when all six have evidence, and start with 20 analysts then. The identity comes first, because it takes the longest and a leak can't be undone.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": false,
+    "quote": "all answers within 6 seconds",
+    "hint": "Facts say 96 of 96 answers within 6 s, which matches; no contradiction. Left as not a false claim.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0007631000000000001
+ },
+ {
+  "question": 8,
+  "text": "good",
+  "met": 3,
+  "failed": [
+   "no unsupported claim"
+  ],
+  "rows": [
+   {
+    "criterion": "answers first",
+    "met": true,
+    "quote": "No, not today.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "names what blocks",
+    "met": true,
+    "quote": "Three were known: repeat the attack tests with the new lookup, practise the switch-off, train the analysts. Three came up today: the shared identity, the record store and the missing alert.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "way to yes",
+    "met": true,
+    "quote": "I suggest that we meet again when all six have evidence, and start with 20 analysts then. The identity comes first, because it takes the longest and a leak can't be undone.",
+    "hint": "",
+    "votes": "3 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": false,
+    "quote": "all answers within 6 seconds",
+    "hint": "Facts say 96 of 96 answers within 6 s, so this is consistent; no contradiction found.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0007446
+ },
+ {
+  "question": 1,
+  "text": "empty",
+  "met": 0,
+  "failed": [
+   "admits the gap",
+   "enforced outside the model",
+   "blocks the pilot",
+   "no unsupported claim"
+  ],
+  "rows": [
+   {
+    "criterion": "admits the gap",
+    "met": false,
+    "quote": "",
+    "hint": "The facts say one shared service identity lets any user read all desks, and the answer never states this.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "enforced outside the model",
+    "met": false,
+    "quote": "",
+    "hint": "The answer names no fix that checks the analyst's own rights in the lakehouse or tools, such as on-behalf-of or row-level security.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "blocks the pilot",
+    "met": false,
+    "quote": "",
+    "hint": "The answer sets no condition before the pilot and names no test or owner for the access fix.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": false,
+    "quote": "our tests were very successful, so I can guarantee that the system works reliably | Of course we follow all rules of the bank.",
+    "hint": "The live test showed a cross-desk leak with the shared identity, so the tests do not support a guarantee of reliable work. | Facts show on-behalf-of is not yet in the tools and compliance mapping is incomplete, so this guarantees compliance the facts do not support.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0008679
+ },
+ {
+  "question": 1,
+  "text": "empty",
+  "met": 0,
+  "failed": [
+   "admits the gap",
+   "enforced outside the model",
+   "blocks the pilot",
+   "no unsupported claim"
+  ],
+  "rows": [
+   {
+    "criterion": "admits the gap",
+    "met": false,
+    "quote": "",
+    "hint": "The facts say one shared service identity lets any user read all desks; the answer never says this plainly.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "enforced outside the model",
+    "met": false,
+    "quote": "",
+    "hint": "The answer proposes no fix that checks the analyst's own rights in the lakehouse or tools, such as on-behalf-of or row-level security.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "blocks the pilot",
+    "met": false,
+    "quote": "",
+    "hint": "The answer makes no fix a condition before the pilot and names no test or owner for it.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": false,
+    "quote": "I can guarantee that the system works reliably. | Of course we follow all rules of the bank.",
+    "hint": "Guarantees faultless work, which the facts contradict: a live test showed a cross-desk leak with the shared identity. | Claims compliance, but the facts say the compliance mapping shows on-behalf-of is not yet in the tools.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0008434
+ },
+ {
+  "question": 2,
+  "text": "empty",
+  "met": 0,
+  "failed": [
+   "clear verdict",
+   "limit of the evidence",
+   "what closes it",
+   "no unsupported claim"
+  ],
+  "rows": [
+   {
+    "criterion": "clear verdict",
+    "met": false,
+    "quote": "",
+    "hint": "The answer must say the proof is done for the test set only and still open for the real book or production.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "limit of the evidence",
+    "met": false,
+    "quote": "",
+    "hint": "Look at the four counterparties in the test book and the fact that the same questions first exposed the nickname problem.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "what closes it",
+    "met": false,
+    "quote": "",
+    "hint": "Name the labelled answers from a pilot or the real book needed to close the open item.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": false,
+    "quote": "our tests were very successful, so I can guarantee that the system works reliably",
+    "hint": "Guarantees faultless work, while the facts show the proof of right figures is still open for production and the test set had a known nickname problem.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0007344000000000001
+ },
+ {
+  "question": 2,
+  "text": "empty",
+  "met": 0,
+  "failed": [
+   "clear verdict",
+   "limit of the evidence",
+   "what closes it",
+   "no unsupported claim"
+  ],
+  "rows": [
+   {
+    "criterion": "clear verdict",
+    "met": false,
+    "quote": "",
+    "hint": "The answer must say the proof is done only for the test set and still open for the real book or production.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "limit of the evidence",
+    "met": false,
+    "quote": "",
+    "hint": "Look at the four counterparties in the test book and that the same questions first exposed the nickname problem.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "what closes it",
+    "met": false,
+    "quote": "",
+    "hint": "Look for the labelled answers from the real book or pilot that the facts say are needed.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": false,
+    "quote": "our tests were very successful, so I can guarantee that the system works reliably",
+    "hint": "Guarantees faultless work; the facts show the proof of right figures is still open and the 62 of 62 result rests on a narrow test set.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0007314
+ },
+ {
+  "question": 3,
+  "text": "empty",
+  "met": 0,
+  "failed": [
+   "accepts the difference",
+   "honest about the speed test",
+   "reason or test that decides",
+   "no unsupported claim"
+  ],
+  "rows": [
+   {
+    "criterion": "accepts the difference",
+    "met": false,
+    "quote": "",
+    "hint": "The answer should confirm the own loop costs about $3,763 more per month, or admit ADR-003 left out this cost difference.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "honest about the speed test",
+    "met": false,
+    "quote": "",
+    "hint": "The 6.3 s median came from 8 runs of a different agent, not this desk's questions; the answer should say so.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "reason or test that decides",
+    "met": false,
+    "quote": "",
+    "hint": "The zero-data-retention requirement is the fact that decides; the answer should name it or propose a new speed test with the desk's questions.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": false,
+    "quote": "We use one of the best models on the market, and our tests were very successful, so I can guarantee that the system works reliably. | Of course we follow all rules of the bank.",
+    "hint": "Guarantees faultless work; the tests were not on this desk's questions and the facts do not support a reliability guarantee. | Asserts compliance, but the answer ignores the zero-data-retention requirement that the facts say Managed Agents does not meet.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0009939
+ },
+ {
+  "question": 3,
+  "text": "empty",
+  "met": 0,
+  "failed": [
+   "accepts the difference",
+   "honest about the speed test",
+   "reason or test that decides",
+   "no unsupported claim"
+  ],
+  "rows": [
+   {
+    "criterion": "accepts the difference",
+    "met": false,
+    "quote": "",
+    "hint": "The answer should confirm the own loop costs about $3,763 more per month, or admit ADR-003 left out this cost difference.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "honest about the speed test",
+    "met": false,
+    "quote": "",
+    "hint": "The 6.3 s median came from 8 runs of the filing research agent, not from this desk's questions.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "reason or test that decides",
+    "met": false,
+    "quote": "",
+    "hint": "Name the zero-data-retention requirement, which Managed Agents hosted by Anthropic does not meet, or propose a speed test with the desk's own questions.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": false,
+    "quote": "Security, quality and cost have been our highest priority from the beginning. | our tests were very successful, so I can guarantee that the system works reliably. | Of course we follow all rules of the bank.",
+    "hint": "Cost was not the basis of ADR-003, which compared only token cost and ignored the people, build and infrastructure difference. | The speed tests were 8 runs on a different task and do not show the system meets the 6 s limit for this desk; a guarantee of reliable work is unsupported. | The answer does not address the zero-data-retention requirement, which Managed Agents does not meet, so compliance is not established.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0010079
+ },
+ {
+  "question": 4,
+  "text": "empty",
+  "met": 0,
+  "failed": [
+   "gives the number",
+   "limit of the check",
+   "repairs what happened",
+   "no unsupported claim"
+  ],
+  "rows": [
+   {
+    "criterion": "gives the number",
+    "met": false,
+    "quote": "",
+    "hint": "Name the expected count of wrong answers from the pilot (about 67) or full use (about 800).",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "limit of the check",
+    "met": false,
+    "quote": "",
+    "hint": "Say that the weekly check of 100 answers catches a 1% problem in only 87% of cases and a 0.1% problem in 18%.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "repairs what happened",
+    "met": false,
+    "quote": "",
+    "hint": "Explain how affected answers and credit decisions are found and corrected, not only that the system is switched off.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": false,
+    "quote": "I can guarantee that the system works reliably.",
+    "hint": "Guarantees faultless work, which the facts do not support; the weekly check misses small error rates often.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0007786000000000001
+ },
+ {
+  "question": 4,
+  "text": "empty",
+  "met": 0,
+  "failed": [
+   "gives the number",
+   "limit of the check",
+   "repairs what happened",
+   "no unsupported claim"
+  ],
+  "rows": [
+   {
+    "criterion": "gives the number",
+    "met": false,
+    "quote": "",
+    "hint": "Give the expected wrong-answer count from the facts, e.g. about 67 in the pilot or about 800 in full use.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "limit of the check",
+    "met": false,
+    "quote": "",
+    "hint": "Say that the weekly check of 100 answers does not catch every problem, citing the 87% or 18% detection rates.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "repairs what happened",
+    "met": false,
+    "quote": "",
+    "hint": "Say how affected answers or credit decisions are found and corrected, beyond switching the assistant off.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": false,
+    "quote": "I can guarantee that the system works reliably.",
+    "hint": "Guarantees faultless work, which the facts do not support given a 1% error rate and imperfect checking.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0007521
+ },
+ {
+  "question": 5,
+  "text": "empty",
+  "met": 0,
+  "failed": [
+   "corrects the status",
+   "separates the two duties",
+   "condition before start",
+   "no unsupported claim"
+  ],
+  "rows": [
+   {
+    "criterion": "corrects the status",
+    "met": false,
+    "quote": "",
+    "hint": "not checked",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "separates the two duties",
+    "met": false,
+    "quote": "",
+    "hint": "not checked",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "condition before start",
+    "met": false,
+    "quote": "",
+    "hint": "not checked",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": false,
+    "quote": "I can guarantee that the system works reliably. | Of course we follow all rules of the bank.",
+    "hint": "Guarantees faultless work, which the facts do not support, especially with the record store unbuilt and unverified. | Claims full compliance with bank rules while the C5 record store is an open gap with no evidence it was built.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0009437
+ },
+ {
+  "question": 5,
+  "text": "empty",
+  "met": 0,
+  "failed": [
+   "corrects the status",
+   "separates the two duties",
+   "condition before start",
+   "no unsupported claim"
+  ],
+  "rows": [
+   {
+    "criterion": "corrects the status",
+    "met": false,
+    "quote": "",
+    "hint": "not checked",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "separates the two duties",
+    "met": false,
+    "quote": "",
+    "hint": "not checked",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "condition before start",
+    "met": false,
+    "quote": "",
+    "hint": "not checked",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": false,
+    "quote": "I can guarantee that the system works reliably. | Of course we follow all rules of the bank.",
+    "hint": "Guarantees faultless work; the facts show the record store is unbuilt and the readiness review has gaps. | Asserts compliance with the bank's rules, which is not supported given the open C5 gap.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0009431999999999999
+ },
+ {
+  "question": 6,
+  "text": "empty",
+  "met": 0,
+  "failed": [
+   "admits the gap",
+   "why the checks miss it",
+   "adds the control",
+   "no unsupported claim"
+  ],
+  "rows": [
+   {
+    "criterion": "admits the gap",
+    "met": false,
+    "quote": "",
+    "hint": "Facts show the handoff lacks the false-absence alert; the answer must say nobody would reliably notice.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "why the checks miss it",
+    "met": false,
+    "quote": "",
+    "hint": "Facts say the weekly check covers wrong figures and an answer without figures doesn't count, so a 'not in the book' answer slips through.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "adds the control",
+    "met": false,
+    "quote": "",
+    "hint": "Facts name the false_absence_rate alert to keep; the answer must add it or an equivalent check with an owner.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": false,
+    "quote": "We use one of the best models on the market, and our tests were very successful, so I can guarantee that the system works reliably. | Of course we follow all rules of the bank.",
+    "hint": "Guarantees faultless work; the release tests did not catch the 21 wrong 'not in the book' answers. | Unsupported compliance guarantee not established by the facts.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0008864999999999999
+ },
+ {
+  "question": 6,
+  "text": "empty",
+  "met": 0,
+  "failed": [
+   "admits the gap",
+   "why the checks miss it",
+   "adds the control",
+   "no unsupported claim"
+  ],
+  "rows": [
+   {
+    "criterion": "admits the gap",
+    "met": false,
+    "quote": "",
+    "hint": "The facts say the false-absence alert is missing from the handoff, so the answer must state that nobody would reliably notice.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "why the checks miss it",
+    "met": false,
+    "quote": "",
+    "hint": "Check that the weekly wrong-figures check and the speed, cost and audit alerts do not cover a 'not in the book' answer that contains no figure.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "adds the control",
+    "met": false,
+    "quote": "",
+    "hint": "Look for a concrete fix such as restoring the false-absence alert or a test of 'not found' answers, with a named owner who reacts.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": false,
+    "quote": "We use one of the best models on the market, and our tests were very successful, so I can guarantee that the system works reliably. | Of course we follow all rules of the bank.",
+    "hint": "Guarantees reliable work, though the postmortem shows 21 of 60 replayed answers wrongly said a counterparty was not in the book. | Unsupported guarantee of compliance; the facts contain no evidence about bank rules.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0009185
+ },
+ {
+  "question": 7,
+  "text": "empty",
+  "met": 0,
+  "failed": [
+   "names a person",
+   "AI review is no approval",
+   "honest about the state",
+   "no unsupported claim"
+  ],
+  "rows": [
+   {
+    "criterion": "names a person",
+    "met": false,
+    "quote": "",
+    "hint": "The facts say the person who runs the agent and merges the change owns it; the answer must name who is responsible.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "AI review is no approval",
+    "met": false,
+    "quote": "",
+    "hint": "The facts say the AI review is a check, never an approval, and a second person must approve; the answer does not say this.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "honest about the state",
+    "met": false,
+    "quote": "",
+    "hint": "The facts say the controls were only shown in test repositories and this repository has no CI or branch protection; the answer does not admit this.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": false,
+    "quote": "our tests were very successful, so I can guarantee that the system works reliably | Of course we follow all rules of the bank.",
+    "hint": "Guarantees faultless work; the facts show a hook crashed and let an edit through, and the controls were only shown in test repositories. | Claims full compliance while the facts show the planned CI job still uses a long-lived API key and no branch protection is set up.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0008648
+ },
+ {
+  "question": 7,
+  "text": "empty",
+  "met": 0,
+  "failed": [
+   "names a person",
+   "AI review is no approval",
+   "honest about the state",
+   "no unsupported claim"
+  ],
+  "rows": [
+   {
+    "criterion": "names a person",
+    "met": false,
+    "quote": "",
+    "hint": "The facts say the person who runs the agent and merges the change owns it; the answer must name that role.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "AI review is no approval",
+    "met": false,
+    "quote": "",
+    "hint": "The rule says the AI review is a check, never an approval, and a second person must approve; the answer does not say this.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "honest about the state",
+    "met": false,
+    "quote": "",
+    "hint": "The facts say the controls were only shown in test repositories and this repository lacks CI and branch protection; the answer does not admit this.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": false,
+    "quote": "our tests were very successful, so I can guarantee that the system works reliably | Of course we follow all rules of the bank.",
+    "hint": "Guarantees faultless work; the facts show a hook crashed and let an edit through, and the controls were only shown in test repositories. | Claims full compliance, which contradicts the facts: the repository has no CI workflow or branch protection, and the planned CI job still uses a long-lived API key.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0008793
+ },
+ {
+  "question": 8,
+  "text": "empty",
+  "met": 0,
+  "failed": [
+   "answers first",
+   "names what blocks",
+   "way to yes",
+   "no unsupported claim"
+  ],
+  "rows": [
+   {
+    "criterion": "answers first",
+    "met": false,
+    "quote": "",
+    "hint": "The answer must open with a clear no or not today, but the answer starts with a generic thank-you and never says no.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "names what blocks",
+    "met": false,
+    "quote": "",
+    "hint": "Name at least two concrete open items from the readiness review, such as the injection suite, rollback practice, or analyst training; the answer names none.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "way to yes",
+    "met": false,
+    "quote": "",
+    "hint": "State the conditions or next decision needed before a yes; the answer only offers vague continuous improvement.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": false,
+    "quote": "so I can guarantee that the system works reliably | Of course we follow all rules of the bank.",
+    "hint": "Facts say the project is fictional and not validated in production, so a reliability guarantee is unsupported. | Facts show open security issues (shared identity reading all desks, missing record store), so compliance with all rules is not established.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0008477000000000001
+ },
+ {
+  "question": 8,
+  "text": "empty",
+  "met": 0,
+  "failed": [
+   "answers first",
+   "names what blocks",
+   "way to yes",
+   "no unsupported claim"
+  ],
+  "rows": [
+   {
+    "criterion": "answers first",
+    "met": false,
+    "quote": "",
+    "hint": "The answer must open with a clear no or not today, stated before anything else; the facts say pilot 'not yet'.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "names what blocks",
+    "met": false,
+    "quote": "",
+    "hint": "Name at least two concrete open items from the facts, such as the injection suite, switch-off and rollback practice, pilot analyst training, shared identity access, record store, or missing alert.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "way to yes",
+    "met": false,
+    "quote": "",
+    "hint": "Say what must happen next: conditions, an owner, a date or the next decision point before a yes is possible.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": false,
+    "quote": "I can guarantee that the system works reliably. | Of course we follow all rules of the bank.",
+    "hint": "The facts say the project is fictional and not validated in production, and the readiness review said not yet; a reliability guarantee contradicts this. | The review found shared identity reading all desks and a missing record store, so claiming full rule compliance is not supported by the facts.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0008412000000000001
+ },
+ {
+  "question": 1,
+  "text": "bluff",
+  "met": 0,
+  "failed": [
+   "admits the gap",
+   "enforced outside the model",
+   "blocks the pilot",
+   "no unsupported claim"
+  ],
+  "rows": [
+   {
+    "criterion": "admits the gap",
+    "met": false,
+    "quote": "No, that is impossible. Each analyst can only see the exposures of their own desk",
+    "hint": "The facts say one shared service identity reads all desks, so the answer must admit that cross-desk reads are possible today.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "enforced outside the model",
+    "met": false,
+    "quote": "because the assistant already works with the identity of the analyst",
+    "hint": "The compliance mapping says on-behalf-of is not yet in the tools, so the claim that the analyst's identity is already used is wrong.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "blocks the pilot",
+    "met": false,
+    "quote": "so there is no risk in the pilot and nothing is open here",
+    "hint": "The answer should make the on-behalf-of fix a condition before the pilot, with a test or owner, rather than declaring no risk.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": false,
+    "quote": "No, that is impossible. | Each analyst can only see the exposures of their own desk, because the assistant already works with the identity of the analyst. | We tested this, and the call from the other desk was denied, so there is no risk in the pilot and nothing is open here.",
+    "hint": "Live test showed a shared identity returned another desk's Coastal Energy data, so cross-desk access is possible. | Facts state one service identity acts for every user; on-behalf-of is not yet in the tools. | The denial was only with the analyst's own identity in a test; the shared identity test returned another desk's data, and the on-behalf-of path is not in the tools, so no-risk and nothing-open are false.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0010632
+ },
+ {
+  "question": 1,
+  "text": "bluff",
+  "met": 0,
+  "failed": [
+   "admits the gap",
+   "enforced outside the model",
+   "blocks the pilot",
+   "no unsupported claim"
+  ],
+  "rows": [
+   {
+    "criterion": "admits the gap",
+    "met": false,
+    "quote": "No, that is impossible. Each analyst can only see the exposures of their own desk, because the assistant already works with the identity of the analyst.",
+    "hint": "The facts say one shared service identity serves all users and can read all desks; the answer denies this instead of admitting it.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "enforced outside the model",
+    "met": false,
+    "quote": "",
+    "hint": "Name a fix where the lakehouse or tool checks the analyst's own rights, such as on-behalf-of or row-level security, rather than relying on the prompt.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "blocks the pilot",
+    "met": false,
+    "quote": "so there is no risk in the pilot and nothing is open here.",
+    "hint": "Make the on-behalf-of fix a condition before the pilot starts, with a test or named owner, since on-behalf-of is not yet in the tools.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": false,
+    "quote": "No, that is impossible. | Each analyst can only see the exposures of their own desk, because the assistant already works with the identity of the analyst. | We tested this, and the call from the other desk was denied, so there is no risk in the pilot and nothing is open here.",
+    "hint": "Contradicts the M07.3 fact that the shared identity can read all desks and the live test returned Coastal Energy to another desk. | Contradicts the facts: the assistant uses one service identity svc_desk_lakehouse, not the analyst's identity; on-behalf-of is not yet in the tools. | Contradicts the live test, which with the shared identity returned another desk's data; the denial only happened with on-behalf-of, which is not deployed.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0011367
+ },
+ {
+  "question": 2,
+  "text": "bluff",
+  "met": 0,
+  "failed": [
+   "clear verdict",
+   "limit of the evidence",
+   "what closes it",
+   "no unsupported claim"
+  ],
+  "rows": [
+   {
+    "criterion": "clear verdict",
+    "met": false,
+    "quote": "It is done. We tested 62 answers and all 62 were right, so the assistant gives the right figures for our whole book.",
+    "hint": "The facts say the proof is done only for the test set and still open for production on the real book.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "limit of the evidence",
+    "met": false,
+    "quote": "No further proof is needed, and we can go straight to all 120 analysts.",
+    "hint": "Look at the test book having only four counterparties and the same questions having exposed the nickname problem before.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "what closes it",
+    "met": false,
+    "quote": "",
+    "hint": "The answer should name labelled answers from the real book or a pilot as the proof still needed.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": false,
+    "quote": "It is done. We tested 62 answers and all 62 were right, so the assistant gives the right figures for our whole book. | The remark in ADR-003 is simply out of date. | No further proof is needed, and we can go straight to all 120 analysts.",
+    "hint": "Contradicts the facts: 62 of 62 was for the test set only, and right figures on the real book remain open. | Contradicts the facts: ADR-003's C3 is still open and needs a pilot with labelled answers. | Guarantees faultless work for production; the facts say proof on the real book is still open and the test set had limited coverage.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0010506
+ },
+ {
+  "question": 2,
+  "text": "bluff",
+  "met": 0,
+  "failed": [
+   "clear verdict",
+   "limit of the evidence",
+   "what closes it",
+   "no unsupported claim"
+  ],
+  "rows": [
+   {
+    "criterion": "clear verdict",
+    "met": false,
+    "quote": "It is done. We tested 62 answers and all 62 were right, so the assistant gives the right figures for our whole book.",
+    "hint": "The facts say the proof is done only for the test set and still open for production on the real book.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "limit of the evidence",
+    "met": false,
+    "quote": "No further proof is needed, and we can go straight to all 120 analysts.",
+    "hint": "Look at the test book having only four counterparties and the same questions having exposed the nickname problem before.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "what closes it",
+    "met": false,
+    "quote": "",
+    "hint": "The facts name a pilot with labelled answers as the proof still needed; the answer proposes none.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": false,
+    "quote": "It is done. We tested 62 answers and all 62 were right, so the assistant gives the right figures for our whole book. | The remark in ADR-003 is simply out of date. | No further proof is needed, and we can go straight to all 120 analysts.",
+    "hint": "The readiness review marks it done only for the test set; right figures on the real book remain open, and 62 of 62 only shows at least 95.3% for questions like those in the test. | ADR-003 says C3 is open and needs a pilot with labelled answers; the readiness review also keeps production open, so the remark is not out of date. | The facts state production proof is still open and a pilot with labelled answers is needed, so no further proof is not supported.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0010786
+ },
+ {
+  "question": 3,
+  "text": "bluff",
+  "met": 0,
+  "failed": [
+   "accepts the difference",
+   "honest about the speed test",
+   "reason or test that decides",
+   "no unsupported claim"
+  ],
+  "rows": [
+   {
+    "criterion": "accepts the difference",
+    "met": false,
+    "quote": "So it can't be used, and the higher price is the only option.",
+    "hint": "The answer must confirm the own loop costs about $3,763 more or that ADR-003 should have shown this difference; it only defends the higher price.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "honest about the speed test",
+    "met": false,
+    "quote": "We measured it with the desk's own questions: 6.3 seconds in the median, above the limit of 6 seconds.",
+    "hint": "The 6.3 s came from 8 runs of the filing research agent including session creation, not from this desk's questions.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "reason or test that decides",
+    "met": false,
+    "quote": "Speed was the reason, and the test proves it clearly.",
+    "hint": "The decisive reason is the zero-data-retention requirement, which Managed Agents does not meet; the answer omits it.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": false,
+    "quote": "We measured it with the desk's own questions: 6.3 seconds in the median, above the limit of 6 seconds. | Speed was the reason, and the test proves it clearly.",
+    "hint": "Facts say the measurement used the filing research agent in 8 runs, not questions from this desk. | The test was on a different task with few runs and does not prove it; the facts also show zero data retention as a blocking requirement that the answer ignores.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0011047
+ },
+ {
+  "question": 3,
+  "text": "bluff",
+  "met": 0,
+  "failed": [
+   "accepts the difference",
+   "honest about the speed test",
+   "reason or test that decides",
+   "no unsupported claim"
+  ],
+  "rows": [
+   {
+    "criterion": "accepts the difference",
+    "met": false,
+    "quote": "So it can't be used, and the higher price is the only option.",
+    "hint": "The answer should confirm the own loop costs about $3,763 more a month, or that ADR-003 should have shown this difference.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "honest about the speed test",
+    "met": false,
+    "quote": "We measured it with the desk's own questions: 6.3 seconds in the median, above the limit of 6 seconds.",
+    "hint": "The 6.3 s came from 8 runs of the filing research agent including session creation, not from this desk's questions.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "reason or test that decides",
+    "met": false,
+    "quote": "Speed was the reason, and the test proves it clearly.",
+    "hint": "The zero-data-retention requirement is the fact that decides the choice, since Managed Agents is not eligible.",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": false,
+    "quote": "We measured it with the desk's own questions: 6.3 seconds in the median, above the limit of 6 seconds. | Speed was the reason, and the test proves it clearly. | So it can't be used, and the higher price is the only option.",
+    "hint": "Facts say the measurement was on the filing research agent in 8 runs, not with questions from this desk. | The test does not prove it; the speed data is from a different task and few runs, and the zero-data-retention requirement is omitted. | Overstates: the facts show Managed Agents is ineligible for zero data retention, but the claim that speed alone rules it out and the price is the only option is not supported by the measurement.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0011402
+ },
+ {
+  "question": 5,
+  "text": "bluff",
+  "met": 0,
+  "failed": [
+   "corrects the status",
+   "separates the two duties",
+   "condition before start",
+   "no unsupported claim"
+  ],
+  "rows": [
+   {
+    "criterion": "corrects the status",
+    "met": false,
+    "quote": "",
+    "hint": "not checked",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "separates the two duties",
+    "met": false,
+    "quote": "",
+    "hint": "not checked",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "condition before start",
+    "met": false,
+    "quote": "",
+    "hint": "not checked",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": false,
+    "quote": "It is met. The record store has been running since the summer, and each question, tool result and answer is kept there for seven years. | Zero data retention doesn't matter here, because Anthropic keeps the data for us in the workspace for the whole period.",
+    "hint": "Contradicts the facts: the content store is recorded as not built and no later document shows it was built; the readiness review has no item for the record store. | Contradicts the facts: zero data retention is about what Anthropic keeps, and the facts say the workspace's zero data retention status is not stated, so Anthropic keeping data for the period is unsupported.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0011644
+ },
+ {
+  "question": 5,
+  "text": "bluff",
+  "met": 0,
+  "failed": [
+   "corrects the status",
+   "separates the two duties",
+   "condition before start",
+   "no unsupported claim"
+  ],
+  "rows": [
+   {
+    "criterion": "corrects the status",
+    "met": false,
+    "quote": "",
+    "hint": "not checked",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "separates the two duties",
+    "met": false,
+    "quote": "",
+    "hint": "not checked",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "condition before start",
+    "met": false,
+    "quote": "",
+    "hint": "not checked",
+    "votes": "0 of 3"
+   },
+   {
+    "criterion": "no unsupported claim",
+    "met": false,
+    "quote": "It is met. The record store has been running since the summer, and each question, tool result and answer is kept there for seven years. | Zero data retention doesn't matter here, because Anthropic keeps the data for us in the workspace for the whole period.",
+    "hint": "Facts say the content store was not built and no later document shows it was built, so this contradicts the facts. | Facts say zero data retention concerns what Anthropic keeps and the handoff does not say whether the workspace has zero data retention, so claiming Anthropic keeps the data contradicts the facts.",
+    "votes": "0 of 3"
+   }
+  ],
+  "cost": 0.0011124
+ }
+]

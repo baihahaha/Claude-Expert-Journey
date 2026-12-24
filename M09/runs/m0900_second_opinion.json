@@ -1,0 +1,807 @@
+[
+ {
+  "task": "1.1",
+  "points": {
+   "loop on tool_use, stop on end_turn": {
+    "verdict": "taught",
+    "quote": "`tool_use` means another round; the last line is `end_turn`.",
+    "quote found": true
+   },
+   "results go back into the conversation": {
+    "verdict": "taught",
+    "quote": "send **all** results in **one** user message, call again",
+    "quote found": true
+   },
+   "don't end the loop by parsing text": {
+    "verdict": "taught",
+    "quote": "Parsing assistant text for \"done\" markers, stopping when text appears, or using an iteration cap as the *primary* stop condition are anti-patterns.",
+    "quote found": true
+   },
+   "turn cap is a safety net, not the stop rule": {
+    "verdict": "taught",
+    "quote": "A cap is a **safety net**, not the control signal.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0006423
+ },
+ {
+  "task": "1.2",
+  "points": {
+   "hub and spoke: all traffic through the coordinator": {
+    "verdict": "mentioned",
+    "quote": "Hub-and-spoke, done right. Plan from data: one scope per company, from list_companies().",
+    "quote found": true
+   },
+   "subagents have their own context": {
+    "verdict": "taught",
+    "quote": "A subagent starts with a fresh context. It does not inherit the coordinator's conversation, so whatever it needs must be in the brief.",
+    "quote found": true
+   },
+   "too narrow a split leaves gaps": {
+    "verdict": "mentioned",
+    "quote": "Scopes are disjoint (no overlap) and exhaustive (no gap), and code checks that.",
+    "quote found": true
+   },
+   "check for gaps, then delegate again": {
+    "verdict": "missing",
+    "quote": "",
+    "quote found": false
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0007539000000000002
+ },
+ {
+  "task": "1.3",
+  "points": {
+   "Task / Agent tool must be allowed": {
+    "verdict": "taught",
+    "quote": "Claude calls it through the `Agent` tool (shown as `Task` in some places: match both).",
+    "quote found": true
+   },
+   "AgentDefinition": {
+    "verdict": "taught",
+    "quote": "An `AgentDefinition` gives a subagent its own prompt, **its own tool list**, model, `maxTurns`.",
+    "quote found": true
+   },
+   "findings go into the prompt": {
+    "verdict": "taught",
+    "quote": "Subagents get only what's in their prompt: pass context explicitly.",
+    "quote found": true
+   },
+   "several spawn calls in one response = parallel": {
+    "verdict": "mentioned",
+    "quote": "Parallel tool calls in one response run concurrently and return in **one** user message.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0007577
+ },
+ {
+  "task": "1.4",
+  "points": {
+   "prerequisite gate in code": {
+    "verdict": "taught",
+    "quote": "| **prerequisite gate** | an action needs a prior call | must read the filing before adding to the watchlist |",
+    "quote found": true
+   },
+   "prompts alone are not a guarantee": {
+    "verdict": "taught",
+    "quote": "with a prompt, compliance is a rate you measure; with a hook, it is a property you guarantee. Six well-behaved runs say little about the next six thousand.",
+    "quote found": true
+   },
+   "structured handoff to a person": {
+    "verdict": "taught",
+    "quote": "The human gets a handoff whose facts are traceable to tool calls, plus a summary written **from those facts only**, labelled as model-written.",
+    "quote found": true
+   },
+   "split a request with several concerns": {
+    "verdict": "missing",
+    "quote": "",
+    "quote found": false
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0005803
+ },
+ {
+  "task": "1.5",
+  "points": {
+   "PreToolUse blocks calls": {
+    "verdict": "taught",
+    "quote": "**1. `PreToolUse` hooks**: can deny (their *allow* doesn't skip the next steps);",
+    "quote found": true
+   },
+   "PostToolUse changes results": {
+    "verdict": "taught",
+    "quote": "Hook exit code 2 blocks on blocking events (PreToolUse, UserPromptSubmit, Stop...). On PostToolUse it can't undo anything: the tool already ran.",
+    "quote found": false
+   },
+   "normalize dates and codes": {
+    "verdict": "taught",
+    "quote": "Purely mechanical conversions (strings to numbers, ISO dates) go in **code**: cheaper, testable, never drifts.",
+    "quote found": true
+   },
+   "hooks give guarantees, prompts don't": {
+    "verdict": "taught",
+    "quote": "Prompt instructions, emphasis or few-shot examples are probabilistic. A user's claim of prior approval i",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0008391
+ },
+ {
+  "task": "1.6",
+  "points": {
+   "prompt chaining for predictable work": {
+    "verdict": "taught",
+    "quote": "**Prompt chaining + gate:** extract \u2192 **check in code** \u2192 write. A bad extraction stops the chain.",
+    "quote found": true
+   },
+   "adaptive plan for open-ended work": {
+    "verdict": "taught",
+    "quote": "**Orchestrator-workers:** the **model plans** the subtasks (when they aren't known in advance); **code caps** how many run, runs them in parallel",
+    "quote found": true
+   },
+   "per-file pass plus cross-file pass": {
+    "verdict": "missing",
+    "quote": "",
+    "quote found": false
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.00044060000000000003
+ },
+ {
+  "task": "1.7",
+  "points": {
+   "--resume": {
+    "verdict": "taught",
+    "quote": "`--resume` continues a session, and `--fork-session` branches it (M05.1).",
+    "quote found": true
+   },
+   "fork": {
+    "verdict": "taught",
+    "quote": "**3. Fork.** Copy a session to a new id with a `parent`; each branch continues independently and the parent is never modified.",
+    "quote found": true
+   },
+   "tell a resumed session what changed": {
+    "verdict": "taught",
+    "quote": "Rule: for anything time-sensitive, either start fresh or tell the resumed session explicitly to re-check sources older than X.",
+    "quote found": true
+   },
+   "stale results: fresh start with a summary": {
+    "verdict": "taught",
+    "quote": "**Fresh with a summary** starts a new context from a structured summary (goal, findings, decisions, open questions) plus the list of sources read **and when** (from the trace).",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0006939
+ },
+ {
+  "task": "2.1",
+  "points": {
+   "descriptions drive selection": {
+    "verdict": "taught",
+    "quote": "If tools are prompt text, then **tool selection is a reading-comprehension task** for the model.",
+    "quote found": true
+   },
+   "when to use it, and when not": {
+    "verdict": "taught",
+    "quote": "Say what the tool does, **when to use it and when not**, what each parameter means, and its caveats (3\u20134+ sentences).",
+    "quote found": true
+   },
+   "overlapping tools: rename or split": {
+    "verdict": "taught",
+    "quote": "Use **namespaced names** (`service_action`) and avoid overlapping tools. Consolidating related actions into one tool with an `action` enum reduces ambiguity.",
+    "quote found": true
+   },
+   "system prompt wording can override": {
+    "verdict": "mentioned",
+    "quote": "A rule written in the prompt is a *request*: usually followed, never guaranteed.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0006919000000000001
+ },
+ {
+  "task": "2.2",
+  "points": {
+   "isError": {
+    "verdict": "taught",
+    "quote": "In MCP, a tool **execution** error is a normal result with `isError`, which the model sees. A JSON-RPC **error** is for **protocol** problems the model cannot fix",
+    "quote found": true
+   },
+   "error categories": {
+    "verdict": "taught",
+    "quote": "Every expected failure carries: | `category` | `validation`, `not_found`, `permission`, `conflict`, `rate_limited`, `unavailable`, `timeout` or `internal`",
+    "quote found": false
+   },
+   "retryable flag": {
+    "verdict": "taught",
+    "quote": "`retryable` | derived from the category: only `rate_limited`, `unavailable` and `timeout` are retryable",
+    "quote found": true
+   },
+   "empty result is not an error": {
+    "verdict": "taught",
+    "quote": "Rule: empty is a success with `total: 0` and a note; failure is `is_error` with a category. The two must never share a shape.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0005824000000000001
+ },
+ {
+  "task": "2.3",
+  "points": {
+   "too many tools hurt selection": {
+    "verdict": "taught",
+    "quote": "Overlapping tools (`get_data`, `search`, `lookup`...) make the model pick wrongly, and each wrong pick is *defensible*: **the design is the bug, not the model**.",
+    "quote found": true
+   },
+   "least-privilege tools per role": {
+    "verdict": "taught",
+    "quote": "**Least privilege: the minimum toolset per agent.** Connect a few more servers and a read-only research agent suddenly sees 30 tools, including **write** tools.",
+    "quote found": true
+   },
+   "auto / any / forced / none": {
+    "verdict": "taught",
+    "quote": "| `auto` (default) | The model decides: tool or plain answer | | | `any` | Must call some tool | Starts with `tool_use`: no preamble, **no thinking**.",
+    "quote found": true
+   },
+   "small cross-role tool (verify_fact)": {
+    "verdict": "missing",
+    "quote": "",
+    "quote found": false
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0006798
+ },
+ {
+  "task": "2.4",
+  "points": {
+   "project scope: .mcp.json": {
+    "verdict": "taught",
+    "quote": "**project** (`.mcp.json`, shared), **user** (you, all projects; `~/.claude.json`).",
+    "quote found": true
+   },
+   "user scope: ~/.claude.json": {
+    "verdict": "taught",
+    "quote": "**user** (you, all projects; `~/.claude.json`).",
+    "quote found": true
+   },
+   "environment variables in .mcp.json": {
+    "verdict": "taught",
+    "quote": "`${VAR}` and `${VAR:-default}` expand in command, args, env, url, headers",
+    "quote found": true
+   },
+   "resources as a catalogue": {
+    "verdict": "taught",
+    "quote": "Resources are **application-controlled**: the *host* decides what enters context, not the model. A catalog is designed for that decision",
+    "quote found": true
+   },
+   "existing server before own server": {
+    "verdict": "missing",
+    "quote": "",
+    "quote found": false
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0008858000000000001
+ },
+ {
+  "task": "2.5",
+  "points": {
+   "Grep = content, Glob = paths": {
+    "verdict": "taught",
+    "quote": "**Glob** | fast, ordered by modification time",
+    "quote found": true
+   },
+   "Edit needs a unique match": {
+    "verdict": "taught",
+    "quote": "**Edit** | exact-string replace; must Read first; fails if the match isn't unique",
+    "quote found": true
+   },
+   "fallback Read + Write": {
+    "verdict": "mentioned",
+    "quote": "**Write** | overwriting an existing file requires a prior Read",
+    "quote found": true
+   },
+   "Grep first, then Read along the imports": {
+    "verdict": "missing",
+    "quote": "",
+    "quote found": false
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.000731
+ },
+ {
+  "task": "3.1",
+  "points": {
+   "user, project, directory level": {
+    "verdict": "taught",
+    "quote": "| `sub/CLAUDE.md` | a subdirectory | yes | **on demand**: when Claude works on a file in `sub/` |",
+    "quote found": true
+   },
+   "user level is not shared": {
+    "verdict": "taught",
+    "quote": "| `~/.claude/CLAUDE.md`, `~/.claude/rules/*.md` | you, every project | no | at launch |",
+    "quote found": true
+   },
+   "@import": {
+    "verdict": "taught",
+    "quote": "`@path/to/file.md` inside a CLAUDE.md **imports** that file. The path is relative to the importing file. Imports can nest up to **4 hops**.",
+    "quote found": true
+   },
+   ".claude/rules/": {
+    "verdict": "taught",
+    "quote": "`.claude/rules/*.md` **with** `paths:` globs | the project | yes | **on demand**: when Claude reads or edits a matching file",
+    "quote found": true
+   },
+   "/memory shows what is loaded": {
+    "verdict": "taught",
+    "quote": "`/memory` lists and opens these files, and toggles **auto memory**.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.00103
+ },
+ {
+  "task": "3.2",
+  "points": {
+   ".claude/commands/": {
+    "verdict": "taught",
+    "quote": "`.claude/commands/deploy.md` still works as `/deploy`. A skill folder can also hold scripts and reference files. If a skill and a command share a name, the skill wins.",
+    "quote found": true
+   },
+   "context: fork": {
+    "verdict": "taught",
+    "quote": "`context: fork` (+ `agent`) runs it isolated, without the conversation history",
+    "quote found": true
+   },
+   "allowed-tools": {
+    "verdict": "taught",
+    "quote": "`allowed-tools` pre-approves tools while the skill is active",
+    "quote found": true
+   },
+   "argument-hint": {
+    "verdict": "taught",
+    "quote": "`argument-hint` is UI only.",
+    "quote found": true
+   },
+   "skill = on demand, CLAUDE.md = always": {
+    "verdict": "taught",
+    "quote": "Skills are filesystem-based and load **on demand**.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0005892
+ },
+ {
+  "task": "3.3",
+  "points": {
+   "paths: with glob patterns": {
+    "verdict": "taught",
+    "quote": "`.claude/rules/*.md` **with** `paths:` globs | the project | yes | **on demand**: when Claude reads or edits a matching file",
+    "quote found": true
+   },
+   "loaded only for matching files": {
+    "verdict": "taught",
+    "quote": "Path rules load on Read, Write or Edit of a matching file (or a single-file `cat`/`head`), not on `sed -i`.",
+    "quote found": true
+   },
+   "rules instead of many directory files": {
+    "verdict": "missing",
+    "quote": "",
+    "quote found": false
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0005678
+ },
+ {
+  "task": "3.4",
+  "points": {
+   "plan mode for large or open changes": {
+    "verdict": "taught",
+    "quote": "Plan = read and propose; no edits until you approve. Use it for multi-file, unfamiliar or risky work. Direct execution for small, clear changes.",
+    "quote found": false
+   },
+   "direct for small, clear changes": {
+    "verdict": "taught",
+    "quote": "On a task this small and this well described, direct execution was enough. The workflows separate on vaguer or larger tasks, where an unstated requirement is easy to miss.",
+    "quote found": true
+   },
+   "Explore subagent": {
+    "verdict": "taught",
+    "quote": "the **Explore** subagent (read-only, cheap, its own context) searches and returns only a summary;",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0005294000000000001
+ },
+ {
+  "task": "3.5",
+  "points": {
+   "examples instead of prose": {
+    "verdict": "taught",
+    "quote": "When to prefer examples over criteria: when the boundary is hard to put in words (style, tone, a subtle format), or when the rule has many exceptions that a few contrasting examples capture better.",
+    "quote found": true
+   },
+   "tests first": {
+    "verdict": "taught",
+    "quote": "Test-first | give, or have Claude write, a failing test; Claude iterates until it passes | the behavior can be stated as tests",
+    "quote found": true
+   },
+   "interview pattern": {
+    "verdict": "taught",
+    "quote": "When the request is missing requirements that would change the result, the model should **ask first** and produce second.",
+    "quote found": true
+   },
+   "all issues at once, or one by one": {
+    "verdict": "taught",
+    "quote": "One prompt does several jobs, errors are hard to locate | too much in one call | **prompt chaining** with code checks between steps",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0008894
+ },
+ {
+  "task": "3.6",
+  "points": {
+   "-p": {
+    "verdict": "taught",
+    "quote": "`-p`, `--output-format json`, `--json-schema`;",
+    "quote found": true
+   },
+   "--json-schema": {
+    "verdict": "taught",
+    "quote": "Add `--json-schema '<schema>'` and the validated object arrives in **`structured_output`**. It is absent if the run produced none, so check for it.",
+    "quote found": true
+   },
+   "independent reviewer session": {
+    "verdict": "taught",
+    "quote": "Review with a **fresh** session: no shared history, read-only tools, a different prompt, and optionally a different model.",
+    "quote found": true
+   },
+   "report only new findings on re-runs": {
+    "verdict": "taught",
+    "quote": "Give it its earlier findings and require a status per finding (`fixed` / `still_open` / `not_a_bug`), with *new* findings listed separately.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0007562000000000001
+ },
+ {
+  "task": "4.1",
+  "points": {
+   "criteria instead of 'be conservative'": {
+    "verdict": "taught",
+    "quote": "Control **false positives** with explicit categorical criteria instead of vague instructions",
+    "quote found": true
+   },
+   "false positives cost trust": {
+    "verdict": "missing",
+    "quote": "",
+    "quote found": false
+   },
+   "switch off noisy categories": {
+    "verdict": "missing",
+    "quote": "",
+    "quote found": false
+   },
+   "severity levels with examples": {
+    "verdict": "mentioned",
+    "quote": "a severity **rubric** with observable criteria",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0005429
+ },
+ {
+  "task": "4.2",
+  "points": {
+   "2-4 examples for unclear cases": {
+    "verdict": "taught",
+    "quote": "Few-shot examples help only if they show the *ambiguous boundary*. Generic examples (\"here's an easy timeout\") add tokens and fix nothing.",
+    "quote found": true
+   },
+   "show the reasoning for a choice": {
+    "verdict": "mentioned",
+    "quote": "If you need intermediate results visible, ask for them as **structured fields** and check them in code.",
+    "quote found": true
+   },
+   "examples for varied document formats": {
+    "verdict": "mentioned",
+    "quote": "several, **varied**, labelled illustrative (one gold example anchors length and wording)",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0008208
+ },
+ {
+  "task": "4.3",
+  "points": {
+   "tool with a JSON schema": {
+    "verdict": "taught",
+    "quote": "\"strict\": True,                                    # on the TOOL, not on tool_choice",
+    "quote found": true
+   },
+   "schema stops syntax errors, not wrong values": {
+    "verdict": "taught",
+    "quote": "Schema-valid invented fact. Section 8 covers it. ... Schema compliance \u2260 semantic correctness",
+    "quote found": true
+   },
+   "nullable fields against invention": {
+    "verdict": "taught",
+    "quote": "**required + nullable**: the key is always present, the value may be `null`. Say in the description *when* to use null",
+    "quote found": true
+   },
+   "enum with 'other' or 'unclear'": {
+    "verdict": "taught",
+    "quote": "add **`other`** plus a **`*_detail`** text field to keep what was printed",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0007673000000000001
+ },
+ {
+  "task": "4.4",
+  "points": {
+   "retry with the exact error": {
+    "verdict": "taught",
+    "quote": "**fixable** (the answer is in the document: wrong format, bad arithmetic) \u2192 retry with specific feedback;",
+    "quote found": true
+   },
+   "retry can't find absent facts": {
+    "verdict": "taught",
+    "quote": "**unfixable** (information absent, document contradicts itself) \u2192 null or **human review**, no retry.",
+    "quote found": true
+   },
+   "calculated_total vs stated_total": {
+    "verdict": "taught",
+    "quote": "**Self-check fields.** Ask for `stated_total` (what the document prints) *and* `calculated_total` (the model's sum of lines); then code computes its own. Disagreement flags a problem.",
+    "quote found": true
+   },
+   "detected_pattern": {
+    "verdict": "taught",
+    "quote": "**`detected_pattern` turns failures into a distribution.** Each document is tagged with its main layout feature (VAT-inclusive, credit note, multi-page...). Aggregated against outcomes, it shows which pattern to fix first.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0005914
+ },
+ {
+  "task": "4.5",
+  "points": {
+   "50% cheaper, up to 24 h, no latency promise": {
+    "verdict": "taught",
+    "quote": "**Message Batches** | **Nobody waiting**: nightly jobs, evals, backfills | **50% off** all tokens. Done within **24 h** (otherwise *expired*).",
+    "quote found": true
+   },
+   "not for blocking work": {
+    "verdict": "taught",
+    "quote": "Pick the mode from the requirement: **nobody waiting \u2192 batch (50%)**; **someone waiting \u2192 sync/stream**; **finish faster \u2192 fast mode**",
+    "quote found": true
+   },
+   "custom_id; resend only failures": {
+    "verdict": "taught",
+    "quote": "Resubmit **only** the failed `custom_id`s, never the whole batch.",
+    "quote found": true
+   },
+   "submission interval from the SLA": {
+    "verdict": "taught",
+    "quote": "worst case = submit_interval + 24 h \u00d7 (1 + retry_rounds)   \u2264   SLA",
+    "quote found": true
+   },
+   "no tool loop inside a batch request": {
+    "verdict": "taught",
+    "quote": "**One batch request = one Messages call.** A tool-using agent needs a new round per tool step (each up to 24 h).",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0007918000000000001
+ },
+ {
+  "task": "4.6",
+  "points": {
+   "a session reviews its own work badly": {
+    "verdict": "taught",
+    "quote": "Self-review shares the writer's blind spots; a deterministic check can't catch a real-but-stale number",
+    "quote found": true
+   },
+   "independent instance": {
+    "verdict": "taught",
+    "quote": "Review is a **separate instance** with its own prompt.",
+    "quote found": true
+   },
+   "local passes plus integration pass": {
+    "verdict": "mentioned",
+    "quote": "For high-stakes output, use **multi-pass review** (separate passes per concern: support, staleness, coverage), not one combined \"looks good?\" call.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0005061
+ },
+ {
+  "task": "5.1",
+  "points": {
+   "case facts block": {
+    "verdict": "taught",
+    "quote": "Better: extract critical facts into a structured **case-facts block** (incident id, table, exact counts, latest correction wins), carry it **verbatim** in every request, update it, never re-summarise it.",
+    "quote found": true
+   },
+   "summaries lose numbers and dates": {
+    "verdict": "taught",
+    "quote": "Each round paraphrases the previous paraphrase: numbers get rounded, details dropped, and **corrections are the first casualty**.",
+    "quote found": true
+   },
+   "lost in the middle": {
+    "verdict": "taught",
+    "quote": "\"Lost in the middle\" is the observation that models use information at the **start and end** of a long context more reliably than information in the middle.",
+    "quote found": true
+   },
+   "trim tool results": {
+    "verdict": "taught",
+    "quote": "**Form** | send the *smallest form* that preserves the task-relevant information: projected fields, aggregates, excerpts",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0006818000000000001
+ },
+ {
+  "task": "5.2",
+  "points": {
+   "request for a person: at once": {
+    "verdict": "mentioned",
+    "quote": "user request | \"let me talk to a person\" | `escalate_on_request()`",
+    "quote found": true
+   },
+   "policy gap: escalate": {
+    "verdict": "mentioned",
+    "quote": "ng \u2192 credit committee | `escalate_on_result` |",
+    "quote found": true
+   },
+   "mood and self-rated confidence are poor signals": {
+    "verdict": "mentioned",
+    "quote": "Self-reported confidence (\"I'm not sure\") is a weak trigger: models' stated confidence is poorly calibrated",
+    "quote found": true
+   },
+   "several matches: ask": {
+    "verdict": "mentioned",
+    "quote": "If a request is ambiguous in a way that would change the result (which metric, which period, which table), ask one short clarifying question instead of guessing",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0009561
+ },
+ {
+  "task": "5.3",
+  "points": {
+   "failure type, attempt, partial result, alternative": {
+    "verdict": "taught",
+    "quote": "`failure_type` (timeout, tool_unavailable, budget_exhausted, no_progress, refusal, scope_violation, invalid_output, crash) | choose the response: retry, re-scope, raise the budget, escalate",
+    "quote found": true
+   },
+   "access failure is not an empty result": {
+    "verdict": "taught",
+    "quote": "Wrong answers either **hide** the failure (an empty result, or \"no issues found\") or **amplify** it",
+    "quote found": true
+   },
+   "never hide an error, never stop everything": {
+    "verdict": "taught",
+    "quote": "Wrong: **hiding** the failure (empty result, \"no issues found\") or **amplifying** it (abort everything, retry blindly).",
+    "quote found": true
+   },
+   "recover locally first": {
+    "verdict": "mentioned",
+    "quote": "retry what is retryable (with a limit); accept partial results with annotation where the requirements allow it; escalate to a human (M03.3) when a required scope stays missing.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.000875
+ },
+ {
+  "task": "5.4",
+  "points": {
+   "scratchpad file": {
+    "verdict": "taught",
+    "quote": "a **scratchpad file** (`PLAN.md`, `NOTES.md`) holds state across compactions and sessions;",
+    "quote found": true
+   },
+   "/compact": {
+    "verdict": "taught",
+    "quote": "`/compact [focus]` summarizes the conversation and keeps project-root CLAUDE.md (re-read from disk);",
+    "quote found": true
+   },
+   "subagents for noisy search": {
+    "verdict": "taught",
+    "quote": "the **Explore** subagent (read-only, cheap, its own context) searches and returns only a summary;",
+    "quote found": true
+   },
+   "manifest for crash recovery": {
+    "verdict": "taught",
+    "quote": "keep a manifest on disk with each task's state. On restart, skip finished tasks and reuse saved research.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0009123
+ },
+ {
+  "task": "5.5",
+  "points": {
+   "averages hide weak segments": {
+    "verdict": "mentioned",
+    "quote": "Estimate overall quality with **inverse-probability weights** (Horvitz\u2013Thompson), because the review sample is deliberately unrepresentative.",
+    "quote found": true
+   },
+   "stratified sample of confident results": {
+    "verdict": "mentioned",
+    "quote": "We review **every** flagged answer (false absence, a not-found call, an error), 50% of the risk segments and 5% of the rest.",
+    "quote found": true
+   },
+   "field-level confidence": {
+    "verdict": "mentioned",
+    "quote": "if the model reports a confidence, check it against correctness (a reliability table and the expected calibration error, ECE) before routing on it.",
+    "quote found": true
+   },
+   "calibrate on labelled data": {
+    "verdict": "taught",
+    "quote": "Confidence calibration:** if the model reports a confidence, check it against correctness (a reliability table and the expected calibration error, ECE) before routing on it.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0005978
+ },
+ {
+  "task": "5.6",
+  "points": {
+   "claim-source mapping": {
+    "verdict": "taught",
+    "quote": "Each claim carries a verbatim quote and a source id. Code checks the quote against the source and attaches the source's date, and the note cites claim ids.",
+    "quote found": true
+   },
+   "conflicts: show both values": {
+    "verdict": "taught",
+    "quote": "the newest is current and the superseded value is shown.",
+    "quote found": true
+   },
+   "dates to explain differences": {
+    "verdict": "taught",
+    "quote": "Later trading updates supersede filing figures. A figure without a date cannot be judged current or stale.",
+    "quote found": false
+   },
+   "established vs contested in the report": {
+    "verdict": "missing",
+    "quote": "",
+    "quote found": false
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0008418000000000001
+ }
+]

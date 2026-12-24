@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "riskkit"
+version = "0.1.0"
+description = "ClaudeExpert M07 toolkit: threat models, injection tests, controls and compliance mapping for Claude systems"
+requires-python = ">=3.11"
+dependencies = ["anthropic", "claudekit", "evalkit"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools]
+# The M07 folder itself is the package (same layout as claudekit ... evalkit).
+packages = ["riskkit"]
+package-dir = { "riskkit" = "." }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -p no:cacheprovider"

@@ -1,0 +1,1200 @@
+[
+ {
+  "objective": "1.1",
+  "points": {
+   "assign each step to Claude, a person, or both, by reversibility, stakes and accountability": {
+    "verdict": "taught",
+    "quote": "Delegation is decided step by step, not for the whole process. \"Automate the limit review\" is too big a question.",
+    "quote found": true
+   },
+   "accountability stays with a named person even when Claude does the work": {
+    "verdict": "taught",
+    "quote": "**Accountability:** must a named person answer for this decision? If so, a person keeps it, however good Claude is.",
+    "quote found": true
+   },
+   "a step that fixed rules can do belongs to ordinary code, not to Claude": {
+    "verdict": "taught",
+    "quote": "exact rule → code, not a model.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0012406000000000001
+ },
+ {
+  "objective": "1.2",
+  "points": {
+   "find the component that fails first under a stated load": {
+    "verdict": "taught",
+    "quote": "To find the tightest part, divide each part's capacity by the work one question causes there. Then fix it and look again, because the bottleneck moves.",
+    "quote found": true
+   },
+   "find the component that fails first under a trust condition (who can reach what)": {
+    "verdict": "taught",
+    "quote": "For each case, follow the path and find the first part that *should* have stopped it.",
+    "quote found": true
+   },
+   "check input, processing, output and feedback separately; a missing feedback path is a design gap": {
+    "verdict": "taught",
+    "quote": "Check all four stages. If an architecture diagram has no feedback stage, that is often the flaw the question is about.",
+    "quote found": true
+   },
+   "access control belongs in the data layer, not in the prompt": {
+    "verdict": "taught",
+    "quote": "Customer identity comes from the login, through code. Never from the prompt, the user's text or a parameter the model fills in.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0011712
+ },
+ {
+  "objective": "1.3",
+  "points": {
+   "workflow when the steps are known in advance, agent when they are not": {
+    "verdict": "taught",
+    "quote": "Unpredictable paths → control goes to the **model** (agent).",
+    "quote found": true
+   },
+   "when one call with retrieval or tools (augmented LLM) is enough": {
+    "verdict": "taught",
+    "quote": "Augmented LLM | code retrieves, model answers in **one** call | lookups, Q&A on given data | cheapest, fastest: the baseline everything else must beat",
+    "quote found": true
+   },
+   "Skills-based pattern when the same procedure must be reused and governed across teams": {
+    "verdict": "taught",
+    "quote": "The Skills-based pattern replaces *many bespoke agents* with **one general agent plus a governed library of Skills**:",
+    "quote found": true
+   },
+   "the chosen pattern sets the delegation boundary: what the model may decide": {
+    "verdict": "taught",
+    "quote": "The delegation boundary is the explicit line between: what **code** controls deterministically; what the **model** decides; what a **human** decides.",
+    "quote found": false
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0024801
+ },
+ {
+  "objective": "1.4",
+  "points": {
+   "dependent or overlapping subtasks are a bad split": {
+    "verdict": "taught",
+    "quote": "The steps depend on each other in sequence, so each needs the previous one's full output.",
+    "quote found": true
+   },
+   "a failed subagent must be visible to the coordinator and in the final result": {
+    "verdict": "taught",
+    "quote": "The coordinator does not get an exception. It gets a SubResult with: a status, decided by code;",
+    "quote found": true
+   },
+   "one trace or correlation id across all agents": {
+    "verdict": "missing",
+    "quote": "",
+    "quote found": false
+   },
+   "synthesis can lose sources or hide conflicts": {
+    "verdict": "taught",
+    "quote": "Wrong: hiding the failure (empty result, \"no issues found\") or amplifying it",
+    "quote found": true
+   },
+   "restart only the failed subtask, from saved state": {
+    "verdict": "taught",
+    "quote": "On restart, skip finished tasks and reuse saved research.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0025563
+ },
+ {
+  "objective": "1.5",
+  "points": {
+   "cost or SLA ceiling first (filter), then the highest value": {
+    "verdict": "taught",
+    "quote": "**Step 1: screen.** Remove anything that breaks a hard limit: p95 above 6 s, or a decision that a person must own.",
+    "quote found": true
+   },
+   "value counted as a measurable business outcome, not as usage or model quality": {
+    "verdict": "mentioned",
+    "quote": "**Value is what is left after the hidden costs.** \"It saves 45 minutes per note\" ignores the time to review the draft",
+    "quote found": true
+   },
+   "compare features across value pillars such as efficiency, transformation, productivity, cost and SLA": {
+    "verdict": "mentioned",
+    "quote": "There are eight proposals, each tagged with a value pillar from the exam guide: efficiency, transformation, productivity, solution cost, performance SLA.",
+    "quote found": true
+   },
+   "include review time and running cost in the value of a feature": {
+    "verdict": "taught",
+    "quote": "**Value is what is left after the hidden costs.** \"It saves 45 minutes per note\" ignores the time to review the draft, fix defects, and pay for the errors nobody noticed.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0012368000000000001
+ },
+ {
+  "objective": "1.6",
+  "points": {
+   "a residency or custody obligation removes options before preferences count": {
+    "verdict": "taught",
+    "quote": "**Hard requirements first.** Data location, data processor and must-have features remove platforms from the list. Only compare price and convenience among those that remain.",
+    "quote found": true
+   },
+   "zero data retention is about how long data is kept, not where it is processed": {
+    "verdict": "mentioned",
+    "quote": "**Retention:** Conversation content is not retained by default, and retained data is never used for training without permission. Arrangements: **Legacy ZDR**, **EFS ZDR** (beta), **HIPAA readiness** (BAA).",
+    "quote found": false
+   },
+   "features arrive later or not at all on some cloud platforms": {
+    "verdict": "taught",
+    "quote": "Bedrock and Google-managed Claude have the shortest lists. Neither offers the Batch API, Files, Skills, the MCP connector, code execution or web fetch.",
+    "quote found": true
+   },
+   "Managed Agents: Anthropic runs the loop and keeps session state; own runtime: you do": {
+    "verdict": "taught",
+    "quote": "**Runtime** means: who runs the agent loop, where do the tools run, and where is the session history stored? The more the provider runs, the less you build, but the more data stays with the provider.",
+    "quote found": true
+   },
+   "which surface or runtime rules out which other choice (not every combination exists)": {
+    "verdict": "taught",
+    "quote": "**C and D together have no solution:** an EU bank that also wants the Batch API must give up one of them. Better to say so in discovery than after the contract is signed.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0021733
+ },
+ {
+  "objective": "2.1",
+  "points": {
+   "remove models that miss a binding limit, then take the cheapest that is left": {
+    "verdict": "taught",
+    "quote": "Select by constraints, cheapest survivor wins. Write down the workload's binding constraints... Remove every configuration that breaks one. Pick the cheapest that is left",
+    "quote found": true
+   },
+   "compare cost per successful task, not price per token": {
+    "verdict": "taught",
+    "quote": "Cost per completed task = cost per call ÷ success rate. A cheap configuration that fails half the time pays for the retries",
+    "quote found": true
+   },
+   "name the limit that each rejected model misses": {
+    "verdict": "taught",
+    "quote": "be able to say *why each rejected one failed*",
+    "quote found": true
+   },
+   "try effort on one model before building a cascade": {
+    "verdict": "taught",
+    "quote": "Documented guidance: **before building a cascade, measure the most capable model at lower effort** on the same tasks",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.001351
+ },
+ {
+  "objective": "2.2",
+  "points": {
+   "find the unspecified part: scope, format, behaviour in edge cases": {
+    "verdict": "taught",
+    "quote": "Diagnose underspecification from inconsistent or degraded output, with behaviour probes",
+    "quote found": true
+   },
+   "smallest change that fixes the cause, then a regression run": {
+    "verdict": "taught",
+    "quote": "Run each failing input n times. You want a pass rate, not an anecdote.",
+    "quote found": true
+   },
+   "too strict a rule breaks legitimate variation": {
+    "verdict": "taught",
+    "quote": "over-constraint → the model can't handle legitimate variation",
+    "quote found": true
+   },
+   "conflicting instructions give inconsistent output": {
+    "verdict": "taught",
+    "quote": "Conflicting instructions: same input: sometimes compliant, sometimes not; two rules can both apply",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0017835
+ },
+ {
+  "objective": "2.3",
+  "points": {
+   "match the technique to the observed failure": {
+    "verdict": "taught",
+    "quote": "Choosing the *cheapest* prompting technique that fixes the failure you actually observe. Start simple (zero-shot), and add a technique only when a measured failure calls for it.",
+    "quote found": true
+   },
+   "few-shot for unclear judgement or format cases": {
+    "verdict": "taught",
+    "quote": "Few-shot examples help only if they show the *ambiguous boundary*. Generic examples (\"here's an easy timeout\") add tokens and fix nothing.",
+    "quote found": true
+   },
+   "prompted reasoning versus native thinking: when which": {
+    "verdict": "taught",
+    "quote": "If you need intermediate results visible, ask for them as **structured fields** and check them in code.",
+    "quote found": true
+   },
+   "structured output fixes the format, not the content": {
+    "verdict": "taught",
+    "quote": "Structured outputs as a *mechanism* were M0103; extraction *design* is M02.4.",
+    "quote found": true
+   },
+   "extra tokens of a technique must pay for themselves": {
+    "verdict": "taught",
+    "quote": "Judge every technique by measurement. Accuracy on the hard cases *and* token cost.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.002973
+ },
+ {
+  "objective": "2.4",
+  "points": {
+   "measure each part of the context and multiply by call volume": {
+    "verdict": "taught",
+    "quote": "Measure a request **by component** and price it at a call volume: find where tokens go",
+    "quote found": true
+   },
+   "trim tool results to the needed fields": {
+    "verdict": "taught",
+    "quote": "**Projection:** keep the 4 fields the task uses, drop the other 10.",
+    "quote found": true
+   },
+   "facts such as amounts and dates must survive trimming and summaries": {
+    "verdict": "taught",
+    "quote": "extract critical facts into a structured **case-facts block** (incident id, table, exact counts, latest correction wins), carry it **verbatim** in every request",
+    "quote found": true
+   },
+   "cached tokens still use the context window": {
+    "verdict": "taught",
+    "quote": "caching changes the **price**, not the size of the context",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0021336000000000003
+ },
+ {
+  "objective": "2.5",
+  "points": {
+   "stable content before changing content": {
+    "verdict": "taught",
+    "quote": "Order by how widely content is shared... Put them in that order, one breakpoint at each boundary.",
+    "quote found": true
+   },
+   "a change early in the prompt invalidates everything after it": {
+    "verdict": "taught",
+    "quote": "Editing `tools` or `system` mid-conversation rewrites everything after it.",
+    "quote found": true
+   },
+   "TTL chosen by the time between calls": {
+    "verdict": "taught",
+    "quote": "Pick the TTL from the gap between requests that share a prefix: frequent traffic → 5 minutes",
+    "quote found": true
+   },
+   "minimum length below which nothing is cached": {
+    "verdict": "taught",
+    "quote": "Prompts under the model's minimum length (512 tokens on Haiku 5.5) **silently** don't cache.",
+    "quote found": true
+   },
+   "Skills as reusable packaging with progressive loading": {
+    "verdict": "taught",
+    "quote": "only the short name and description are in context up front; the instructions are loaded when Claude decides the skill is relevant",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0026620000000000003
+ },
+ {
+  "objective": "2.6",
+  "points": {
+   "context editing removes old tool results": {
+    "verdict": "taught",
+    "quote": "**context editing** (`clear_tool_uses_20250919`) | server removes old tool results",
+    "quote found": true
+   },
+   "memory tool keeps facts across sessions": {
+    "verdict": "taught",
+    "quote": "**memory tool** (`memory_20250818`) | the model reads/writes files in storage **you** run | what it chose not to record",
+    "quote found": true
+   },
+   "compaction summarises when the conversation gets long": {
+    "verdict": "taught",
+    "quote": "**compaction** (`compact_20260112`) | server summarises everything before a trigger",
+    "quote found": true
+   },
+   "more effort only where a measurement shows a gain": {
+    "verdict": "missing",
+    "quote": "",
+    "quote found": false
+   },
+   "what each strategy loses, and its effect on the cache": {
+    "verdict": "taught",
+    "quote": "| Strategy | What it does | Keeps | Loses | Cache / cost effect | Choose when |",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0021426
+ },
+ {
+  "objective": "3.1",
+  "points": {
+   "remove tools that the role doesn't need": {
+    "verdict": "taught",
+    "quote": "Connect a few more servers and a read-only research agent suddenly sees 30 tools, including **write** tools.",
+    "quote found": true
+   },
+   "scope down: read-only, limited tables, limited paths": {
+    "verdict": "taught",
+    "quote": "**scope down** | needed, but too broad | expose only `filings_*` to the research subagent; give a read-only database role instead of a read-write one",
+    "quote found": true
+   },
+   "replace many loaded tools with a context-efficient access pattern": {
+    "verdict": "taught",
+    "quote": "**Replace with a context-efficient access pattern** | needed, but returns too much | `exposures_export` (a full dump) → `exposures_query` with filters, totals and `group_by`",
+    "quote found": true
+   },
+   "least privilege from observed use (granted but never used)": {
+    "verdict": "taught",
+    "quote": "Observed benign traffic needs 4 scopes: `exposures:read`, `policy:read`, `filings:read` and `fx:read`. Three granted scopes were never used",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0032018000000000003
+ },
+ {
+  "objective": "3.2",
+  "points": {
+   "shared service identity versus acting on behalf of the user": {
+    "verdict": "taught",
+    "quote": "**on-behalf-of**: the tool calls the data layer as the user; entitlements are enforced there, not in the prompt",
+    "quote found": true
+   },
+   "token passthrough and confused deputy": {
+    "verdict": "taught",
+    "quote": "The MCP server **MUST NOT** pass through the token it received from the MCP client.",
+    "quote found": true
+   },
+   "short-lived credentials instead of static keys": {
+    "verdict": "taught",
+    "quote": "Code in CI, on a server or in a cluster exchanges its identity provider's signed token for a **short-lived access token for one workspace**",
+    "quote found": true
+   },
+   "secrets never in prompts, logs or the repository": {
+    "verdict": "taught",
+    "quote": "**Secrets the agent's code needs → vault or proxy, not the sandbox environment.** With a Managed Agents vault, a sandbox under injection still sees only a placeholder.",
+    "quote found": true
+   },
+   "a subagent never gets more rights than its caller": {
+    "verdict": "taught",
+    "quote": "**Subagents get less:** a subset of the parent's scopes; a shorter life",
+    "quote found": false
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0020652
+ },
+ {
+  "objective": "3.3",
+  "points": {
+   "name the binding constraint first: accuracy or latency": {
+    "verdict": "taught",
+    "quote": "know which constraint is binding before you spend effort on the others.",
+    "quote found": true
+   },
+   "a change that helps the other metric doesn't solve the problem": {
+    "verdict": "taught",
+    "quote": "a cheaper config that fails quality is not cheaper.",
+    "quote found": true
+   },
+   "reranking or fewer, better chunks instead of more chunks": {
+    "verdict": "taught",
+    "quote": "With the reranker, the top 5 hold almost everything the top 10 held without it, so each answer call can be smaller and less noisy.",
+    "quote found": true
+   },
+   "find where time goes (retrieval, first token, output, turns) before changing anything": {
+    "verdict": "taught",
+    "quote": "Cost per question, turns per question, cache hit rate (cache-read / prompt tokens), thinking tokens, p50/p95 per segment.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0035584
+ },
+ {
+  "objective": "3.4",
+  "points": {
+   "successful HTTP status doesn't mean a correct answer: quality needs its own signal": {
+    "verdict": "taught",
+    "quote": "Label-free signals (tool not-found rate, abstentions, answer length, errors, cost) cover **100% of traffic** in real time. Human labels cover a sample, later.",
+    "quote found": true
+   },
+   "log inputs, tool calls, versions and results so that a run can be explained": {
+    "verdict": "taught",
+    "quote": "Walk the trace in pipeline order and stop at the first stage that went wrong",
+    "quote found": true
+   },
+   "alerts on signals that need no labels (drift, empty results, refusals)": {
+    "verdict": "taught",
+    "quote": "Alerts are rules on windowed metrics, against fixed SLOs or a **baseline**",
+    "quote found": true
+   },
+   "random sample reviewed by people to find silent failures": {
+    "verdict": "mentioned",
+    "quote": "Stratified review: send all flagged answers, many risk-segment answers and a few of the rest to humans.",
+    "quote found": true
+   },
+   "one trace across agents and tools": {
+    "verdict": "taught",
+    "quote": "They join into one trace through `traceparent`. **Recommend both.**",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0015207
+ },
+ {
+  "objective": "3.5",
+  "points": {
+   "full corpus in context for a small, stable corpus": {
+    "verdict": "taught",
+    "quote": "if the knowledge base is under about **200,000 tokens** (~500 pages), just include it all and use prompt caching; RAG is unnecessary.",
+    "quote found": true
+   },
+   "agentic search for changing data or multi-step questions": {
+    "verdict": "taught",
+    "quote": "Agentic search can check every candidate.",
+    "quote found": true
+   },
+   "index for a large corpus with many simple queries and tight latency": {
+    "verdict": "taught",
+    "quote": "Is the latency budget a few seconds, at high volume? | **pre-built RAG**, with an honest fallback",
+    "quote found": true
+   },
+   "contextual retrieval: add context to each chunk before indexing": {
+    "verdict": "taught",
+    "quote": "**Contextual retrieval** | prepends a short Claude-written context to each chunk before **both** indexes",
+    "quote found": true
+   },
+   "combine keyword and vector search": {
+    "verdict": "taught",
+    "quote": "**Hybrid** | runs both, fuses the rankings (reciprocal rank fusion) | weights and depth",
+    "quote found": true
+   },
+   "fallback when retrieval finds nothing good": {
+    "verdict": "taught",
+    "quote": "Use RAG for what an index answers well, and route the rest to agentic search over the live store: exhaustive or multi-hop questions, low retrieval scores",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0024684000000000004
+ },
+ {
+  "objective": "3.6",
+  "points": {
+   "MCP when several clients need the same capability": {
+    "verdict": "taught",
+    "quote": "Several consumers, per-user auth, writes (one contract, OAuth + scopes, confirmation) | MCP server",
+    "quote found": false
+   },
+   "direct API or CLI for one consumer or tight latency": {
+    "verdict": "taught",
+    "quote": "Read-only, one consumer, an agent that already has a shell and a vetted CLI? Then a **CLI** costs the least work",
+    "quote found": true
+   },
+   "agent-to-agent handoff when the other side has its own state and judgement": {
+    "verdict": "taught",
+    "quote": "Hand off for **work**, connect for **data**.",
+    "quote found": true
+   },
+   "how each mechanism handles state and identity": {
+    "verdict": "taught",
+    "quote": "**Stateful**: the callee keeps its own context and conversation (MA subagent threads persist)",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0023231000000000003
+ },
+ {
+  "objective": "3.7",
+  "points": {
+   "many tools, few used per task: load on demand": {
+    "verdict": "taught",
+    "quote": "Tool search keeps only the search tool and a few **hot** tools in context; the rest are `defer_loading: true` and loaded when matched.",
+    "quote found": true
+   },
+   "small or always used set: load up front": {
+    "verdict": "taught",
+    "quote": "Below ~10 tools, all used, load them up front.",
+    "quote found": true
+   },
+   "on-demand loading costs extra turns or latency": {
+    "verdict": "taught",
+    "quote": "Each search adds a server-side step, visible in `mean s`, so you pay a little latency per request to save tokens.",
+    "quote found": true
+   },
+   "effect on tool selection accuracy": {
+    "verdict": "taught",
+    "quote": "Selection *\"degrades once you exceed 30–50 available tools\"*.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0027741000000000003
+ },
+ {
+  "objective": "3.8",
+  "points": {
+   "idempotency key for tools with side effects": {
+    "verdict": "taught",
+    "quote": "Fix: an idempotency key from the business identity (e.g. tool + company + case id), checked at the system that performs the effect.",
+    "quote found": true
+   },
+   "retry only temporary errors, with backoff, jitter and the retry-after header": {
+    "verdict": "taught",
+    "quote": "SDK retries of a 5xx are safe because a failed request produced no tool effect.",
+    "quote found": true
+   },
+   "a timeout doesn't tell whether the action happened": {
+    "verdict": "taught",
+    "quote": "Timeouts are per attempt. A timed-out request may still have been processed and billed.",
+    "quote found": true
+   },
+   "fallback route with known quality": {
+    "verdict": "taught",
+    "quote": "Fallback routes are releases. A fallback model or surface must pass the same regression suite as the primary, and be re-checked on every prompt or tool change.",
+    "quote found": true
+   },
+   "limit retries or concurrency so that retries don't make the overload worse": {
+    "verdict": "taught",
+    "quote": "Without one, every client retries 3× during an overload, offered load quadruples, and the retries become the outage (a retry storm).",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0028216000000000005
+ },
+ {
+  "objective": "4.1",
+  "points": {
+   "find the missing dimension: accuracy, groundedness, latency, cost, safety, security": {
+    "verdict": "taught",
+    "quote": "Six dimensions, three grading targets.",
+    "quote found": true
+   },
+   "grade the right target: the final answer, a step, or the retrieval": {
+    "verdict": "taught",
+    "quote": "Grading the trajectory catches \"right answer, wrong path\": numbers given without calling the tool, the wrong policy looked up, or ten calls where two would do.",
+    "quote found": true
+   },
+   "every production failure becomes a test case": {
+    "verdict": "taught",
+    "quote": "Each incident becomes a regression case. It is worth keeping only if it discriminates",
+    "quote found": true
+   },
+   "an average hides a weak segment": {
+    "verdict": "taught",
+    "quote": "An average of 90% can hide a segment at 0%, and the risky segments are usually the small ones.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0017847
+ },
+ {
+  "objective": "4.2",
+  "points": {
+   "each decision (model change, prompt change, release) needs its own evaluation": {
+    "verdict": "taught",
+    "quote": "An eval exists to make a decision. \"How good is the model?\" has no answer. \"Can we ship prompt v2 to the credit desk?\" does.",
+    "quote found": true
+   },
+   "success criterion from the business outcome": {
+    "verdict": "taught",
+    "quote": "Success criteria: one measurable statement per risk, each with a threshold and a reason traced back to the outcome.",
+    "quote found": true
+   },
+   "test set reflects real traffic, plus rare and risky cases": {
+    "verdict": "taught",
+    "quote": "Your eval set is a model of production. If the model is wrong, so is every score.",
+    "quote found": true
+   },
+   "mix of methods: code checks, model graders, people": {
+    "verdict": "taught",
+    "quote": "Mixed methods: run code on everything and the model grader on everything; measure their agreement (raw and Cohen's κ); send disagreements, risk-segment failures and a random spot check",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0012258
+ },
+ {
+  "objective": "4.3",
+  "points": {
+   "position bias: swap the order": {
+    "verdict": "taught",
+    "quote": "ask every pair in **both orders** | count a win only if it holds in both orders; otherwise it's a tie",
+    "quote found": true
+   },
+   "verbosity bias: length must not score": {
+    "verdict": "taught",
+    "quote": "rubric says length is not a merit; pointwise criteria; pairs that control for length",
+    "quote found": true
+   },
+   "self-preference: judge from another family or checked against people": {
+    "verdict": "taught",
+    "quote": "use a judge from a different family or tier than the system under test; calibrate on human labels",
+    "quote found": true
+   },
+   "judge drift: fixed judge version and re-calibration": {
+    "verdict": "taught",
+    "quote": "**pin** model id + prompt + schema = judge id; re-calibrate on every change; store the judge id with every verdict",
+    "quote found": true
+   },
+   "calibrate against human labels before trusting the judge": {
+    "verdict": "taught",
+    "quote": "**Calibrate against human labels before trusting a judge.** You keep a small set of answers whose correct verdict a **human** has decided",
+    "quote found": false
+   },
+   "correct the bias that the evidence shows, not all of them": {
+    "verdict": "mentioned",
+    "quote": "Look at these **by category**. A judge can hit 80% overall and still miss every case of the one failure that matters.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0014104999999999999
+ },
+ {
+  "objective": "4.4",
+  "points": {
+   "same cases for both versions (paired)": {
+    "verdict": "taught",
+    "quote": "In a **paired** design, both variants answer the **same** cases, so each case is its own control. Case difficulty, often the biggest source of variance, cancels out of the difference.",
+    "quote found": true
+   },
+   "several trials per case to separate effect from run-to-run variation": {
+    "verdict": "taught",
+    "quote": "**Trials per case.** Run each case *k* times and treat its pass rate as the measurement. Three trials tell a solid case (3/3) from a flaky one (1/3–2/3).",
+    "quote found": true
+   },
+   "more cases or more trials: which one helps when": {
+    "verdict": "taught",
+    "quote": "The unit of analysis is the case, not the run. 40 cases × 3 trials is 40 independent observations",
+    "quote found": true
+   },
+   "decide metric and rule before the run": {
+    "verdict": "taught",
+    "quote": "**Pre-register:** hypothesis, metrics, decision rule, budget",
+    "quote found": true
+   },
+   "change one thing at a time": {
+    "verdict": "missing",
+    "quote": "",
+    "quote found": false
+   },
+   "sample size from the effect that matters and the budget": {
+    "verdict": "taught",
+    "quote": "Simulate it from your baseline per-case pass rates for each (cases, trials) pair, cost each one, and pick the cheapest design that reaches 80% power within budget.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0007575
+ },
+ {
+  "objective": "4.5",
+  "points": {
+   "retrieval failure: the right document was never in the context": {
+    "verdict": "taught",
+    "quote": "Did the needed fact exist, yet never reach the model (not found, wrong document)? ... If not, it is retrieval, even when the answer then invents or misstates something.",
+    "quote found": true
+   },
+   "hallucination: the right evidence was there, the answer ignores it": {
+    "verdict": "taught",
+    "quote": "Numbers not in, or derivable from, the context = **hallucination**.",
+    "quote found": true
+   },
+   "tool or subagent error passed on as a normal result": {
+    "verdict": "taught",
+    "quote": "a tool failure the model papers over with numbers is a tool error (root cause) plus a hallucination (contributing).",
+    "quote found": true
+   },
+   "model mismatch: fails with correct context and prompt, a stronger model passes": {
+    "verdict": "taught",
+    "quote": "A stronger model can't retrieve a record the tool never returns.",
+    "quote found": true
+   },
+   "replay with one change to confirm the cause": {
+    "verdict": "taught",
+    "quote": "Confirm it by re-running the **same input** with **one** component changed",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0018275
+ },
+ {
+  "objective": "4.6",
+  "points": {
+   "find where spend or time is concentrated first": {
+    "verdict": "taught",
+    "quote": "Read telemetry first. Cost per question, turns per question, cache hit rate (cache-read / prompt tokens), thinking tokens, p50/p95 per segment. The biggest lever is usually visible there.",
+    "quote found": true
+   },
+   "low cache hit rate: look for changing content near the start": {
+    "verdict": "taught",
+    "quote": "The first byte that differs ends the shared part; everything after it is paid at full price (or as a new write).",
+    "quote found": true
+   },
+   "batch for work nobody waits for": {
+    "verdict": "taught",
+    "quote": "Batch what can wait (evals, re-scoring, bulk drafting): 50% off, results within 24 h. Never interactive traffic.",
+    "quote found": true
+   },
+   "every saving is checked against the quality floor": {
+    "verdict": "taught",
+    "quote": "Keep the eval running: a cheaper config that fails quality is not cheaper.",
+    "quote found": true
+   },
+   "output tokens and number of turns often dominate": {
+    "verdict": "taught",
+    "quote": "Output tokens, including thinking: effort controls how much the model thinks and writes. Lower effort is cheaper and faster, if quality holds on your eval.",
+    "quote found": false
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0021955000000000004
+ },
+ {
+  "objective": "4.7",
+  "points": {
+   "plan backwards from the retirement date": {
+    "verdict": "mentioned",
+    "quote": "Keep an inventory, read the lifecycle signals, scan each call site for breaking changes, prove the replacement on your regression suite, and decide",
+    "quote found": true
+   },
+   "pinned version versus alias": {
+    "verdict": "taught",
+    "quote": "Every Claude model id is a pinned snapshot, including the dateless ids from the 4.6 generation on",
+    "quote found": true
+   },
+   "re-tune prompts when the regression shows prompt-related failures": {
+    "verdict": "mentioned",
+    "quote": "TUNE: default effort, tokenizer and token budgets, prompt sensitivity, price book and dashboards.",
+    "quote found": true
+   },
+   "re-baseline evaluations and re-calibrate judges": {
+    "verdict": "taught",
+    "quote": "Judges are models too. If the judge's model changes, re-calibrate it against human labels (M06.3) before trusting its scores.",
+    "quote found": true
+   },
+   "deferring is only an option while the old model is still served": {
+    "verdict": "taught",
+    "quote": "pin / defer | the current model is active and the candidate gains nothing. Re-check later. **Never defer past a retirement date.**",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0008398
+ },
+ {
+  "objective": "5.1",
+  "points": {
+   "put the control where the misuse path passes: input, tool, output": {
+    "verdict": "taught",
+    "quote": "**Put a deterministic control at the point where the damage happens**: the egress call, the state change, the rendered answer.",
+    "quote found": true
+   },
+   "a control must not block legitimate use: measure false positives": {
+    "verdict": "taught",
+    "quote": "**Measure false positives.** A guardrail that blocks good work gets switched off.",
+    "quote found": true
+   },
+   "deterministic control for actions, model-based for language": {
+    "verdict": "taught",
+    "quote": "Classifiers and heuristics are signals, not boundaries.",
+    "quote found": true
+   },
+   "a prompt is not an enforcement layer": {
+    "verdict": "taught",
+    "quote": "Prompt hardening *lowers* the success rate; it never makes it zero.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0013904000000000002
+ },
+ {
+  "objective": "5.2",
+  "points": {
+   "all retrieved text, tool results, MCP responses and third-party Skills are untrusted": {
+    "verdict": "taught",
+    "quote": "Indirect is the dangerous kind: the analyst is honest, and the attacker never talks to the system.",
+    "quote found": true
+   },
+   "limit what the agent can do after it has read untrusted content": {
+    "verdict": "taught",
+    "quote": "Design so that a fooled model cannot do damage: no exit for the data, no unreviewed action.",
+    "quote found": true
+   },
+   "separate reader without tools (quarantine)": {
+    "verdict": "taught",
+    "quote": "A **quarantined** model call reads it. That call has no tools, no private data and no egress.",
+    "quote found": true
+   },
+   "break the combination of private data, untrusted content and a way out": {
+    "verdict": "taught",
+    "quote": "With all three, one injected instruction can read the data and send it out. The strongest fix is often architectural: **remove one leg**",
+    "quote found": true
+   },
+   "review and pin third-party Skills and MCP servers": {
+    "verdict": "taught",
+    "quote": "review and pin them (digest, version);",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0029332
+ },
+ {
+  "objective": "5.3",
+  "points": {
+   "rank by exposure: likelihood times impact, given existing controls": {
+    "verdict": "taught",
+    "quote": "Risk = likelihood × impact, weighted by **exposure** (how many people or how much traffic reach that path).",
+    "quote found": true
+   },
+   "token and quota exhaustion as a risk": {
+    "verdict": "taught",
+    "quote": "**Token and quota exhaustion** is a security risk as well as a cost problem: loops, fan-out and huge pastes burn budget; one tenant can starve others;",
+    "quote found": true
+   },
+   "dependency and supply-chain risk": {
+    "verdict": "taught",
+    "quote": "**Supply chain** is anything you run but didn't write, or wrote once and stopped watching: packages, model weights, MCP servers, Skills, plugins.",
+    "quote found": true
+   },
+   "after a control, state the residual risk": {
+    "verdict": "taught",
+    "quote": "Score twice: **inherent** (no controls) and **residual** (with the controls you actually built). Name each control and where it lives.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0013819000000000001
+ },
+ {
+  "objective": "5.4",
+  "points": {
+   "gate before irreversible or high-stakes actions only": {
+    "verdict": "taught",
+    "quote": "Place gates on Project A's actions with a deterministic rule",
+    "quote found": true
+   },
+   "too many gates create queues and approval without reading": {
+    "verdict": "taught",
+    "quote": "Reviewer capacity: queueing, rubber-stamp risk",
+    "quote found": true
+   },
+   "the gate stops the one action, other work continues": {
+    "verdict": "mentioned",
+    "quote": "Act, then notify: the breach freeze. It is high-stakes but protective and reversible",
+    "quote found": true
+   },
+   "the reviewer sees what will be executed, not a summary of the plan": {
+    "verdict": "taught",
+    "quote": "The shows the evidence, not the agent's summary",
+    "quote found": false
+   },
+   "what happens if nobody answers (timeout)": {
+    "verdict": "taught",
+    "quote": "a timeout or an unavailable reviewer means *not approved*",
+    "quote found": true
+   },
+   "the model's own confidence is not a gate": {
+    "verdict": "taught",
+    "quote": "Its self-reported confidence is not calibrated. In M06.6 the model said 0.90 on 22 wrong answers.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0014609
+ },
+ {
+  "objective": "5.5",
+  "points": {
+   "map each obligation to a control and to evidence": {
+    "verdict": "taught",
+    "quote": "Every row names its evidence artifact. That is what makes the map defensible: an auditor can open the M07 reports and the tests.",
+    "quote found": true
+   },
+   "region of processing, retention and access are different obligations": {
+    "verdict": "taught",
+    "quote": "Where does inference run? | inference_geo: \"global\" (default) or \"us\", per request or as a workspace default.",
+    "quote found": true
+   },
+   "which features are not covered by zero data retention": {
+    "verdict": "taught",
+    "quote": "Batch (29 days), Files, Skills, code execution, MCP connector, message threads, Managed Agents.",
+    "quote found": true
+   },
+   "PII is removed or replaced before the model call": {
+    "verdict": "taught",
+    "quote": "The model sees only tokens, and the answer is unmasked afterwards for the analyst.",
+    "quote found": true
+   },
+   "tenant isolation enforced in code and data": {
+    "verdict": "mentioned",
+    "quote": "Data access | on-behalf-of + RLS per desk (M07.3) | desks see only their own book (information barriers)",
+    "quote found": true
+   },
+   "audit log that the customer keeps": {
+    "verdict": "taught",
+    "quote": "for Project A's API workloads, the bank writes its own audit record per request.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0018573
+ },
+ {
+  "objective": "5.6",
+  "points": {
+   "bias from data, from the prompt's framing, or from the evaluation design": {
+    "verdict": "taught",
+    "quote": "**Three places it comes from:** table with Data, Prompt framing, Evaluation design sources and how each enters the model",
+    "quote found": false
+   },
+   "test by changing only the group attribute (paired cases)": {
+    "verdict": "taught",
+    "quote": "**How to test it: counterfactual pairs.** Keep the application identical and change only the name, then compare scores and decisions. This is a paired design (M06.3).",
+    "quote found": true
+   },
+   "mitigation must fit the source": {
+    "verdict": "taught",
+    "quote": "Each needs a different fix.",
+    "quote found": true
+   },
+   "a proxy attribute can carry the bias when the group is removed": {
+    "verdict": "taught",
+    "quote": "Blinding (removing identity fields the task doesn't need) is a strong, cheap mitigation. It does not handle **proxies** (postcode, school, sector), which need their own tests.",
+    "quote found": true
+   },
+   "difference in results is not yet proof of bias: check legitimate factors": {
+    "verdict": "taught",
+    "quote": "**Always measure the noise floor first.** The same input twice can already give different scores. A \"gap\" smaller than the noise is not evidence.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0007696000000000001
+ },
+ {
+  "objective": "6.1",
+  "points": {
+   "100% accuracy or 'never wrong' can't be promised": {
+    "verdict": "taught",
+    "quote": "\"100% accurate\" becomes \"≥ 98% on the regression set, every number traceable\"",
+    "quote found": true
+   },
+   "turn it into a measurable target with a process for errors": {
+    "verdict": "taught",
+    "quote": "Rewrite them so they can be measured",
+    "quote found": true
+   },
+   "promises that depend on Anthropic or a cloud provider (uptime, model lifetime)": {
+    "verdict": "taught",
+    "quote": "availability higher than the dependencies combined;",
+    "quote found": true
+   },
+   "identical output for identical input can't be promised": {
+    "verdict": "mentioned",
+    "quote": "absolute accuracy or determinism;",
+    "quote found": true
+   },
+   "solve by a clearer requirement or by a change of design": {
+    "verdict": "taught",
+    "quote": "\"EU-only\" becomes \"US inference via `inference_geo`, or re-open the surface decision\"",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0017319000000000002
+ },
+ {
+  "objective": "6.2",
+  "points": {
+   "check the record against every stakeholder constraint": {
+    "verdict": "taught",
+    "quote": "Look for the constraint nobody mentions. Go through the stakeholders one by one. A wrong sentence is easy to spot; a missing one is not.",
+    "quote found": true
+   },
+   "state the trade-off and the residual risk": {
+    "verdict": "taught",
+    "quote": "**Trade-off** means: what you give up to get what you want. If a record names no trade-off, something is missing from it.",
+    "quote found": true
+   },
+   "claims about model behaviour with sample size and uncertainty": {
+    "verdict": "taught",
+    "quote": "If 12 of 12 answers are fine, the true rate could still be as low as 78%. If 96 of 96 are fine, it is at least 97%.",
+    "quote found": true
+   },
+   "alternatives with the reason for rejection": {
+    "verdict": "mentioned",
+    "quote": "The options table also says what the rejected options would have offered.",
+    "quote found": true
+   },
+   "conditions for opening the decision again": {
+    "verdict": "taught",
+    "quote": "A trigger is only useful if something checks it. Most of these can run as a monthly job.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0008201
+ },
+ {
+  "objective": "6.3",
+  "points": {
+   "what would block the receiving team: missing assumption, dependency or runbook step": {
+    "verdict": "taught",
+    "quote": "**Ask: what would block the receiving team?** The right answer closes the gap that stops them from acting, not the one that would be nice to have.",
+    "quote found": true
+   },
+   "runbook with trigger, action, owner and rollback": {
+    "verdict": "mentioned",
+    "quote": "Previous version is restored | there is a plan | a bad prompt is live, and every minute counts | the setting, the command, who may do it",
+    "quote found": true
+   },
+   "who owns prompts, evaluations and model updates afterwards": {
+    "verdict": "mentioned",
+    "quote": "Monthly | Service-level report; docs check for model retirement and changed features (M08.4, M08.5) | platform lead",
+    "quote found": true
+   },
+   "test the package with someone who doesn't know the system": {
+    "verdict": "taught",
+    "quote": "A reviewer who knows the system fills gaps without noticing. A model that has only the package cannot.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0018122999999999998
+ },
+ {
+  "objective": "7.1",
+  "points": {
+   "plugin contains skills, hooks, subagents, commands and MCP configuration": {
+    "verdict": "taught",
+    "quote": "A plugin is a folder that installs as one unit:",
+    "quote found": true
+   },
+   "marketplace for distribution and versions": {
+    "verdict": "taught",
+    "quote": "A marketplace is a catalog, not a store. It is a git repo (or directory) holding `.claude-plugin/marketplace.json`:",
+    "quote found": true
+   },
+   "managed settings for rules that nobody may switch off": {
+    "verdict": "taught",
+    "quote": "Central control: managed settings. Managed settings sit above everything (M05.2).",
+    "quote found": true
+   },
+   "security centrally, working style left to teams": {
+    "verdict": "taught",
+    "quote": "**Central** = what must hold for every run, unattended ones included (providers, secrets, bypass, sources of code and tools, telemetry). **Team-owned** = conventions and workflow (plugins, repo settings).",
+    "quote found": true
+   },
+   "restrict which marketplaces and MCP servers may be used": {
+    "verdict": "taught",
+    "quote": "`strictKnownMarketplaces` | plugins only from approved marketplaces",
+    "quote found": true
+   },
+   "unattended runs need enforced limits because nobody answers prompts": {
+    "verdict": "taught",
+    "quote": "Keys that make unattended runs safe:",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0013824999999999998
+ },
+ {
+  "objective": "7.2",
+  "points": {
+   "what each permission mode allows (default, acceptEdits, plan, auto, dontAsk, bypassPermissions)": {
+    "verdict": "taught",
+    "quote": "| `default` | reads in the working dirs, read-only Bash (`ls`, `cat`, `grep`, read-only `git` ...) | prompts |",
+    "quote found": true
+   },
+   "dontAsk with an allow list for CI": {
+    "verdict": "taught",
+    "quote": "`dontAsk` = deny anything not pre-approved (CI).",
+    "quote found": true
+   },
+   "bypassPermissions only in an isolated environment": {
+    "verdict": "taught",
+    "quote": "**Only in an isolated container or VM**",
+    "quote found": true
+   },
+   "deny rules win over allow rules, and hooks can still block": {
+    "verdict": "taught",
+    "quote": "Order: **rules (deny > ask > allow) → mode → sandbox**. Deny rules hold in every mode. A hook's allow can't beat a deny.",
+    "quote found": true
+   },
+   "subagent definition: own tools, own model": {
+    "verdict": "taught",
+    "quote": "An `AgentDefinition` gives a subagent its own system prompt (`prompt`), **its own tool list**, model, `maxTurns`, effort and permission mode.",
+    "quote found": true
+   },
+   "headless: turn and cost limits, machine-readable output": {
+    "verdict": "taught",
+    "quote": "`--max-turns`, `--max-budget-usd` and a cheap `--model` on the CLI;",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0022071
+ },
+ {
+  "objective": "7.3",
+  "points": {
+   "a named person owns and approves each change": {
+    "verdict": "taught",
+    "quote": "**Accountability does not move to the model.** The person who runs the agent and merges its change owns that change, exactly as if they had typed it.",
+    "quote found": true
+   },
+   "the author (or its agent) must not be the only reviewer": {
+    "verdict": "taught",
+    "quote": "Branch protection needs a human approval from someone other than the author, plus CODEOWNERS approval for sensitive paths.",
+    "quote found": true
+   },
+   "AI review supports human review, it doesn't replace it": {
+    "verdict": "taught",
+    "quote": "An AI review is a **required status check**. It is never an **approval**, and the agent's own approval never counts.",
+    "quote found": true
+   },
+   "attribution and provenance make changes traceable": {
+    "verdict": "taught",
+    "quote": "Attribution. The commit says AI was involved. By default Claude Code adds `Co-Authored-By: <model name> <noreply@anthropic.com>`, while the **human stays the git author**.",
+    "quote found": true
+   },
+   "review effort by risk of the change": {
+    "verdict": "mentioned",
+    "quote": "Review rules live in **`REVIEW.md`**, read from the protected default branch, so a pull request can't weaken its own review.",
+    "quote found": true
+   }
+  },
+  "stop": "end_turn",
+  "cost": 0.0013166
+ }
+]

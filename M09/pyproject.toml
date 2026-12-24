@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "certkit"
+version = "0.1.0"
+description = "ClaudeExpert M09 toolkit: exam audits, self-tests and readiness"
+requires-python = ">=3.11"
+dependencies = ["anthropic", "claudekit", "archkit"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools]
+# The M09 folder itself is the package (same layout as claudekit ... evalkit).
+packages = ["certkit"]
+package-dir = { "certkit" = "." }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -p no:cacheprovider"

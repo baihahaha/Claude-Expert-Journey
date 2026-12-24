@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evalkit"
+version = "0.1.0"
+description = "ClaudeExpert M06 toolkit: evaluation, observability and optimization of Claude systems"
+requires-python = ">=3.11"
+dependencies = ["anthropic", "claudekit"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools]
+# The M06 folder itself is the package (same layout as claudekit, agentkit, integrationkit and codekit).
+packages = ["evalkit"]
+package-dir = { "evalkit" = "." }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -p no:cacheprovider"

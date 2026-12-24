@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentkit"
+version = "0.1.0"
+description = "ClaudeExpert M03 toolkit: agent patterns, loops, control and orchestration on claudekit"
+requires-python = ">=3.11"
+dependencies = ["anthropic>=2.24", "claudekit", "claude-agent-sdk>=0.2.201"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools]
+# The M03 folder itself is the package (same layout as claudekit in M01).
+packages = ["agentkit"]
+package-dir = { "agentkit" = "." }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -p no:cacheprovider"
+markers = ["live: calls the real Claude API; runs only when AGENTKIT_LIVE=1"]

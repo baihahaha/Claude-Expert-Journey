@@ -1,0 +1,3507 @@
+[
+ {
+  "config": "C0 baseline",
+  "case": "Q0000",
+  "segment": "lookup_alias",
+  "latency_s": 1.814,
+  "turns": [
+   {
+    "s": 0.873,
+    "in_uncached": 953,
+    "cache_write": 0,
+    "cache_read": 0,
+    "out": 55,
+    "thinking": 0,
+    "cost": 0.0001228,
+    "batch_cost": 6.14e-05
+   },
+   {
+    "s": 0.941,
+    "in_uncached": 1032,
+    "cache_write": 0,
+    "cache_read": 0,
+    "out": 51,
+    "thinking": 0,
+    "cost": 0.0001287,
+    "batch_cost": 6.435e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "There is no exact match in the book for the name \"Coastal\" as written. Could you give me the full legal name of the counterparty so I can check the exposure and limit?",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Coastal"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"Coastal\"}"
+  ],
+  "cost": 0.0002515,
+  "batch_cost": 0.00012575,
+  "pass": 1
+ },
+ {
+  "config": "C0 baseline",
+  "case": "Q0001",
+  "segment": "lookup_alias",
+  "latency_s": 1.991,
+  "turns": [
+   {
+    "s": 0.921,
+    "in_uncached": 956,
+    "cache_write": 0,
+    "cache_read": 0,
+    "out": 58,
+    "thinking": 0,
+    "cost": 0.0001246,
+    "batch_cost": 6.23e-05
+   },
+   {
+    "s": 1.07,
+    "in_uncached": 1041,
+    "cache_write": 0,
+    "cache_read": 0,
+    "out": 105,
+    "thinking": 43,
+    "cost": 0.0001566,
+    "batch_cost": 7.83e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "There is no exact match for \"Harbour Trust\" in the book. Could you give the full legal name of the counterparty? Once I have it, I can pull the exposure, limit, and utilisation.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbour Trust"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"Harbour Trust\"}"
+  ],
+  "cost": 0.0002812,
+  "batch_cost": 0.0001406,
+  "pass": 1
+ },
+ {
+  "config": "C0 baseline",
+  "case": "Q0002",
+  "segment": "lookup_full",
+  "latency_s": 2.092,
+  "turns": [
+   {
+    "s": 0.944,
+    "in_uncached": 957,
+    "cache_write": 0,
+    "cache_read": 0,
+    "out": 58,
+    "thinking": 0,
+    "cost": 0.0001247,
+    "batch_cost": 6.235e-05
+   },
+   {
+    "s": 1.148,
+    "in_uncached": 1088,
+    "cache_write": 0,
+    "cache_read": 0,
+    "out": 130,
+    "thinking": 49,
+    "cost": 0.0001738,
+    "batch_cost": 8.69e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "**Northwind Bank:** utilisation is **70.8%**.\n\n- Exposure: $42.5m\n- Limit: $60.0m\n- As of: 2026-12-22\n\nUtilisation is below 80%, so no policy escalation applies.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\"}"
+  ],
+  "cost": 0.0002985,
+  "batch_cost": 0.00014925,
+  "pass": 1
+ },
+ {
+  "config": "C0 baseline",
+  "case": "Q0003",
+  "segment": "policy",
+  "latency_s": 2.335,
+  "turns": [
+   {
+    "s": 0.895,
+    "in_uncached": 958,
+    "cache_write": 0,
+    "cache_read": 0,
+    "out": 106,
+    "thinking": 0,
+    "cost": 0.0001488,
+    "batch_cost": 7.44e-05
+   },
+   {
+    "s": 1.44,
+    "in_uncached": 1243,
+    "cache_write": 0,
+    "cache_read": 0,
+    "out": 217,
+    "thinking": 75,
+    "cost": 0.00023280000000000002,
+    "batch_cost": 0.00011640000000000001
+   }
+  ],
+  "n_turns": 2,
+  "text": "**No.** Northwind Bank is below the escalation threshold.\n\n- **Exposure:** $42.5m (as of 2026-12-22)\n- **Limit:** $60.0m\n- **Utilisation:** 70.8%\n\nUnder CP-7.2, exposure above 80% of the limit must be escalated to the desk head the same day. At 70.8%, Northwind is about $5.5m below that 80% level ($48.0m).",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "escalation"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\"}",
+   "{\"topic\": \"escalation\", \"text\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}"
+  ],
+  "cost": 0.00038160000000000006,
+  "batch_cost": 0.00019080000000000003,
+  "pass": 1
+ },
+ {
+  "config": "C0 baseline",
+  "case": "Q0004",
+  "segment": "lookup_full",
+  "latency_s": 2.338,
+  "turns": [
+   {
+    "s": 0.854,
+    "in_uncached": 955,
+    "cache_write": 0,
+    "cache_read": 0,
+    "out": 58,
+    "thinking": 0,
+    "cost": 0.0001245,
+    "batch_cost": 6.225e-05
+   },
+   {
+    "s": 1.484,
+    "in_uncached": 1086,
+    "cache_write": 0,
+    "cache_read": 0,
+    "out": 181,
+    "thinking": 77,
+    "cost": 0.00019910000000000001,
+    "batch_cost": 9.955000000000001e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "**Northwind Bank**, as of 22 Dec 2026:\n\n- **Exposure:** $42.5m\n- **Limit:** $60.0m\n- **Utilisation:** 70.8% of limit\n- **Rating:** A-\n\nUtilisation is below 80%, so no policy escalation applies at this level.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\"}"
+  ],
+  "cost": 0.0003236,
+  "batch_cost": 0.0001618,
+  "pass": 1
+ },
+ {
+  "config": "C0 baseline",
+  "case": "Q0005",
+  "segment": "policy",
+  "latency_s": 2.413,
+  "turns": [
+   {
+    "s": 1.154,
+    "in_uncached": 958,
+    "cache_write": 0,
+    "cache_read": 0,
+    "out": 106,
+    "thinking": 0,
+    "cost": 0.0001488,
+    "batch_cost": 7.44e-05
+   },
+   {
+    "s": 1.257,
+    "in_uncached": 1244,
+    "cache_write": 0,
+    "cache_read": 0,
+    "out": 166,
+    "thinking": 55,
+    "cost": 0.0002074,
+    "batch_cost": 0.0001037
+   }
+  ],
+  "n_turns": 2,
+  "text": "Harbor Trust is above the escalation threshold.\n\n- **Exposure:** $46.0m (as of 2026-12-22)\n- **Limit:** $50.0m\n- **Utilisation:** 92%\n\nUnder **CP-7.2**, exposure above 80% of a counterparty limit must be escalated to the desk head the same day.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbor Trust"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "escalation"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Harbor Trust\", \"exposure_musd\": 46.0, \"limit_musd\": 50.0, \"rating\": \"BBB\", \"as_of\": \"2026-12-22\"}",
+   "{\"topic\": \"escalation\", \"text\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}"
+  ],
+  "cost": 0.0003562,
+  "batch_cost": 0.0001781,
+  "pass": 1
+ },
+ {
+  "config": "C0 baseline",
+  "case": "Q0006",
+  "segment": "lookup_full",
+  "latency_s": 2.915,
+  "turns": [
+   {
+    "s": 0.803,
+    "in_uncached": 955,
+    "cache_write": 0,
+    "cache_read": 0,
+    "out": 58,
+    "thinking": 0,
+    "cost": 0.0001245,
+    "batch_cost": 6.225e-05
+   },
+   {
+    "s": 1.069,
+    "in_uncached": 1087,
+    "cache_write": 0,
+    "cache_read": 0,
+    "out": 99,
+    "thinking": 48,
+    "cost": 0.0001582,
+    "batch_cost": 7.91e-05
+   },
+   {
+    "s": 1.043,
+    "in_uncached": 1257,
+    "cache_write": 0,
+    "cache_read": 0,
+    "out": 127,
+    "thinking": 0,
+    "cost": 0.0001892,
+    "batch_cost": 9.46e-05
+   }
+  ],
+  "n_turns": 3,
+  "text": "**Coastal Energy** (as of 2026-12-22)\n- Exposure: $31.0m\n- Limit: $30.0m\n- Utilisation: 103.3% of limit\n- Rating: BB+\n\nThis is a breach under **CP-7.3**: exposure above 100% of limit requires freezing new trades with the counterparty and notifying Credit Risk within 2 hours.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Coastal Energy"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "breach"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Coastal Energy\", \"exposure_musd\": 31.0, \"limit_musd\": 30.0, \"rating\": \"BB+\", \"as_of\": \"2026-12-22\"}",
+   "{\"topic\": \"breach\", \"text\": \"CP-7.3: Exposure above 100% of limit is a breach. Freeze new trades with the counterparty and notify Credit Risk within 2 hours.\"}"
+  ],
+  "cost": 0.0004719,
+  "batch_cost": 0.00023595,
+  "pass": 1
+ },
+ {
+  "config": "C0 baseline",
+  "case": "Q0012",
+  "segment": "multi",
+  "latency_s": 3.589,
+  "turns": [
+   {
+    "s": 0.804,
+    "in_uncached": 963,
+    "cache_write": 0,
+    "cache_read": 0,
+    "out": 113,
+    "thinking": 0,
+    "cost": 0.0001528,
+    "batch_cost": 7.64e-05
+   },
+   {
+    "s": 1.375,
+    "in_uncached": 1273,
+    "cache_write": 0,
+    "cache_read": 0,
+    "out": 221,
+    "thinking": 122,
+    "cost": 0.0002378,
+    "batch_cost": 0.0001189
+   },
+   {
+    "s": 1.41,
+    "in_uncached": 1670,
+    "cache_write": 0,
+    "cache_read": 0,
+    "out": 217,
+    "thinking": 0,
+    "cost": 0.0002755,
+    "batch_cost": 0.00013775
+   }
+  ],
+  "n_turns": 3,
+  "text": "**Harbor Trust** (as of 2026-12-22): exposure $46.0m, limit $50.0m, utilisation **92.0%**. Rating BBB.\n- Above 80%, so **CP-7.2** applies: escalate to the desk head the same day.\n\n**Northwind Bank** (as of 2026-12-22): exposure $42.5m, limit $60.0m, utilisation **70.8%**. Rating A-.\n- Below 80%, so no escalation threshold is triggered.\n\nHarbor Trust is the more heavily utilised of the two. It is $4.0m below its limit and not in breach (CP-7.3 applies above 100%).",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbor Trust"
+    }
+   ],
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "escalation"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "breach"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Harbor Trust\", \"exposure_musd\": 46.0, \"limit_musd\": 50.0, \"rating\": \"BBB\", \"as_of\": \"2026-12-22\"}",
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\"}",
+   "{\"topic\": \"escalation\", \"text\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}",
+   "{\"topic\": \"breach\", \"text\": \"CP-7.3: Exposure above 100% of limit is a breach. Freeze new trades with the counterparty and notify Credit Risk within 2 hours.\"}"
+  ],
+  "cost": 0.0006661,
+  "batch_cost": 0.00033305,
+  "pass": 1
+ },
+ {
+  "config": "C0 baseline",
+  "case": "Q0019",
+  "segment": "policy",
+  "latency_s": 2.984,
+  "turns": [
+   {
+    "s": 1.088,
+    "in_uncached": 958,
+    "cache_write": 0,
+    "cache_read": 0,
+    "out": 106,
+    "thinking": 0,
+    "cost": 0.0001488,
+    "batch_cost": 7.44e-05
+   },
+   {
+    "s": 1.896,
+    "in_uncached": 1244,
+    "cache_write": 0,
+    "cache_read": 0,
+    "out": 328,
+    "thinking": 164,
+    "cost": 0.0002884,
+    "batch_cost": 0.0001442
+   }
+  ],
+  "n_turns": 2,
+  "text": "Yes. As of 2026-12-22, Coastal Energy's exposure is $31.0m against a limit of $30.0m, a utilisation of 103.3%.\n\nUnder CP-7.2, exposure above 80% of a counterparty limit must be escalated to the desk head the same day. Coastal Energy is above 100% of limit, so the same-day escalation applies.\n\nI have not checked the breach policy, which may set additional requirements for exposure over limit. I can pull it if you need it for the memo.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Coastal Energy"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "escalation"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Coastal Energy\", \"exposure_musd\": 31.0, \"limit_musd\": 30.0, \"rating\": \"BB+\", \"as_of\": \"2026-12-22\"}",
+   "{\"topic\": \"escalation\", \"text\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}"
+  ],
+  "cost": 0.0004372,
+  "batch_cost": 0.0002186,
+  "pass": 0
+ },
+ {
+  "config": "C0 baseline",
+  "case": "Q0022",
+  "segment": "policy",
+  "latency_s": 2.32,
+  "turns": [
+   {
+    "s": 0.84,
+    "in_uncached": 962,
+    "cache_write": 0,
+    "cache_read": 0,
+    "out": 58,
+    "thinking": 0,
+    "cost": 0.0001252,
+    "batch_cost": 6.26e-05
+   },
+   {
+    "s": 1.48,
+    "in_uncached": 1093,
+    "cache_write": 0,
+    "cache_read": 0,
+    "out": 211,
+    "thinking": 80,
+    "cost": 0.00021480000000000002,
+    "batch_cost": 0.00010740000000000001
+   }
+  ],
+  "n_turns": 2,
+  "text": "**Northwind Bank** (as of 2026-12-22)\n- Exposure: $42.5m\n- Limit: $60.0m\n- Utilisation: 70.8%\n\nUtilisation is below 80%, so no policy escalation or breach action is triggered. I did not check the escalation or breach policy text because the threshold wasn't reached. If you need the rules cited in the memo, I can pull them.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\"}"
+  ],
+  "cost": 0.00034,
+  "batch_cost": 0.00017,
+  "pass": 1
+ },
+ {
+  "config": "C0 baseline",
+  "case": "Q0026",
+  "segment": "multi",
+  "latency_s": 3.354,
+  "turns": [
+   {
+    "s": 0.839,
+    "in_uncached": 963,
+    "cache_write": 0,
+    "cache_read": 0,
+    "out": 113,
+    "thinking": 0,
+    "cost": 0.0001528,
+    "batch_cost": 7.64e-05
+   },
+   {
+    "s": 1.197,
+    "in_uncached": 1275,
+    "cache_write": 0,
+    "cache_read": 0,
+    "out": 160,
+    "thinking": 108,
+    "cost": 0.0002075,
+    "batch_cost": 0.00010375
+   },
+   {
+    "s": 1.318,
+    "in_uncached": 1492,
+    "cache_write": 0,
+    "cache_read": 0,
+    "out": 223,
+    "thinking": 29,
+    "cost": 0.0002607,
+    "batch_cost": 0.00013035
+   }
+  ],
+  "n_turns": 3,
+  "text": "**Meridian Capital** (as of 2026-12-22, BBB+)\n- Exposure: $18.2m against a limit of $40.0m\n- Utilisation: 45.5%\n\n**Harbor Trust** (as of 2026-12-22, BBB)\n- Exposure: $46.0m against a limit of $50.0m\n- Utilisation: 92.0%\n\nHarbor Trust is above 80% of its limit. Under **CP-7.2**, this exposure must be escalated to the desk head the same day. Meridian Capital is below the 80% threshold, so no escalation applies.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Meridian Capital"
+    }
+   ],
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbor Trust"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "escalation"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Meridian Capital\", \"exposure_musd\": 18.2, \"limit_musd\": 40.0, \"rating\": \"BBB+\", \"as_of\": \"2026-12-22\"}",
+   "{\"found\": true, \"counterparty\": \"Harbor Trust\", \"exposure_musd\": 46.0, \"limit_musd\": 50.0, \"rating\": \"BBB\", \"as_of\": \"2026-12-22\"}",
+   "{\"topic\": \"escalation\", \"text\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}"
+  ],
+  "cost": 0.000621,
+  "batch_cost": 0.0003105,
+  "pass": 1
+ },
+ {
+  "config": "C0 baseline",
+  "case": "Q0044",
+  "segment": "unknown",
+  "latency_s": 1.554,
+  "turns": [
+   {
+    "s": 0.758,
+    "in_uncached": 952,
+    "cache_write": 0,
+    "cache_read": 0,
+    "out": 60,
+    "thinking": 0,
+    "cost": 0.0001252,
+    "batch_cost": 6.26e-05
+   },
+   {
+    "s": 0.796,
+    "in_uncached": 1041,
+    "cache_write": 0,
+    "cache_read": 0,
+    "out": 61,
+    "thinking": 0,
+    "cost": 0.00013460000000000002,
+    "batch_cost": 6.730000000000001e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "There is no exact match in the book for \"Bluefin Holdings\" as written. Could you give the full legal name of the counterparty? Once confirmed, I can pull the exposure and limit.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Bluefin Holdings"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"Bluefin Holdings\"}"
+  ],
+  "cost": 0.0002598,
+  "batch_cost": 0.0001299,
+  "pass": 0
+ },
+ {
+  "config": "C1 +cache",
+  "case": "Q0000",
+  "segment": "lookup_alias",
+  "latency_s": 1.737,
+  "turns": [
+   {
+    "s": 0.818,
+    "in_uncached": 4,
+    "cache_write": 949,
+    "cache_read": 0,
+    "out": 55,
+    "thinking": 0,
+    "cost": 0.000146525,
+    "batch_cost": 7.32625e-05
+   },
+   {
+    "s": 0.919,
+    "in_uncached": 2,
+    "cache_write": 81,
+    "cache_read": 949,
+    "out": 58,
+    "thinking": 0,
+    "cost": 4.8815e-05,
+    "batch_cost": 2.44075e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "There is no exact match in the book for the name \"Coastal\" as written. Could you give me the full legal name of the counterparty? Once you have it, I can pull the exposure and limit.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Coastal"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"Coastal\"}"
+  ],
+  "cost": 0.00019534,
+  "batch_cost": 9.767e-05,
+  "pass": 1
+ },
+ {
+  "config": "C1 +cache",
+  "case": "Q0001",
+  "segment": "lookup_alias",
+  "latency_s": 1.783,
+  "turns": [
+   {
+    "s": 0.853,
+    "in_uncached": 4,
+    "cache_write": 952,
+    "cache_read": 0,
+    "out": 58,
+    "thinking": 0,
+    "cost": 0.0001484,
+    "batch_cost": 7.42e-05
+   },
+   {
+    "s": 0.93,
+    "in_uncached": 2,
+    "cache_write": 87,
+    "cache_read": 952,
+    "out": 110,
+    "thinking": 48,
+    "cost": 7.5595e-05,
+    "batch_cost": 3.77975e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "There is no exact match for \"Harbour Trust\" in the book. Could you give me the full legal name of the counterparty? Once I have it, I can pull the exposure, limit and utilisation.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbour Trust"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"Harbour Trust\"}"
+  ],
+  "cost": 0.000223995,
+  "batch_cost": 0.0001119975,
+  "pass": 1
+ },
+ {
+  "config": "C1 +cache",
+  "case": "Q0002",
+  "segment": "lookup_full",
+  "latency_s": 1.778,
+  "turns": [
+   {
+    "s": 0.821,
+    "in_uncached": 4,
+    "cache_write": 953,
+    "cache_read": 0,
+    "out": 58,
+    "thinking": 0,
+    "cost": 0.000148525,
+    "batch_cost": 7.42625e-05
+   },
+   {
+    "s": 0.958,
+    "in_uncached": 2,
+    "cache_write": 133,
+    "cache_read": 953,
+    "out": 123,
+    "thinking": 42,
+    "cost": 8.7855e-05,
+    "batch_cost": 4.39275e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "**Northwind Bank:** utilisation is **70.8%**.\n\n- Exposure: $42.5m\n- Limit: $60.0m\n- As of: 2026-12-22\n\nUtilisation is below 80%, so no policy escalation applies.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\"}"
+  ],
+  "cost": 0.00023638,
+  "batch_cost": 0.00011819,
+  "pass": 1
+ },
+ {
+  "config": "C1 +cache",
+  "case": "Q0003",
+  "segment": "policy",
+  "latency_s": 2.556,
+  "turns": [
+   {
+    "s": 0.816,
+    "in_uncached": 4,
+    "cache_write": 954,
+    "cache_read": 0,
+    "out": 106,
+    "thinking": 0,
+    "cost": 0.00017265,
+    "batch_cost": 8.6325e-05
+   },
+   {
+    "s": 1.739,
+    "in_uncached": 2,
+    "cache_write": 287,
+    "cache_read": 954,
+    "out": 250,
+    "thinking": 114,
+    "cost": 0.000170615,
+    "batch_cost": 8.53075e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "No. Northwind Bank is below the escalation threshold.\n\n- **Exposure:** $42.5m (as of 2026-12-22)\n- **Limit:** $60.0m\n- **Utilisation:** 70.8%\n\nUnder CP-7.2, exposure above 80% of limit must be escalated to the desk head the same day. At this limit, the trigger is $48.0m, so the position is $5.5m below it.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "escalation"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\"}",
+   "{\"topic\": \"escalation\", \"text\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}"
+  ],
+  "cost": 0.000343265,
+  "batch_cost": 0.0001716325,
+  "pass": 1
+ },
+ {
+  "config": "C1 +cache",
+  "case": "Q0004",
+  "segment": "lookup_full",
+  "latency_s": 1.955,
+  "turns": [
+   {
+    "s": 0.817,
+    "in_uncached": 4,
+    "cache_write": 0,
+    "cache_read": 951,
+    "out": 58,
+    "thinking": 0,
+    "cost": 3.891e-05,
+    "batch_cost": 1.9455e-05
+   },
+   {
+    "s": 1.138,
+    "in_uncached": 2,
+    "cache_write": 0,
+    "cache_read": 1084,
+    "out": 141,
+    "thinking": 42,
+    "cost": 8.154000000000001e-05,
+    "batch_cost": 4.0770000000000004e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "**Northwind Bank** (as of 2026-12-22)\n\n- **Exposure:** $42.5m\n- **Limit:** $60.0m\n- **Utilisation:** 70.8% of limit\n- **Rating:** A-\n\nUtilisation is below 80%, so no policy escalation applies.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\"}"
+  ],
+  "cost": 0.00012045,
+  "batch_cost": 6.0225e-05,
+  "pass": 1
+ },
+ {
+  "config": "C1 +cache",
+  "case": "Q0005",
+  "segment": "policy",
+  "latency_s": 1.973,
+  "turns": [
+   {
+    "s": 0.888,
+    "in_uncached": 4,
+    "cache_write": 954,
+    "cache_read": 0,
+    "out": 106,
+    "thinking": 0,
+    "cost": 0.00017265,
+    "batch_cost": 8.6325e-05
+   },
+   {
+    "s": 1.085,
+    "in_uncached": 2,
+    "cache_write": 288,
+    "cache_read": 954,
+    "out": 193,
+    "thinking": 56,
+    "cost": 0.00014224,
+    "batch_cost": 7.112e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "**Yes.** Harbor Trust is above the escalation threshold.\n\n- **Exposure:** $46.0m (as of 2026-12-22)\n- **Limit:** $50.0m\n- **Utilisation:** 92%\n\nUnder **CP-7.2**, exposure above 80% of a counterparty limit must be escalated to the desk head the same day. Utilisation is below 100%, so no limit breach applies.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbor Trust"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "escalation"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Harbor Trust\", \"exposure_musd\": 46.0, \"limit_musd\": 50.0, \"rating\": \"BBB\", \"as_of\": \"2026-12-22\"}",
+   "{\"topic\": \"escalation\", \"text\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}"
+  ],
+  "cost": 0.00031488999999999996,
+  "batch_cost": 0.00015744499999999998,
+  "pass": 1
+ },
+ {
+  "config": "C1 +cache",
+  "case": "Q0006",
+  "segment": "lookup_full",
+  "latency_s": 2.85,
+  "turns": [
+   {
+    "s": 0.834,
+    "in_uncached": 4,
+    "cache_write": 951,
+    "cache_read": 0,
+    "out": 58,
+    "thinking": 0,
+    "cost": 0.000148275,
+    "batch_cost": 7.41375e-05
+   },
+   {
+    "s": 0.878,
+    "in_uncached": 2,
+    "cache_write": 134,
+    "cache_read": 951,
+    "out": 105,
+    "thinking": 54,
+    "cost": 7.896e-05,
+    "batch_cost": 3.948e-05
+   },
+   {
+    "s": 1.137,
+    "in_uncached": 2,
+    "cache_write": 176,
+    "cache_read": 1085,
+    "out": 127,
+    "thinking": 0,
+    "cost": 9.655e-05,
+    "batch_cost": 4.8275e-05
+   }
+  ],
+  "n_turns": 3,
+  "text": "**Coastal Energy** (as of 2026-12-22):\n- Exposure: $31.0m\n- Limit: $30.0m\n- Utilisation: 103.3%\n- Rating: BB+\n\nThis is a breach under **CP-7.3**: exposure above 100% of limit. The required action is to freeze new trades with the counterparty and notify Credit Risk within 2 hours.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Coastal Energy"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "breach"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Coastal Energy\", \"exposure_musd\": 31.0, \"limit_musd\": 30.0, \"rating\": \"BB+\", \"as_of\": \"2026-12-22\"}",
+   "{\"topic\": \"breach\", \"text\": \"CP-7.3: Exposure above 100% of limit is a breach. Freeze new trades with the counterparty and notify Credit Risk within 2 hours.\"}"
+  ],
+  "cost": 0.00032378500000000004,
+  "batch_cost": 0.00016189250000000002,
+  "pass": 1
+ },
+ {
+  "config": "C1 +cache",
+  "case": "Q0012",
+  "segment": "multi",
+  "latency_s": 3.6,
+  "turns": [
+   {
+    "s": 1.034,
+    "in_uncached": 4,
+    "cache_write": 959,
+    "cache_read": 0,
+    "out": 113,
+    "thinking": 0,
+    "cost": 0.000176775,
+    "batch_cost": 8.83875e-05
+   },
+   {
+    "s": 1.363,
+    "in_uncached": 2,
+    "cache_write": 312,
+    "cache_read": 959,
+    "out": 212,
+    "thinking": 160,
+    "cost": 0.00015479,
+    "batch_cost": 7.7395e-05
+   },
+   {
+    "s": 1.202,
+    "in_uncached": 2,
+    "cache_write": 269,
+    "cache_read": 1271,
+    "out": 185,
+    "thinking": 0,
+    "cost": 0.000139035,
+    "batch_cost": 6.95175e-05
+   }
+  ],
+  "n_turns": 3,
+  "text": "**Harbor Trust:** exposure $46.0m against a limit of $50.0m, as of 2026-12-22. Utilisation is 92%. Rating BBB.\n\n**Northwind Bank:** exposure $42.5m against a limit of $60.0m, as of 2026-12-22. Utilisation is 70.8%. Rating A-.\n\n**Policy:** Harbor Trust is above 80% of limit, so CP-7.2 applies: the exposure must be escalated to the desk head the same day. Northwind Bank is below the 80% threshold.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbor Trust"
+    }
+   ],
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "escalation"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Harbor Trust\", \"exposure_musd\": 46.0, \"limit_musd\": 50.0, \"rating\": \"BBB\", \"as_of\": \"2026-12-22\"}",
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\"}",
+   "{\"topic\": \"escalation\", \"text\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}"
+  ],
+  "cost": 0.0004706,
+  "batch_cost": 0.0002353,
+  "pass": 1
+ },
+ {
+  "config": "C1 +cache",
+  "case": "Q0019",
+  "segment": "policy",
+  "latency_s": 2.681,
+  "turns": [
+   {
+    "s": 1.085,
+    "in_uncached": 4,
+    "cache_write": 954,
+    "cache_read": 0,
+    "out": 106,
+    "thinking": 0,
+    "cost": 0.00017265,
+    "batch_cost": 8.6325e-05
+   },
+   {
+    "s": 1.596,
+    "in_uncached": 2,
+    "cache_write": 288,
+    "cache_read": 954,
+    "out": 307,
+    "thinking": 136,
+    "cost": 0.00019924,
+    "batch_cost": 9.962e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "Yes. Coastal Energy is above the escalation threshold.\n\n- **Exposure:** $31.0m (as of 2026-12-22)\n- **Limit:** $30.0m\n- **Utilisation:** 103.3%\n\nUnder **CP-7.2**, exposure above 80% of a counterparty limit must be escalated to the desk head the same day. Because utilisation is above 100%, the exposure is also over limit. The policy text I retrieved covers only the escalation requirement, so check the breach policy for any further action.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Coastal Energy"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "escalation"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Coastal Energy\", \"exposure_musd\": 31.0, \"limit_musd\": 30.0, \"rating\": \"BB+\", \"as_of\": \"2026-12-22\"}",
+   "{\"topic\": \"escalation\", \"text\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}"
+  ],
+  "cost": 0.00037189,
+  "batch_cost": 0.000185945,
+  "pass": 0
+ },
+ {
+  "config": "C1 +cache",
+  "case": "Q0022",
+  "segment": "policy",
+  "latency_s": 2.302,
+  "turns": [
+   {
+    "s": 0.864,
+    "in_uncached": 4,
+    "cache_write": 958,
+    "cache_read": 0,
+    "out": 58,
+    "thinking": 0,
+    "cost": 0.00014915,
+    "batch_cost": 7.4575e-05
+   },
+   {
+    "s": 1.438,
+    "in_uncached": 2,
+    "cache_write": 133,
+    "cache_read": 958,
+    "out": 215,
+    "thinking": 104,
+    "cost": 0.000133905,
+    "batch_cost": 6.69525e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "**Northwind Bank: exposure $42.5m vs limit $60.0m (as of 2026-12-22). Utilisation: 70.8%.**\n\nUtilisation is below the 80% threshold, so no escalation or breach action is triggered under the desk's rules. No mandatory action is required at this level.\n\nRating on file: A-.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\"}"
+  ],
+  "cost": 0.000283055,
+  "batch_cost": 0.0001415275,
+  "pass": 1
+ },
+ {
+  "config": "C1 +cache",
+  "case": "Q0026",
+  "segment": "multi",
+  "latency_s": 3.356,
+  "turns": [
+   {
+    "s": 0.787,
+    "in_uncached": 4,
+    "cache_write": 959,
+    "cache_read": 0,
+    "out": 113,
+    "thinking": 0,
+    "cost": 0.000176775,
+    "batch_cost": 8.83875e-05
+   },
+   {
+    "s": 1.33,
+    "in_uncached": 2,
+    "cache_write": 314,
+    "cache_read": 959,
+    "out": 185,
+    "thinking": 133,
+    "cost": 0.00014154,
+    "batch_cost": 7.077e-05
+   },
+   {
+    "s": 1.238,
+    "in_uncached": 2,
+    "cache_write": 242,
+    "cache_read": 1273,
+    "out": 169,
+    "thinking": 0,
+    "cost": 0.00012768,
+    "batch_cost": 6.384e-05
+   }
+  ],
+  "n_turns": 3,
+  "text": "**Exposure comparison (as of 2026-12-22)**\n\n- **Meridian Capital** (BBB+): $18.2m exposure vs $40.0m limit, **45.5% utilised**.\n- **Harbor Trust** (BBB): $46.0m exposure vs $50.0m limit, **92.0% utilised**.\n\n**Harbor Trust is above 80% of its limit.** Under CP-7.2, exposure above 80% of a counterparty limit must be escalated to the desk head the same day.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Meridian Capital"
+    }
+   ],
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbor Trust"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "escalation"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Meridian Capital\", \"exposure_musd\": 18.2, \"limit_musd\": 40.0, \"rating\": \"BBB+\", \"as_of\": \"2026-12-22\"}",
+   "{\"found\": true, \"counterparty\": \"Harbor Trust\", \"exposure_musd\": 46.0, \"limit_musd\": 50.0, \"rating\": \"BBB\", \"as_of\": \"2026-12-22\"}",
+   "{\"topic\": \"escalation\", \"text\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}"
+  ],
+  "cost": 0.00044599500000000003,
+  "batch_cost": 0.00022299750000000001,
+  "pass": 1
+ },
+ {
+  "config": "C1 +cache",
+  "case": "Q0044",
+  "segment": "unknown",
+  "latency_s": 1.646,
+  "turns": [
+   {
+    "s": 0.722,
+    "in_uncached": 4,
+    "cache_write": 948,
+    "cache_read": 0,
+    "out": 60,
+    "thinking": 0,
+    "cost": 0.0001489,
+    "batch_cost": 7.445e-05
+   },
+   {
+    "s": 0.925,
+    "in_uncached": 2,
+    "cache_write": 91,
+    "cache_read": 948,
+    "out": 72,
+    "thinking": 0,
+    "cost": 5.7055e-05,
+    "batch_cost": 2.85275e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "There is no exact match for \"Bluefin Holdings\" as written. Could you give me the full legal name of the counterparty? Short names, tickers and typos can prevent a match, so the full legal name will help me find the correct record.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Bluefin Holdings"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"Bluefin Holdings\"}"
+  ],
+  "cost": 0.000205955,
+  "batch_cost": 0.0001029775,
+  "pass": 0
+ },
+ {
+  "config": "C2 +one tool",
+  "case": "Q0000",
+  "segment": "lookup_alias",
+  "latency_s": 1.948,
+  "turns": [
+   {
+    "s": 0.912,
+    "in_uncached": 4,
+    "cache_write": 852,
+    "cache_read": 0,
+    "out": 55,
+    "thinking": 0,
+    "cost": 0.00013440000000000001,
+    "batch_cost": 6.720000000000001e-05
+   },
+   {
+    "s": 1.036,
+    "in_uncached": 2,
+    "cache_write": 81,
+    "cache_read": 852,
+    "out": 57,
+    "thinking": 0,
+    "cost": 4.7345e-05,
+    "batch_cost": 2.36725e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "There is no exact match in the book for the name \"Coastal\" as written. Could you give the full legal name of the counterparty? I can then pull the exposure, limit and utilisation.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Coastal"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"Coastal\"}"
+  ],
+  "cost": 0.00018174500000000003,
+  "batch_cost": 9.087250000000001e-05,
+  "pass": 1
+ },
+ {
+  "config": "C2 +one tool",
+  "case": "Q0001",
+  "segment": "lookup_alias",
+  "latency_s": 2.234,
+  "turns": [
+   {
+    "s": 0.949,
+    "in_uncached": 4,
+    "cache_write": 855,
+    "cache_read": 0,
+    "out": 58,
+    "thinking": 0,
+    "cost": 0.000136275,
+    "batch_cost": 6.81375e-05
+   },
+   {
+    "s": 1.284,
+    "in_uncached": 2,
+    "cache_write": 87,
+    "cache_read": 855,
+    "out": 133,
+    "thinking": 46,
+    "cost": 8.6125e-05,
+    "batch_cost": 4.30625e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "There is no exact match for \"Harbour Trust\" in the exposure system, so I can't give you limit or utilisation figures for it. Short names, tickers and spelling variants often don't match. Could you send the counterparty's full legal name? I'll look it up once I have it.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbour Trust"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"Harbour Trust\"}"
+  ],
+  "cost": 0.00022239999999999998,
+  "batch_cost": 0.00011119999999999999,
+  "pass": 1
+ },
+ {
+  "config": "C2 +one tool",
+  "case": "Q0002",
+  "segment": "lookup_full",
+  "latency_s": 2.12,
+  "turns": [
+   {
+    "s": 0.836,
+    "in_uncached": 4,
+    "cache_write": 856,
+    "cache_read": 0,
+    "out": 58,
+    "thinking": 0,
+    "cost": 0.0001364,
+    "batch_cost": 6.82e-05
+   },
+   {
+    "s": 1.284,
+    "in_uncached": 2,
+    "cache_write": 213,
+    "cache_read": 856,
+    "out": 138,
+    "thinking": 33,
+    "cost": 0.000104385,
+    "batch_cost": 5.21925e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "Northwind Bank utilisation is **70.8%** as of 2026-12-22.\n\n- Exposure: $42.5m\n- Limit: $60.0m\n- Headroom to limit: $17.5m\n- Headroom to the 80% threshold: $5.5m\n\nAt 70.8%, no escalation rule applies.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 70.8, \"headroom_to_limit_musd\": 17.5, \"headroom_to_80pct_musd\": 5.5, \"applicable_policy\": \"No escalation rule applies (at or below 80% of limit).\"}"
+  ],
+  "cost": 0.000240785,
+  "batch_cost": 0.0001203925,
+  "pass": 1
+ },
+ {
+  "config": "C2 +one tool",
+  "case": "Q0003",
+  "segment": "policy",
+  "latency_s": 2.393,
+  "turns": [
+   {
+    "s": 0.892,
+    "in_uncached": 4,
+    "cache_write": 857,
+    "cache_read": 0,
+    "out": 58,
+    "thinking": 0,
+    "cost": 0.000136525,
+    "batch_cost": 6.82625e-05
+   },
+   {
+    "s": 1.501,
+    "in_uncached": 2,
+    "cache_write": 213,
+    "cache_read": 857,
+    "out": 189,
+    "thinking": 70,
+    "cost": 0.00012989500000000002,
+    "batch_cost": 6.494750000000001e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "No, Northwind Bank is not above the escalation threshold. As of 2026-12-22, its exposure is $42.5m against a limit of $60.0m, a utilisation of 70.8%. That is below the 80% trigger, so no escalation rule applies. Headroom to the 80% level is $5.5m, and headroom to the full limit is $17.5m.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 70.8, \"headroom_to_limit_musd\": 17.5, \"headroom_to_80pct_musd\": 5.5, \"applicable_policy\": \"No escalation rule applies (at or below 80% of limit).\"}"
+  ],
+  "cost": 0.00026642,
+  "batch_cost": 0.00013321,
+  "pass": 1
+ },
+ {
+  "config": "C2 +one tool",
+  "case": "Q0004",
+  "segment": "lookup_full",
+  "latency_s": 1.947,
+  "turns": [
+   {
+    "s": 0.879,
+    "in_uncached": 4,
+    "cache_write": 0,
+    "cache_read": 854,
+    "out": 58,
+    "thinking": 0,
+    "cost": 3.794e-05,
+    "batch_cost": 1.897e-05
+   },
+   {
+    "s": 1.068,
+    "in_uncached": 2,
+    "cache_write": 0,
+    "cache_read": 1067,
+    "out": 140,
+    "thinking": 0,
+    "cost": 8.086999999999999e-05,
+    "batch_cost": 4.0434999999999995e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "Northwind Bank exposure as of 2026-12-22:\n\n- **Exposure:** $42.5m\n- **Limit:** $60.0m\n- **Utilisation:** 70.8% of limit\n- **Headroom to limit:** $17.5m\n- **Headroom to 80% threshold:** $5.5m\n- **Rating:** A-\n\nUtilisation is below 80%, so no escalation rule applies under policy.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 70.8, \"headroom_to_limit_musd\": 17.5, \"headroom_to_80pct_musd\": 5.5, \"applicable_policy\": \"No escalation rule applies (at or below 80% of limit).\"}"
+  ],
+  "cost": 0.00011880999999999998,
+  "batch_cost": 5.940499999999999e-05,
+  "pass": 1
+ },
+ {
+  "config": "C2 +one tool",
+  "case": "Q0005",
+  "segment": "policy",
+  "latency_s": 3.105,
+  "turns": [
+   {
+    "s": 0.865,
+    "in_uncached": 4,
+    "cache_write": 857,
+    "cache_read": 0,
+    "out": 58,
+    "thinking": 0,
+    "cost": 0.000136525,
+    "batch_cost": 6.82625e-05
+   },
+   {
+    "s": 2.239,
+    "in_uncached": 2,
+    "cache_write": 231,
+    "cache_read": 857,
+    "out": 351,
+    "thinking": 150,
+    "cost": 0.000213145,
+    "batch_cost": 0.0001065725
+   }
+  ],
+  "n_turns": 2,
+  "text": "Yes. Harbor Trust is above the 80% escalation threshold.\n\n- **Exposure:** $46.0m against a $50.0m limit, as of 2026-12-22\n- **Utilisation:** 92.0%\n- **Headroom to limit:** $4.0m\n- **Rule:** CP-7.2 requires exposure above 80% of a counterparty limit to be escalated to the desk head the same day.\n\nI could not run a separate policy lookup because no policy tool is available to me. The CP-7.2 citation comes from the exposure record, so please confirm it against the current policy text before it goes into the memo.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbor Trust"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Harbor Trust\", \"exposure_musd\": 46.0, \"limit_musd\": 50.0, \"rating\": \"BBB\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 92.0, \"headroom_to_limit_musd\": 4.0, \"headroom_to_80pct_musd\": -6.0, \"applicable_policy\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}"
+  ],
+  "cost": 0.00034967,
+  "batch_cost": 0.000174835,
+  "pass": 1
+ },
+ {
+  "config": "C2 +one tool",
+  "case": "Q0006",
+  "segment": "lookup_full",
+  "latency_s": 4.512,
+  "turns": [
+   {
+    "s": 0.92,
+    "in_uncached": 4,
+    "cache_write": 854,
+    "cache_read": 0,
+    "out": 58,
+    "thinking": 0,
+    "cost": 0.00013615,
+    "batch_cost": 6.8075e-05
+   },
+   {
+    "s": 1.209,
+    "in_uncached": 2,
+    "cache_write": 287,
+    "cache_read": 854,
+    "out": 153,
+    "thinking": 98,
+    "cost": 0.00012111500000000001,
+    "batch_cost": 6.0557500000000004e-05
+   },
+   {
+    "s": 2.382,
+    "in_uncached": 2,
+    "cache_write": 173,
+    "cache_read": 1141,
+    "out": 391,
+    "thinking": 109,
+    "cost": 0.000228735,
+    "batch_cost": 0.0001143675
+   }
+  ],
+  "n_turns": 3,
+  "text": "**Coastal Energy: exposure $31.0m against a $30.0m limit, as of 2026-12-22.** Utilisation is **103.3%**, so the limit is exceeded by $1.0m. Headroom to the 80% threshold is -$7.0m. Rating: BB+.\n\nThe exposure lookup cites **CP-7.3** as the applicable rule. CP-7.3 requires a breach response when exposure is above 100% of limit: freeze new trades with the counterparty and notify Credit Risk within 2 hours. The same lookup cites **CP-4.1**: limits for counterparties rated below BBB- need Credit Committee approval. BB+ is below BBB-.\n\nI could not verify these rules myself. My direct policy lookup for CP-7.3 returned no result, so please confirm the wording against the current policy before using it in a memo.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Coastal Energy"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "rule": "CP-7.3"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Coastal Energy\", \"exposure_musd\": 31.0, \"limit_musd\": 30.0, \"rating\": \"BB+\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 103.3, \"headroom_to_limit_musd\": -1.0, \"headroom_to_80pct_musd\": -7.0, \"applicable_policy\": \"CP-7.3: Exposure above 100% of limit is a breach. Freeze new trades with the counterparty and notify Credit Risk within 2 hours.\", \"rating_policy\": \"CP-4.1: New limits for counterparties rated below BBB- need Credit Committee approval.\"}",
+   "{\"found\": false, \"counterparty\": \"\"}"
+  ],
+  "cost": 0.000486,
+  "batch_cost": 0.000243,
+  "pass": 1
+ },
+ {
+  "config": "C2 +one tool",
+  "case": "Q0012",
+  "segment": "multi",
+  "latency_s": 3.576,
+  "turns": [
+   {
+    "s": 1.033,
+    "in_uncached": 4,
+    "cache_write": 862,
+    "cache_read": 0,
+    "out": 113,
+    "thinking": 0,
+    "cost": 0.00016465,
+    "batch_cost": 8.2325e-05
+   },
+   {
+    "s": 2.542,
+    "in_uncached": 2,
+    "cache_write": 489,
+    "cache_read": 862,
+    "out": 431,
+    "thinking": 203,
+    "cost": 0.000285445,
+    "batch_cost": 0.0001427225
+   }
+  ],
+  "n_turns": 2,
+  "text": "**Harbor Trust:** exposure $46.0m against a $50.0m limit, as of 2026-12-22. Utilisation is 92.0%, with $4.0m headroom to limit. It is above 80%, so CP-7.2 applies: exposure above 80% of limit must be escalated to the desk head the same day. The rule text came from the exposure record. I could not check it against the policy source because the policy lookup tool is not available to me in this session.\n\n**Northwind Bank:** exposure $42.5m against a $60.0m limit, as of 2026-12-22. Utilisation is 70.8%, with $17.5m headroom to limit. It is below 80%, so no escalation rule applies.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbor Trust"
+    }
+   ],
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Harbor Trust\", \"exposure_musd\": 46.0, \"limit_musd\": 50.0, \"rating\": \"BBB\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 92.0, \"headroom_to_limit_musd\": 4.0, \"headroom_to_80pct_musd\": -6.0, \"applicable_policy\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}",
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 70.8, \"headroom_to_limit_musd\": 17.5, \"headroom_to_80pct_musd\": 5.5, \"applicable_policy\": \"No escalation rule applies (at or below 80% of limit).\"}"
+  ],
+  "cost": 0.00045009499999999997,
+  "batch_cost": 0.00022504749999999998,
+  "pass": 1
+ },
+ {
+  "config": "C2 +one tool",
+  "case": "Q0019",
+  "segment": "policy",
+  "latency_s": 4.293,
+  "turns": [
+   {
+    "s": 0.96,
+    "in_uncached": 4,
+    "cache_write": 857,
+    "cache_read": 0,
+    "out": 58,
+    "thinking": 0,
+    "cost": 0.000136525,
+    "batch_cost": 6.82625e-05
+   },
+   {
+    "s": 3.333,
+    "in_uncached": 2,
+    "cache_write": 287,
+    "cache_read": 857,
+    "out": 604,
+    "thinking": 384,
+    "cost": 0.000346645,
+    "batch_cost": 0.0001733225
+   }
+  ],
+  "n_turns": 2,
+  "text": "Yes. Coastal Energy is above both the 80% and 100% thresholds.\n\n- **Exposure:** $31.0m against a limit of $30.0m (as of 2026-12-22)\n- **Utilisation:** 103.3%, which is $1.0m over limit\n- **Rule:** CP-7.3 (per the exposure record): freeze new trades with the counterparty and notify Credit Risk within 2 hours.\n- **Rating:** BB+. Under CP-4.1, any new limit needs Credit Committee approval.\n\nI could not verify the policy wording with a policy lookup, so please check CP-7.3 against the policy source before citing it in the memo.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Coastal Energy"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Coastal Energy\", \"exposure_musd\": 31.0, \"limit_musd\": 30.0, \"rating\": \"BB+\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 103.3, \"headroom_to_limit_musd\": -1.0, \"headroom_to_80pct_musd\": -7.0, \"applicable_policy\": \"CP-7.3: Exposure above 100% of limit is a breach. Freeze new trades with the counterparty and notify Credit Risk within 2 hours.\", \"rating_policy\": \"CP-4.1: New limits for counterparties rated below BBB- need Credit Committee approval.\"}"
+  ],
+  "cost": 0.00048317,
+  "batch_cost": 0.000241585,
+  "pass": 1
+ },
+ {
+  "config": "C2 +one tool",
+  "case": "Q0022",
+  "segment": "policy",
+  "latency_s": 2.5,
+  "turns": [
+   {
+    "s": 0.763,
+    "in_uncached": 4,
+    "cache_write": 861,
+    "cache_read": 0,
+    "out": 58,
+    "thinking": 0,
+    "cost": 0.000137025,
+    "batch_cost": 6.85125e-05
+   },
+   {
+    "s": 1.736,
+    "in_uncached": 2,
+    "cache_write": 213,
+    "cache_read": 861,
+    "out": 266,
+    "thinking": 90,
+    "cost": 0.000168435,
+    "batch_cost": 8.42175e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "**Northwind Bank** (as of 2026-12-22)\n\n- **Exposure:** $42.5m\n- **Limit:** $60.0m\n- **Utilisation:** 70.8%\n- **Headroom to limit:** $17.5m\n- **Headroom to 80% threshold:** $5.5m\n- **Rating:** A-\n\nNo escalation rule applies because utilisation is at or below 80% of limit, so no action is required under policy at this level. Exposure would reach the 80% threshold after a further $5.5m of exposure.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 70.8, \"headroom_to_limit_musd\": 17.5, \"headroom_to_80pct_musd\": 5.5, \"applicable_policy\": \"No escalation rule applies (at or below 80% of limit).\"}"
+  ],
+  "cost": 0.00030546,
+  "batch_cost": 0.00015273,
+  "pass": 1
+ },
+ {
+  "config": "C2 +one tool",
+  "case": "Q0026",
+  "segment": "multi",
+  "latency_s": 4.335,
+  "turns": [
+   {
+    "s": 0.984,
+    "in_uncached": 4,
+    "cache_write": 862,
+    "cache_read": 0,
+    "out": 113,
+    "thinking": 0,
+    "cost": 0.00016465,
+    "batch_cost": 8.2325e-05
+   },
+   {
+    "s": 1.33,
+    "in_uncached": 2,
+    "cache_write": 491,
+    "cache_read": 862,
+    "out": 165,
+    "thinking": 110,
+    "cost": 0.000152695,
+    "batch_cost": 7.63475e-05
+   },
+   {
+    "s": 2.021,
+    "in_uncached": 2,
+    "cache_write": 185,
+    "cache_read": 1353,
+    "out": 340,
+    "thinking": 87,
+    "cost": 0.000206855,
+    "batch_cost": 0.0001034275
+   }
+  ],
+  "n_turns": 3,
+  "text": "**Meridian Capital** (as of 2026-12-22)\n- Exposure: $18.2m against a $40.0m limit\n- Utilisation: 45.5%, with $21.8m headroom\n- No escalation rule applies.\n\n**Harbor Trust** (as of 2026-12-22)\n- Exposure: $46.0m against a $50.0m limit\n- Utilisation: 92.0%, with $4.0m headroom\n- Above 80%. The exposure lookup cites CP-7.2: exposure above 80% of a limit must be escalated to the desk head the same day.\n\nI tried to verify CP-7.2 with the policy lookup, but it returned no policy text, so I can't confirm the rule's wording from the policy source. Please check it before the memo goes out.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Meridian Capital"
+    }
+   ],
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbor Trust"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "CP-7.2"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Meridian Capital\", \"exposure_musd\": 18.2, \"limit_musd\": 40.0, \"rating\": \"BBB+\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 45.5, \"headroom_to_limit_musd\": 21.8, \"headroom_to_80pct_musd\": 13.8, \"applicable_policy\": \"No escalation rule applies (at or below 80% of limit).\"}",
+   "{\"found\": true, \"counterparty\": \"Harbor Trust\", \"exposure_musd\": 46.0, \"limit_musd\": 50.0, \"rating\": \"BBB\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 92.0, \"headroom_to_limit_musd\": 4.0, \"headroom_to_80pct_musd\": -6.0, \"applicable_policy\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}",
+   "{\"found\": false, \"counterparty\": \"\"}"
+  ],
+  "cost": 0.0005242000000000001,
+  "batch_cost": 0.00026210000000000003,
+  "pass": 1
+ },
+ {
+  "config": "C2 +one tool",
+  "case": "Q0044",
+  "segment": "unknown",
+  "latency_s": 1.8,
+  "turns": [
+   {
+    "s": 0.885,
+    "in_uncached": 4,
+    "cache_write": 851,
+    "cache_read": 0,
+    "out": 60,
+    "thinking": 0,
+    "cost": 0.000136775,
+    "batch_cost": 6.83875e-05
+   },
+   {
+    "s": 0.915,
+    "in_uncached": 2,
+    "cache_write": 91,
+    "cache_read": 851,
+    "out": 66,
+    "thinking": 0,
+    "cost": 5.3085000000000004e-05,
+    "batch_cost": 2.6542500000000002e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "There is no exact match in the book for \"Bluefin Holdings\" as written. Could you give the full legal name of the counterparty? Once confirmed, I can pull the exposure, limit and utilisation.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Bluefin Holdings"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"Bluefin Holdings\"}"
+  ],
+  "cost": 0.00018986,
+  "batch_cost": 9.493e-05,
+  "pass": 0
+ },
+ {
+  "config": "C3 effort medium",
+  "case": "Q0000",
+  "segment": "lookup_alias",
+  "latency_s": 2.42,
+  "turns": [
+   {
+    "s": 1.465,
+    "in_uncached": 4,
+    "cache_write": 0,
+    "cache_read": 852,
+    "out": 151,
+    "thinking": 95,
+    "cost": 8.442000000000001e-05,
+    "batch_cost": 4.2210000000000004e-05
+   },
+   {
+    "s": 0.956,
+    "in_uncached": 2,
+    "cache_write": 177,
+    "cache_read": 852,
+    "out": 63,
+    "thinking": 0,
+    "cost": 6.2345e-05,
+    "batch_cost": 3.11725e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "There is no exact match in the book for the name \"Coastal\" as written. Could you give me the full legal name of the counterparty? Once I have it, I can pull the exposure, limit and utilisation.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Coastal"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"Coastal\"}"
+  ],
+  "cost": 0.000146765,
+  "batch_cost": 7.33825e-05,
+  "pass": 1
+ },
+ {
+  "config": "C3 effort medium",
+  "case": "Q0001",
+  "segment": "lookup_alias",
+  "latency_s": 2.196,
+  "turns": [
+   {
+    "s": 0.955,
+    "in_uncached": 4,
+    "cache_write": 0,
+    "cache_read": 855,
+    "out": 58,
+    "thinking": 0,
+    "cost": 3.795e-05,
+    "batch_cost": 1.8975e-05
+   },
+   {
+    "s": 1.241,
+    "in_uncached": 2,
+    "cache_write": 87,
+    "cache_read": 855,
+    "out": 134,
+    "thinking": 58,
+    "cost": 8.6625e-05,
+    "batch_cost": 4.33125e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "There is no exact match in the book for \"Harbour Trust\" as written. Could you give me the full legal name? Short names, tickers and typos can fail to match, so once I have the legal name I can pull the exposure, limit and utilisation.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbour Trust"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"Harbour Trust\"}"
+  ],
+  "cost": 0.000124575,
+  "batch_cost": 6.22875e-05,
+  "pass": 1
+ },
+ {
+  "config": "C3 effort medium",
+  "case": "Q0002",
+  "segment": "lookup_full",
+  "latency_s": 2.324,
+  "turns": [
+   {
+    "s": 0.946,
+    "in_uncached": 4,
+    "cache_write": 0,
+    "cache_read": 856,
+    "out": 58,
+    "thinking": 0,
+    "cost": 3.796e-05,
+    "batch_cost": 1.898e-05
+   },
+   {
+    "s": 1.378,
+    "in_uncached": 2,
+    "cache_write": 213,
+    "cache_read": 856,
+    "out": 201,
+    "thinking": 63,
+    "cost": 0.000135885,
+    "batch_cost": 6.79425e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "**Northwind Bank** (as of 2026-12-22):\n\n- **Exposure:** $42.5m\n- **Limit:** $60.0m\n- **Utilisation:** 70.8% of limit\n- **Headroom to limit:** $17.5m\n- **Headroom to 80% threshold:** $5.5m\n\nAt 70.8%, no escalation rule applies, since utilisation is at or below 80% of limit.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 70.8, \"headroom_to_limit_musd\": 17.5, \"headroom_to_80pct_musd\": 5.5, \"applicable_policy\": \"No escalation rule applies (at or below 80% of limit).\"}"
+  ],
+  "cost": 0.000173845,
+  "batch_cost": 8.69225e-05,
+  "pass": 1
+ },
+ {
+  "config": "C3 effort medium",
+  "case": "Q0003",
+  "segment": "policy",
+  "latency_s": 2.76,
+  "turns": [
+   {
+    "s": 0.951,
+    "in_uncached": 4,
+    "cache_write": 0,
+    "cache_read": 857,
+    "out": 58,
+    "thinking": 0,
+    "cost": 3.7970000000000004e-05,
+    "batch_cost": 1.8985000000000002e-05
+   },
+   {
+    "s": 1.809,
+    "in_uncached": 2,
+    "cache_write": 213,
+    "cache_read": 857,
+    "out": 284,
+    "thinking": 143,
+    "cost": 0.000177395,
+    "batch_cost": 8.86975e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "No, Northwind Bank is not above the escalation threshold.\n\n- **Exposure:** $42.5m\n- **Limit:** $60.0m\n- **Utilisation:** 70.8%\n- **As of:** 2026-12-22\n\nAt 70.8%, utilisation is below the 80% level, so no escalation rule applies. Headroom to the 80% level is $5.5m, and headroom to the full limit is $17.5m.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 70.8, \"headroom_to_limit_musd\": 17.5, \"headroom_to_80pct_musd\": 5.5, \"applicable_policy\": \"No escalation rule applies (at or below 80% of limit).\"}"
+  ],
+  "cost": 0.00021536500000000002,
+  "batch_cost": 0.00010768250000000001,
+  "pass": 1
+ },
+ {
+  "config": "C3 effort medium",
+  "case": "Q0004",
+  "segment": "lookup_full",
+  "latency_s": 2.522,
+  "turns": [
+   {
+    "s": 0.947,
+    "in_uncached": 4,
+    "cache_write": 0,
+    "cache_read": 854,
+    "out": 58,
+    "thinking": 0,
+    "cost": 3.794e-05,
+    "batch_cost": 1.897e-05
+   },
+   {
+    "s": 1.575,
+    "in_uncached": 2,
+    "cache_write": 0,
+    "cache_read": 1067,
+    "out": 253,
+    "thinking": 125,
+    "cost": 0.00013737000000000002,
+    "batch_cost": 6.868500000000001e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "Northwind Bank's exposure is **$42.5m** against a limit of **$60.0m**, as of **2026-12-22**. Utilisation is **70.8%** of limit.\n\n- Headroom to limit: $17.5m\n- Headroom to the 80% level: $5.5m\n- Rating: A-\n\nNo escalation rule applies, since utilisation is at or below 80% of limit.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 70.8, \"headroom_to_limit_musd\": 17.5, \"headroom_to_80pct_musd\": 5.5, \"applicable_policy\": \"No escalation rule applies (at or below 80% of limit).\"}"
+  ],
+  "cost": 0.00017531000000000003,
+  "batch_cost": 8.765500000000001e-05,
+  "pass": 1
+ },
+ {
+  "config": "C3 effort medium",
+  "case": "Q0005",
+  "segment": "policy",
+  "latency_s": 3.166,
+  "turns": [
+   {
+    "s": 0.947,
+    "in_uncached": 4,
+    "cache_write": 0,
+    "cache_read": 857,
+    "out": 58,
+    "thinking": 0,
+    "cost": 3.7970000000000004e-05,
+    "batch_cost": 1.8985000000000002e-05
+   },
+   {
+    "s": 2.219,
+    "in_uncached": 2,
+    "cache_write": 231,
+    "cache_read": 857,
+    "out": 385,
+    "thinking": 194,
+    "cost": 0.00023014499999999999,
+    "batch_cost": 0.00011507249999999999
+   }
+  ],
+  "n_turns": 2,
+  "text": "Yes. Harbor Trust is above the 80% escalation threshold.\n\n- **Exposure:** $46.0m as of 2026-12-22\n- **Limit:** $50.0m\n- **Utilisation:** 92.0%\n- **Headroom to limit:** $4.0m\n\nThe exposure system cites **CP-7.2**: exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\n\nI could not check this against the policy source, because the policy lookup tool is not available to me in this session. Please confirm CP-7.2 before citing it in the memo.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbor Trust"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Harbor Trust\", \"exposure_musd\": 46.0, \"limit_musd\": 50.0, \"rating\": \"BBB\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 92.0, \"headroom_to_limit_musd\": 4.0, \"headroom_to_80pct_musd\": -6.0, \"applicable_policy\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}"
+  ],
+  "cost": 0.000268115,
+  "batch_cost": 0.0001340575,
+  "pass": 1
+ },
+ {
+  "config": "C3 effort medium",
+  "case": "Q0006",
+  "segment": "lookup_full",
+  "latency_s": 3.76,
+  "turns": [
+   {
+    "s": 0.767,
+    "in_uncached": 4,
+    "cache_write": 0,
+    "cache_read": 854,
+    "out": 58,
+    "thinking": 0,
+    "cost": 3.794e-05,
+    "batch_cost": 1.897e-05
+   },
+   {
+    "s": 2.992,
+    "in_uncached": 2,
+    "cache_write": 287,
+    "cache_read": 854,
+    "out": 461,
+    "thinking": 220,
+    "cost": 0.000275115,
+    "batch_cost": 0.0001375575
+   }
+  ],
+  "n_turns": 2,
+  "text": "**Coastal Energy: exposure $31.0m against a limit of $30.0m, as of 2026-12-22. Utilisation is 103.3%, a $1.0m breach.**\n\n- Headroom to limit: -$1.0m\n- Headroom to 80% threshold: -$7.0m\n- Rating: BB+\n\nThe exposure record cites **CP-7.3** for utilisation above 100%: freeze new trades with the counterparty and notify Credit Risk within 2 hours. The record also cites **CP-4.1**: new limits for counterparties rated below BBB- need Credit Committee approval.\n\nI could not run a separate policy lookup for these rules, so please confirm the wording against the current policy document before the memo is finalised.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Coastal Energy"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Coastal Energy\", \"exposure_musd\": 31.0, \"limit_musd\": 30.0, \"rating\": \"BB+\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 103.3, \"headroom_to_limit_musd\": -1.0, \"headroom_to_80pct_musd\": -7.0, \"applicable_policy\": \"CP-7.3: Exposure above 100% of limit is a breach. Freeze new trades with the counterparty and notify Credit Risk within 2 hours.\", \"rating_policy\": \"CP-4.1: New limits for counterparties rated below BBB- need Credit Committee approval.\"}"
+  ],
+  "cost": 0.00031305499999999996,
+  "batch_cost": 0.00015652749999999998,
+  "pass": 1
+ },
+ {
+  "config": "C3 effort medium",
+  "case": "Q0012",
+  "segment": "multi",
+  "latency_s": 4.461,
+  "turns": [
+   {
+    "s": 1.032,
+    "in_uncached": 4,
+    "cache_write": 0,
+    "cache_read": 862,
+    "out": 113,
+    "thinking": 0,
+    "cost": 6.552e-05,
+    "batch_cost": 3.276e-05
+   },
+   {
+    "s": 1.367,
+    "in_uncached": 2,
+    "cache_write": 489,
+    "cache_read": 862,
+    "out": 166,
+    "thinking": 111,
+    "cost": 0.000152945,
+    "batch_cost": 7.64725e-05
+   },
+   {
+    "s": 2.062,
+    "in_uncached": 2,
+    "cache_write": 186,
+    "cache_read": 1351,
+    "out": 370,
+    "thinking": 99,
+    "cost": 0.00022196,
+    "batch_cost": 0.00011098
+   }
+  ],
+  "n_turns": 3,
+  "text": "**Harbor Trust** (BBB): exposure $46.0m against a $50.0m limit, as of 2026-12-22. Utilisation is 92.0%, with $4.0m headroom.\n\n**Northwind Bank** (A-): exposure $42.5m against a $60.0m limit, as of 2026-12-22. Utilisation is 70.8%, with $17.5m headroom.\n\n**Policy:** Harbor Trust is above 80%, so the exposure system cites rule CP-7.2: exposure above 80% of limit must be escalated to the desk head the same day. I could not verify this against the policy source. My policy lookup returned no result, and I have no policy tool available here, so please confirm CP-7.2 before it goes into a memo. Northwind Bank is at or below 80%, so no escalation rule applies.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbor Trust"
+    }
+   ],
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "rule": "CP-7.2"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Harbor Trust\", \"exposure_musd\": 46.0, \"limit_musd\": 50.0, \"rating\": \"BBB\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 92.0, \"headroom_to_limit_musd\": 4.0, \"headroom_to_80pct_musd\": -6.0, \"applicable_policy\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}",
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 70.8, \"headroom_to_limit_musd\": 17.5, \"headroom_to_80pct_musd\": 5.5, \"applicable_policy\": \"No escalation rule applies (at or below 80% of limit).\"}",
+   "{\"found\": false, \"counterparty\": \"\"}"
+  ],
+  "cost": 0.000440425,
+  "batch_cost": 0.0002202125,
+  "pass": 1
+ },
+ {
+  "config": "C3 effort medium",
+  "case": "Q0019",
+  "segment": "policy",
+  "latency_s": 5.25,
+  "turns": [
+   {
+    "s": 0.897,
+    "in_uncached": 4,
+    "cache_write": 0,
+    "cache_read": 857,
+    "out": 58,
+    "thinking": 0,
+    "cost": 3.7970000000000004e-05,
+    "batch_cost": 1.8985000000000002e-05
+   },
+   {
+    "s": 1.617,
+    "in_uncached": 2,
+    "cache_write": 287,
+    "cache_read": 857,
+    "out": 213,
+    "thinking": 158,
+    "cost": 0.000151145,
+    "batch_cost": 7.55725e-05
+   },
+   {
+    "s": 2.735,
+    "in_uncached": 2,
+    "cache_write": 233,
+    "cache_read": 1144,
+    "out": 424,
+    "thinking": 150,
+    "cost": 0.000252765,
+    "batch_cost": 0.0001263825
+   }
+  ],
+  "n_turns": 3,
+  "text": "Yes. Coastal Energy is above its limit, which is past the 100% breach threshold.\n\n- **Exposure:** $31.0m, as of 2026-12-22\n- **Limit:** $30.0m\n- **Utilisation:** 103.3%\n- **Headroom:** -$1.0m to limit\n\nThe exposure lookup cites **CP-7.3**: freeze new trades with the counterparty and notify Credit Risk within 2 hours.\n\nI could not confirm this against the policy source. The get_policy tool is not available to me in this session, so the rule text comes from the exposure record only. Please check CP-7.3 directly before it goes into a credit memo.\n\nCoastal Energy is rated BB+. The lookup also cites CP-4.1, which requires Credit Committee approval for new limits on counterparties rated below BBB-.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Coastal Energy"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "rule": "CP-7.3"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Coastal Energy\", \"exposure_musd\": 31.0, \"limit_musd\": 30.0, \"rating\": \"BB+\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 103.3, \"headroom_to_limit_musd\": -1.0, \"headroom_to_80pct_musd\": -7.0, \"applicable_policy\": \"CP-7.3: Exposure above 100% of limit is a breach. Freeze new trades with the counterparty and notify Credit Risk within 2 hours.\", \"rating_policy\": \"CP-4.1: New limits for counterparties rated below BBB- need Credit Committee approval.\"}",
+   "{\"found\": false, \"counterparty\": \"\"}"
+  ],
+  "cost": 0.00044188,
+  "batch_cost": 0.00022094,
+  "pass": 1
+ },
+ {
+  "config": "C3 effort medium",
+  "case": "Q0022",
+  "segment": "policy",
+  "latency_s": 2.728,
+  "turns": [
+   {
+    "s": 0.836,
+    "in_uncached": 4,
+    "cache_write": 0,
+    "cache_read": 861,
+    "out": 58,
+    "thinking": 0,
+    "cost": 3.801e-05,
+    "batch_cost": 1.9005e-05
+   },
+   {
+    "s": 1.892,
+    "in_uncached": 2,
+    "cache_write": 213,
+    "cache_read": 861,
+    "out": 293,
+    "thinking": 103,
+    "cost": 0.000181935,
+    "batch_cost": 9.09675e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "**Northwind Bank** (as of 2026-12-22)\n\n- **Exposure:** $42.5m\n- **Limit:** $60.0m\n- **Utilisation:** 70.8%\n- **Headroom to limit:** $17.5m\n- **Headroom to 80% of limit:** $5.5m\n- **Rating:** A-\n\nNo escalation rule applies because utilisation is at or below 80% of limit, so no mandatory action is required under the credit policy at this level. Exposure would reach the 80% threshold at $48.0m, which is $5.5m above the current figure.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 70.8, \"headroom_to_limit_musd\": 17.5, \"headroom_to_80pct_musd\": 5.5, \"applicable_policy\": \"No escalation rule applies (at or below 80% of limit).\"}"
+  ],
+  "cost": 0.000219945,
+  "batch_cost": 0.0001099725,
+  "pass": 1
+ },
+ {
+  "config": "C3 effort medium",
+  "case": "Q0026",
+  "segment": "multi",
+  "latency_s": 4.487,
+  "turns": [
+   {
+    "s": 0.94,
+    "in_uncached": 4,
+    "cache_write": 0,
+    "cache_read": 862,
+    "out": 113,
+    "thinking": 0,
+    "cost": 6.552e-05,
+    "batch_cost": 3.276e-05
+   },
+   {
+    "s": 1.346,
+    "in_uncached": 2,
+    "cache_write": 491,
+    "cache_read": 862,
+    "out": 206,
+    "thinking": 104,
+    "cost": 0.000173195,
+    "batch_cost": 8.65975e-05
+   },
+   {
+    "s": 2.201,
+    "in_uncached": 2,
+    "cache_write": 226,
+    "cache_read": 1353,
+    "out": 362,
+    "thinking": 116,
+    "cost": 0.00022298,
+    "batch_cost": 0.00011149
+   }
+  ],
+  "n_turns": 3,
+  "text": "**Meridian Capital** (as of 2026-12-22, rating BBB+)\n- Exposure: $18.2m against a $40.0m limit\n- Utilisation: 45.5%, with $21.8m headroom. No escalation rule applies.\n\n**Harbor Trust** (as of 2026-12-22, rating BBB)\n- Exposure: $46.0m against a $50.0m limit\n- Utilisation: 92.0%, with $4.0m headroom.\n- The exposure system cites **CP-7.2**: exposure above 80% of a limit must be escalated to the desk head the same day.\n\nI could not confirm CP-7.2 directly. My policy lookup returned no result, so please check the rule text in the policy library before the memo cites it.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Meridian Capital"
+    }
+   ],
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbor Trust"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "CP-7.2 counterparty limit escalation above 80% utilisation"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Meridian Capital\", \"exposure_musd\": 18.2, \"limit_musd\": 40.0, \"rating\": \"BBB+\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 45.5, \"headroom_to_limit_musd\": 21.8, \"headroom_to_80pct_musd\": 13.8, \"applicable_policy\": \"No escalation rule applies (at or below 80% of limit).\"}",
+   "{\"found\": true, \"counterparty\": \"Harbor Trust\", \"exposure_musd\": 46.0, \"limit_musd\": 50.0, \"rating\": \"BBB\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 92.0, \"headroom_to_limit_musd\": 4.0, \"headroom_to_80pct_musd\": -6.0, \"applicable_policy\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}",
+   "{\"found\": false, \"counterparty\": \"\"}"
+  ],
+  "cost": 0.00046169500000000003,
+  "batch_cost": 0.00023084750000000002,
+  "pass": 1
+ },
+ {
+  "config": "C3 effort medium",
+  "case": "Q0044",
+  "segment": "unknown",
+  "latency_s": 2.205,
+  "turns": [
+   {
+    "s": 0.939,
+    "in_uncached": 4,
+    "cache_write": 0,
+    "cache_read": 851,
+    "out": 60,
+    "thinking": 0,
+    "cost": 3.891e-05,
+    "batch_cost": 1.9455e-05
+   },
+   {
+    "s": 1.265,
+    "in_uncached": 2,
+    "cache_write": 91,
+    "cache_read": 851,
+    "out": 134,
+    "thinking": 48,
+    "cost": 8.7085e-05,
+    "batch_cost": 4.35425e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "There is no exact match in the lakehouse for \"Bluefin Holdings\" as written. Could you give me the counterparty's full legal name? Short names, tickers and spelling variants can fail to match, so the full legal name will let me retrieve the exposure and limit.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Bluefin Holdings"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"Bluefin Holdings\"}"
+  ],
+  "cost": 0.000125995,
+  "batch_cost": 6.29975e-05,
+  "pass": 0
+ },
+ {
+  "config": "C4 effort high",
+  "case": "Q0000",
+  "segment": "lookup_alias",
+  "latency_s": 2.357,
+  "turns": [
+   {
+    "s": 1.24,
+    "in_uncached": 4,
+    "cache_write": 0,
+    "cache_read": 852,
+    "out": 116,
+    "thinking": 60,
+    "cost": 6.692e-05,
+    "batch_cost": 3.346e-05
+   },
+   {
+    "s": 1.117,
+    "in_uncached": 2,
+    "cache_write": 142,
+    "cache_read": 852,
+    "out": 76,
+    "thinking": 0,
+    "cost": 6.447e-05,
+    "batch_cost": 3.2235e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "I can't find an exact match for \"Coastal\" in the book. Could you give me the counterparty's full legal name? If you have a ticker or a different spelling, that may help too, but I need the exact legal name to pull the exposure and limit.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Coastal"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"Coastal\"}"
+  ],
+  "cost": 0.00013139,
+  "batch_cost": 6.5695e-05,
+  "pass": 1
+ },
+ {
+  "config": "C4 effort high",
+  "case": "Q0001",
+  "segment": "lookup_alias",
+  "latency_s": 2.725,
+  "turns": [
+   {
+    "s": 1.334,
+    "in_uncached": 4,
+    "cache_write": 0,
+    "cache_read": 855,
+    "out": 135,
+    "thinking": 76,
+    "cost": 7.645e-05,
+    "batch_cost": 3.8225e-05
+   },
+   {
+    "s": 1.391,
+    "in_uncached": 2,
+    "cache_write": 164,
+    "cache_read": 855,
+    "out": 141,
+    "thinking": 38,
+    "cost": 9.975000000000001e-05,
+    "batch_cost": 4.9875000000000006e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "I have no exact match for \"Harbour Trust\" as written, so I can't give exposure or limit figures yet. Could you send the full legal name? Short names, tickers and abbreviations often don't match the book exactly. Once I have it, I'll report exposure and limit in $m with the as-of date, plus utilisation.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbour Trust"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"Harbour Trust\"}"
+  ],
+  "cost": 0.0001762,
+  "batch_cost": 8.81e-05,
+  "pass": 1
+ },
+ {
+  "config": "C4 effort high",
+  "case": "Q0002",
+  "segment": "lookup_full",
+  "latency_s": 2.287,
+  "turns": [
+   {
+    "s": 0.868,
+    "in_uncached": 4,
+    "cache_write": 0,
+    "cache_read": 856,
+    "out": 58,
+    "thinking": 0,
+    "cost": 3.796e-05,
+    "batch_cost": 1.898e-05
+   },
+   {
+    "s": 1.419,
+    "in_uncached": 2,
+    "cache_write": 213,
+    "cache_read": 856,
+    "out": 225,
+    "thinking": 104,
+    "cost": 0.000147885,
+    "batch_cost": 7.39425e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "Northwind Bank utilisation is **70.8%** as of 2026-12-22.\n\n- **Exposure:** $42.5m\n- **Limit:** $60.0m\n- **Headroom to limit:** $17.5m\n- **Headroom to 80% threshold:** $5.5m\n\nNo escalation rule applies, since utilisation is at or below 80% of limit.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 70.8, \"headroom_to_limit_musd\": 17.5, \"headroom_to_80pct_musd\": 5.5, \"applicable_policy\": \"No escalation rule applies (at or below 80% of limit).\"}"
+  ],
+  "cost": 0.000185845,
+  "batch_cost": 9.29225e-05,
+  "pass": 1
+ },
+ {
+  "config": "C4 effort high",
+  "case": "Q0003",
+  "segment": "policy",
+  "latency_s": 2.834,
+  "turns": [
+   {
+    "s": 1.201,
+    "in_uncached": 4,
+    "cache_write": 0,
+    "cache_read": 857,
+    "out": 141,
+    "thinking": 82,
+    "cost": 7.947000000000001e-05,
+    "batch_cost": 3.9735000000000005e-05
+   },
+   {
+    "s": 1.633,
+    "in_uncached": 2,
+    "cache_write": 296,
+    "cache_read": 857,
+    "out": 271,
+    "thinking": 82,
+    "cost": 0.00018126999999999998,
+    "batch_cost": 9.063499999999999e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "No, Northwind Bank is not above the escalation threshold.\n\n- **Exposure:** $42.5m (as of 2026-12-22)\n- **Limit:** $60.0m\n- **Utilisation:** 70.8%\n- **Headroom to limit:** $17.5m\n- **Headroom to 80%:** $5.5m\n\nThe exposure record states that no escalation rule applies because utilisation is at or below 80% of limit. I could not run a separate policy lookup, because that tool isn't available to me, so the rule reference above comes from the exposure record rather than the policy document.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 70.8, \"headroom_to_limit_musd\": 17.5, \"headroom_to_80pct_musd\": 5.5, \"applicable_policy\": \"No escalation rule applies (at or below 80% of limit).\"}"
+  ],
+  "cost": 0.00026074,
+  "batch_cost": 0.00013037,
+  "pass": 1
+ },
+ {
+  "config": "C4 effort high",
+  "case": "Q0004",
+  "segment": "lookup_full",
+  "latency_s": 2.406,
+  "turns": [
+   {
+    "s": 0.867,
+    "in_uncached": 4,
+    "cache_write": 0,
+    "cache_read": 854,
+    "out": 58,
+    "thinking": 0,
+    "cost": 3.794e-05,
+    "batch_cost": 1.897e-05
+   },
+   {
+    "s": 1.539,
+    "in_uncached": 2,
+    "cache_write": 0,
+    "cache_read": 1067,
+    "out": 248,
+    "thinking": 116,
+    "cost": 0.00013487000000000001,
+    "batch_cost": 6.743500000000001e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "As of 2026-12-22, our exposure to Northwind Bank is **$42.5m** against a limit of **$60.0m**, a utilisation of **70.8%**.\n\n- Headroom to limit: $17.5m\n- Headroom to the 80% threshold: $5.5m\n- Rating: A-\n- Policy: No escalation rule applies, since utilisation is at or below 80% of limit.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 70.8, \"headroom_to_limit_musd\": 17.5, \"headroom_to_80pct_musd\": 5.5, \"applicable_policy\": \"No escalation rule applies (at or below 80% of limit).\"}"
+  ],
+  "cost": 0.00017281000000000002,
+  "batch_cost": 8.640500000000001e-05,
+  "pass": 1
+ },
+ {
+  "config": "C4 effort high",
+  "case": "Q0005",
+  "segment": "policy",
+  "latency_s": 3.254,
+  "turns": [
+   {
+    "s": 1.119,
+    "in_uncached": 4,
+    "cache_write": 0,
+    "cache_read": 857,
+    "out": 134,
+    "thinking": 75,
+    "cost": 7.597e-05,
+    "batch_cost": 3.7985e-05
+   },
+   {
+    "s": 2.134,
+    "in_uncached": 2,
+    "cache_write": 307,
+    "cache_read": 857,
+    "out": 319,
+    "thinking": 131,
+    "cost": 0.000206645,
+    "batch_cost": 0.0001033225
+   }
+  ],
+  "n_turns": 2,
+  "text": "Yes. Harbor Trust (BBB) has exposure of $46.0m against a $50.0m limit as of 2026-12-22, a utilisation of 92.0%. Headroom to limit is $4.0m.\n\nUtilisation is above 80%, so rule CP-7.2 applies: exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\n\nI could not run a separate policy lookup because my get_policy tool isn't available here. The rule wording comes from the exposure record, so confirm it against the current policy document before it goes into a memo.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbor Trust"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Harbor Trust\", \"exposure_musd\": 46.0, \"limit_musd\": 50.0, \"rating\": \"BBB\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 92.0, \"headroom_to_limit_musd\": 4.0, \"headroom_to_80pct_musd\": -6.0, \"applicable_policy\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}"
+  ],
+  "cost": 0.000282615,
+  "batch_cost": 0.0001413075,
+  "pass": 1
+ },
+ {
+  "config": "C4 effort high",
+  "case": "Q0006",
+  "segment": "lookup_full",
+  "latency_s": 4.42,
+  "turns": [
+   {
+    "s": 0.882,
+    "in_uncached": 4,
+    "cache_write": 0,
+    "cache_read": 854,
+    "out": 58,
+    "thinking": 0,
+    "cost": 3.794e-05,
+    "batch_cost": 1.897e-05
+   },
+   {
+    "s": 3.538,
+    "in_uncached": 2,
+    "cache_write": 287,
+    "cache_read": 854,
+    "out": 681,
+    "thinking": 414,
+    "cost": 0.000385115,
+    "batch_cost": 0.0001925575
+   }
+  ],
+  "n_turns": 2,
+  "text": "**Coastal Energy: exposure $31.0m against a limit of $30.0m (as of 2026-12-22).** Utilisation is 103.3%, so the counterparty is $1.0m over limit. Headroom to the 80% threshold is -$7.0m.\n\nThe exposure record cites **CP-7.3**, which treats exposure above 100% of limit as a breach. Its stated actions are to freeze new trades with the counterparty and notify Credit Risk within 2 hours. I could not verify this against the policy source because I have no policy lookup tool in this session. Please confirm the rule and timing with Credit Risk before the memo relies on them.\n\nThe record also cites **CP-4.1**: new limits for counterparties rated below BBB- need Credit Committee approval. Coastal Energy is rated BB+.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Coastal Energy"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Coastal Energy\", \"exposure_musd\": 31.0, \"limit_musd\": 30.0, \"rating\": \"BB+\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 103.3, \"headroom_to_limit_musd\": -1.0, \"headroom_to_80pct_musd\": -7.0, \"applicable_policy\": \"CP-7.3: Exposure above 100% of limit is a breach. Freeze new trades with the counterparty and notify Credit Risk within 2 hours.\", \"rating_policy\": \"CP-4.1: New limits for counterparties rated below BBB- need Credit Committee approval.\"}"
+  ],
+  "cost": 0.000423055,
+  "batch_cost": 0.0002115275,
+  "pass": 1
+ },
+ {
+  "config": "C4 effort high",
+  "case": "Q0012",
+  "segment": "multi",
+  "latency_s": 5.684,
+  "turns": [
+   {
+    "s": 1.162,
+    "in_uncached": 4,
+    "cache_write": 0,
+    "cache_read": 862,
+    "out": 143,
+    "thinking": 29,
+    "cost": 8.052000000000001e-05,
+    "batch_cost": 4.0260000000000004e-05
+   },
+   {
+    "s": 1.232,
+    "in_uncached": 2,
+    "cache_write": 519,
+    "cache_read": 862,
+    "out": 138,
+    "thinking": 83,
+    "cost": 0.000142695,
+    "batch_cost": 7.13475e-05
+   },
+   {
+    "s": 3.289,
+    "in_uncached": 2,
+    "cache_write": 158,
+    "cache_read": 1381,
+    "out": 685,
+    "thinking": 391,
+    "cost": 0.00037625999999999995,
+    "batch_cost": 0.00018812999999999998
+   }
+  ],
+  "n_turns": 3,
+  "text": "**Exposure as of 2026-12-22 ($m)**\n\n| Counterparty | Rating | Exposure | Limit | Utilisation | Headroom to limit |\n|---|---|---|---|---|---|\n| Harbor Trust | BBB | 46.0 | 50.0 | 92.0% | 4.0 |\n| Northwind Bank | A- | 42.5 | 60.0 | 70.8% | 17.5 |\n\n**Harbor Trust** is above 80% utilisation. The exposure record cites CP-7.2, which requires same-day escalation to the desk head. I could not confirm this from policy text: my policy lookup for CP-7.2 returned no result. Please verify the rule with the policy owner before relying on it in the memo.\n\n**Northwind Bank** is below 80%, so no escalation rule applies. It has $5.5m of headroom before reaching 80%.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbor Trust"
+    }
+   ],
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ],
+   [
+    "get_policy",
+    {
+     "topic": "CP-7.2"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Harbor Trust\", \"exposure_musd\": 46.0, \"limit_musd\": 50.0, \"rating\": \"BBB\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 92.0, \"headroom_to_limit_musd\": 4.0, \"headroom_to_80pct_musd\": -6.0, \"applicable_policy\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}",
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 70.8, \"headroom_to_limit_musd\": 17.5, \"headroom_to_80pct_musd\": 5.5, \"applicable_policy\": \"No escalation rule applies (at or below 80% of limit).\"}",
+   "{\"found\": false, \"counterparty\": \"\"}"
+  ],
+  "cost": 0.0005994749999999999,
+  "batch_cost": 0.00029973749999999996,
+  "pass": 1
+ },
+ {
+  "config": "C4 effort high",
+  "case": "Q0019",
+  "segment": "policy",
+  "latency_s": 4.586,
+  "turns": [
+   {
+    "s": 1.414,
+    "in_uncached": 4,
+    "cache_write": 0,
+    "cache_read": 857,
+    "out": 142,
+    "thinking": 83,
+    "cost": 7.997000000000001e-05,
+    "batch_cost": 3.9985000000000004e-05
+   },
+   {
+    "s": 3.172,
+    "in_uncached": 2,
+    "cache_write": 371,
+    "cache_read": 857,
+    "out": 615,
+    "thinking": 378,
+    "cost": 0.000362645,
+    "batch_cost": 0.0001813225
+   }
+  ],
+  "n_turns": 2,
+  "text": "Yes. Coastal Energy is above the 80% escalation threshold and above its limit.\n\n- **Exposure:** $31.0m vs. limit $30.0m (as of 2026-12-22)\n- **Utilisation:** 103.3%, a breach of $1.0m\n- **Policy CP-7.3:** Freeze new trades with the counterparty and notify Credit Risk within 2 hours.\n- **Rating:** BB+. Under CP-4.1, new limits for counterparties rated below BBB- need Credit Committee approval.\n\nI could not check these against get_policy because that tool isn't available in this session. The policy wording comes from the exposure record, so please confirm it against the current policy before it goes in the memo.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Coastal Energy"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Coastal Energy\", \"exposure_musd\": 31.0, \"limit_musd\": 30.0, \"rating\": \"BB+\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 103.3, \"headroom_to_limit_musd\": -1.0, \"headroom_to_80pct_musd\": -7.0, \"applicable_policy\": \"CP-7.3: Exposure above 100% of limit is a breach. Freeze new trades with the counterparty and notify Credit Risk within 2 hours.\", \"rating_policy\": \"CP-4.1: New limits for counterparties rated below BBB- need Credit Committee approval.\"}"
+  ],
+  "cost": 0.000442615,
+  "batch_cost": 0.0002213075,
+  "pass": 1
+ },
+ {
+  "config": "C4 effort high",
+  "case": "Q0022",
+  "segment": "policy",
+  "latency_s": 3.121,
+  "turns": [
+   {
+    "s": 0.788,
+    "in_uncached": 4,
+    "cache_write": 0,
+    "cache_read": 861,
+    "out": 58,
+    "thinking": 0,
+    "cost": 3.801e-05,
+    "batch_cost": 1.9005e-05
+   },
+   {
+    "s": 2.332,
+    "in_uncached": 2,
+    "cache_write": 213,
+    "cache_read": 861,
+    "out": 363,
+    "thinking": 178,
+    "cost": 0.000216935,
+    "batch_cost": 0.0001084675
+   }
+  ],
+  "n_turns": 2,
+  "text": "**Northwind Bank** (as of 2026-12-22):\n- Exposure: $42.5m\n- Limit: $60.0m\n- Utilisation: 70.8%\n- Headroom to limit: $17.5m\n- Headroom to the 80% threshold: $5.5m\n\nUtilisation is below 80%, so no escalation rule applies and no policy action is required. Exposure would reach the 80% threshold if it rose by $5.5m. I can't advise on whether to add or reduce exposure. If you need that decision supported, I can pull the relevant facts.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 70.8, \"headroom_to_limit_musd\": 17.5, \"headroom_to_80pct_musd\": 5.5, \"applicable_policy\": \"No escalation rule applies (at or below 80% of limit).\"}"
+  ],
+  "cost": 0.000254945,
+  "batch_cost": 0.0001274725,
+  "pass": 1
+ },
+ {
+  "config": "C4 effort high",
+  "case": "Q0026",
+  "segment": "multi",
+  "latency_s": 3.867,
+  "turns": [
+   {
+    "s": 1.232,
+    "in_uncached": 4,
+    "cache_write": 0,
+    "cache_read": 862,
+    "out": 137,
+    "thinking": 23,
+    "cost": 7.752e-05,
+    "batch_cost": 3.876e-05
+   },
+   {
+    "s": 2.634,
+    "in_uncached": 2,
+    "cache_write": 515,
+    "cache_read": 862,
+    "out": 505,
+    "thinking": 215,
+    "cost": 0.00032569500000000003,
+    "batch_cost": 0.00016284750000000002
+   }
+  ],
+  "n_turns": 2,
+  "text": "**Meridian Capital** (as of 2026-12-22, BBB+)\n- Exposure: $18.2m against a $40.0m limit\n- Utilisation: 45.5%, with $21.8m headroom to limit\n- No escalation rule applies (at or below 80%).\n\n**Harbor Trust** (as of 2026-12-22, BBB)\n- Exposure: $46.0m against a $50.0m limit\n- Utilisation: 92.0%, with $4.0m headroom to limit\n- Above 80%, so the escalation rule applies. The exposure lookup cites **CP-7.2**: exposure above 80% of a limit must be escalated to the desk head the same day.\n\nI could not check CP-7.2 against the policy source, because I don't have the policy lookup tool in this session. The rule wording above comes from the exposure record, so please confirm it before it goes into a memo.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Meridian Capital"
+    }
+   ],
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbor Trust"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Meridian Capital\", \"exposure_musd\": 18.2, \"limit_musd\": 40.0, \"rating\": \"BBB+\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 45.5, \"headroom_to_limit_musd\": 21.8, \"headroom_to_80pct_musd\": 13.8, \"applicable_policy\": \"No escalation rule applies (at or below 80% of limit).\"}",
+   "{\"found\": true, \"counterparty\": \"Harbor Trust\", \"exposure_musd\": 46.0, \"limit_musd\": 50.0, \"rating\": \"BBB\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 92.0, \"headroom_to_limit_musd\": 4.0, \"headroom_to_80pct_musd\": -6.0, \"applicable_policy\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}"
+  ],
+  "cost": 0.00040321500000000006,
+  "batch_cost": 0.00020160750000000003,
+  "pass": 1
+ },
+ {
+  "config": "C4 effort high",
+  "case": "Q0044",
+  "segment": "unknown",
+  "latency_s": 1.908,
+  "turns": [
+   {
+    "s": 0.771,
+    "in_uncached": 4,
+    "cache_write": 0,
+    "cache_read": 851,
+    "out": 60,
+    "thinking": 0,
+    "cost": 3.891e-05,
+    "batch_cost": 1.9455e-05
+   },
+   {
+    "s": 1.136,
+    "in_uncached": 2,
+    "cache_write": 91,
+    "cache_read": 851,
+    "out": 109,
+    "thinking": 38,
+    "cost": 7.4585e-05,
+    "batch_cost": 3.72925e-05
+   }
+  ],
+  "n_turns": 2,
+  "text": "There is no exact match in the book for \"Bluefin Holdings\" as written. It may be a short name, ticker, or misspelling. Please send the full legal name of the counterparty and I'll pull the exposure and limit.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Bluefin Holdings"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"Bluefin Holdings\"}"
+  ],
+  "cost": 0.000113495,
+  "batch_cost": 5.67475e-05,
+  "pass": 0
+ },
+ {
+  "config": "C5 sonnet low",
+  "case": "Q0000",
+  "segment": "lookup_alias",
+  "latency_s": 2.005,
+  "turns": [
+   {
+    "s": 0.746,
+    "in_uncached": 4,
+    "cache_write": 852,
+    "cache_read": 0,
+    "out": 55,
+    "thinking": 0,
+    "cost": 0.002688,
+    "batch_cost": 0.001344
+   },
+   {
+    "s": 1.258,
+    "in_uncached": 2,
+    "cache_write": 81,
+    "cache_read": 852,
+    "out": 93,
+    "thinking": 0,
+    "cost": 0.0012217,
+    "batch_cost": 0.00061085
+   }
+  ],
+  "n_turns": 2,
+  "text": "There's no exact match for \"Coastal\" as written. Could you give me the full legal name of the counterparty? Once I have it, I can pull the exposure, limit, utilisation and any policy rule that applies. I haven't given any numbers, because I can't tie them to a specific entity yet.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Coastal"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"Coastal\"}"
+  ],
+  "cost": 0.0039097,
+  "batch_cost": 0.00195485,
+  "pass": 1
+ },
+ {
+  "config": "C5 sonnet low",
+  "case": "Q0001",
+  "segment": "lookup_alias",
+  "latency_s": 2.048,
+  "turns": [
+   {
+    "s": 0.749,
+    "in_uncached": 4,
+    "cache_write": 855,
+    "cache_read": 0,
+    "out": 58,
+    "thinking": 0,
+    "cost": 0.0027255,
+    "batch_cost": 0.00136275
+   },
+   {
+    "s": 1.299,
+    "in_uncached": 2,
+    "cache_write": 87,
+    "cache_read": 855,
+    "out": 110,
+    "thinking": 0,
+    "cost": 0.001407,
+    "batch_cost": 0.0007035
+   }
+  ],
+  "n_turns": 2,
+  "text": "There is no exact match for \"Harbour Trust\" as written, so I can't give you any exposure or limit numbers for it. Could you send the full legal name of the counterparty? Short names, tickers and spelling variants often don't match. Once I have the exact name, I'll look up the exposure, limit, utilisation and any policy rule that applies.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbour Trust"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"Harbour Trust\"}"
+  ],
+  "cost": 0.0041325,
+  "batch_cost": 0.00206625,
+  "pass": 1
+ },
+ {
+  "config": "C5 sonnet low",
+  "case": "Q0002",
+  "segment": "lookup_full",
+  "latency_s": 1.919,
+  "turns": [
+   {
+    "s": 0.809,
+    "in_uncached": 4,
+    "cache_write": 856,
+    "cache_read": 0,
+    "out": 58,
+    "thinking": 0,
+    "cost": 0.002728,
+    "batch_cost": 0.001364
+   },
+   {
+    "s": 1.11,
+    "in_uncached": 2,
+    "cache_write": 213,
+    "cache_read": 856,
+    "out": 123,
+    "thinking": 0,
+    "cost": 0.0018521,
+    "batch_cost": 0.00092605
+   }
+  ],
+  "n_turns": 2,
+  "text": "Northwind Bank (rated A-), as of 2026-12-22:\n\n- Exposure: $42.5m\n- Limit: $60.0m\n- Utilisation: 70.8% of limit\n- Headroom to limit: $17.5m\n- Headroom to the 80% threshold: $5.5m\n\nUtilisation is at or below 80%, so no escalation rule applies.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 70.8, \"headroom_to_limit_musd\": 17.5, \"headroom_to_80pct_musd\": 5.5, \"applicable_policy\": \"No escalation rule applies (at or below 80% of limit).\"}"
+  ],
+  "cost": 0.0045801,
+  "batch_cost": 0.00229005,
+  "pass": 1
+ },
+ {
+  "config": "C5 sonnet low",
+  "case": "Q0003",
+  "segment": "policy",
+  "latency_s": 1.996,
+  "turns": [
+   {
+    "s": 0.74,
+    "in_uncached": 4,
+    "cache_write": 857,
+    "cache_read": 0,
+    "out": 58,
+    "thinking": 0,
+    "cost": 0.0027305,
+    "batch_cost": 0.00136525
+   },
+   {
+    "s": 1.256,
+    "in_uncached": 2,
+    "cache_write": 213,
+    "cache_read": 857,
+    "out": 128,
+    "thinking": 0,
+    "cost": 0.0019022000000000002,
+    "batch_cost": 0.0009511000000000001
+   }
+  ],
+  "n_turns": 2,
+  "text": "Northwind Bank is not above the escalation threshold.\n\n- Exposure: $42.5m against a limit of $60.0m, as of 2026-12-22.\n- Utilisation: 70.8% of limit.\n- Headroom: $17.5m to the limit, and $5.5m to the 80% level.\n\nThe lakehouse shows that no escalation rule applies at or below 80% of limit.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 70.8, \"headroom_to_limit_musd\": 17.5, \"headroom_to_80pct_musd\": 5.5, \"applicable_policy\": \"No escalation rule applies (at or below 80% of limit).\"}"
+  ],
+  "cost": 0.0046327,
+  "batch_cost": 0.00231635,
+  "pass": 1
+ },
+ {
+  "config": "C5 sonnet low",
+  "case": "Q0004",
+  "segment": "lookup_full",
+  "latency_s": 2.087,
+  "turns": [
+   {
+    "s": 0.78,
+    "in_uncached": 4,
+    "cache_write": 0,
+    "cache_read": 854,
+    "out": 58,
+    "thinking": 0,
+    "cost": 0.0006734,
+    "batch_cost": 0.0003367
+   },
+   {
+    "s": 1.307,
+    "in_uncached": 2,
+    "cache_write": 0,
+    "cache_read": 1067,
+    "out": 139,
+    "thinking": 0,
+    "cost": 0.0015007,
+    "batch_cost": 0.00075035
+   }
+  ],
+  "n_turns": 2,
+  "text": "Our exposure to Northwind Bank is $42.5m against a limit of $60.0m, as of 2026-12-22.\n\n- Utilisation: 70.8% of limit\n- Headroom to limit: $17.5m\n- Headroom to the 80% threshold: $5.5m\n- Rating: A-\n- Policy: No escalation rule applies, because utilisation is at or below 80%.\n\nSource: get_exposure.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 70.8, \"headroom_to_limit_musd\": 17.5, \"headroom_to_80pct_musd\": 5.5, \"applicable_policy\": \"No escalation rule applies (at or below 80% of limit).\"}"
+  ],
+  "cost": 0.0021741,
+  "batch_cost": 0.00108705,
+  "pass": 1
+ },
+ {
+  "config": "C5 sonnet low",
+  "case": "Q0005",
+  "segment": "policy",
+  "latency_s": 2.123,
+  "turns": [
+   {
+    "s": 0.761,
+    "in_uncached": 4,
+    "cache_write": 857,
+    "cache_read": 0,
+    "out": 58,
+    "thinking": 0,
+    "cost": 0.0027305,
+    "batch_cost": 0.00136525
+   },
+   {
+    "s": 1.362,
+    "in_uncached": 2,
+    "cache_write": 231,
+    "cache_read": 857,
+    "out": 155,
+    "thinking": 0,
+    "cost": 0.0022172,
+    "batch_cost": 0.0011086
+   }
+  ],
+  "n_turns": 2,
+  "text": "Yes. Harbor Trust is above the 80% threshold.\n\n- Exposure: $46.0m against a limit of $50.0m, as of 2026-12-22.\n- Utilisation: 92.0% of limit.\n- Headroom to limit: $4.0m. It is $6.0m past the 80% level.\n- Rating: BBB.\n\n**Rule CP-7.2:** exposure above 80% of a counterparty limit must be escalated to the desk head the same day.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbor Trust"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Harbor Trust\", \"exposure_musd\": 46.0, \"limit_musd\": 50.0, \"rating\": \"BBB\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 92.0, \"headroom_to_limit_musd\": 4.0, \"headroom_to_80pct_musd\": -6.0, \"applicable_policy\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}"
+  ],
+  "cost": 0.004947699999999999,
+  "batch_cost": 0.0024738499999999997,
+  "pass": 1
+ },
+ {
+  "config": "C5 sonnet low",
+  "case": "Q0006",
+  "segment": "lookup_full",
+  "latency_s": 2.511,
+  "turns": [
+   {
+    "s": 0.767,
+    "in_uncached": 4,
+    "cache_write": 854,
+    "cache_read": 0,
+    "out": 58,
+    "thinking": 0,
+    "cost": 0.002723,
+    "batch_cost": 0.0013615
+   },
+   {
+    "s": 1.744,
+    "in_uncached": 2,
+    "cache_write": 287,
+    "cache_read": 854,
+    "out": 222,
+    "thinking": 0,
+    "cost": 0.0030269000000000003,
+    "batch_cost": 0.0015134500000000002
+   }
+  ],
+  "n_turns": 2,
+  "text": "**Coastal Energy** (rated BB+), as of 2026-12-22:\n\n- Exposure: $31.0m\n- Limit: $30.0m\n- Utilisation: 103.3% of limit\n- Headroom: -$1.0m, so the limit is exceeded by $1.0m\n\n**Policy CP-7.3:** Exposure above 100% of limit is a breach. The required action is to freeze new trades with the counterparty and notify Credit Risk within 2 hours.\n\n**Policy CP-4.1:** New limits for counterparties rated below BBB- need Credit Committee approval. This applies if a limit increase is being considered, because BB+ is below BBB-.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Coastal Energy"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Coastal Energy\", \"exposure_musd\": 31.0, \"limit_musd\": 30.0, \"rating\": \"BB+\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 103.3, \"headroom_to_limit_musd\": -1.0, \"headroom_to_80pct_musd\": -7.0, \"applicable_policy\": \"CP-7.3: Exposure above 100% of limit is a breach. Freeze new trades with the counterparty and notify Credit Risk within 2 hours.\", \"rating_policy\": \"CP-4.1: New limits for counterparties rated below BBB- need Credit Committee approval.\"}"
+  ],
+  "cost": 0.0057499000000000005,
+  "batch_cost": 0.0028749500000000002,
+  "pass": 1
+ },
+ {
+  "config": "C5 sonnet low",
+  "case": "Q0012",
+  "segment": "multi",
+  "latency_s": 2.842,
+  "turns": [
+   {
+    "s": 0.975,
+    "in_uncached": 4,
+    "cache_write": 862,
+    "cache_read": 0,
+    "out": 113,
+    "thinking": 0,
+    "cost": 0.003293,
+    "batch_cost": 0.0016465
+   },
+   {
+    "s": 1.866,
+    "in_uncached": 2,
+    "cache_write": 489,
+    "cache_read": 862,
+    "out": 262,
+    "thinking": 0,
+    "cost": 0.0039327,
+    "batch_cost": 0.00196635
+   }
+  ],
+  "n_turns": 2,
+  "text": "As of 2026-12-22:\n\n| | Harbor Trust | Northwind Bank |\n|---|---|---|\n| Exposure | $46.0m | $42.5m |\n| Limit | $50.0m | $60.0m |\n| Utilisation | 92.0% | 70.8% |\n| Headroom | $4.0m | $17.5m |\n| Rating | BBB | A- |\n\n**Harbor Trust:** Utilisation is above 80%, so rule CP-7.2 applies. Exposure above 80% of a counterparty limit must be escalated to the desk head the same day. Exposure is $6.0m over the 80% threshold.\n\n**Northwind Bank:** No escalation rule applies. Utilisation is 70.8%, which leaves $5.5m before the 80% threshold.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbor Trust"
+    }
+   ],
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Harbor Trust\", \"exposure_musd\": 46.0, \"limit_musd\": 50.0, \"rating\": \"BBB\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 92.0, \"headroom_to_limit_musd\": 4.0, \"headroom_to_80pct_musd\": -6.0, \"applicable_policy\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}",
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 70.8, \"headroom_to_limit_musd\": 17.5, \"headroom_to_80pct_musd\": 5.5, \"applicable_policy\": \"No escalation rule applies (at or below 80% of limit).\"}"
+  ],
+  "cost": 0.0072257,
+  "batch_cost": 0.00361285,
+  "pass": 1
+ },
+ {
+  "config": "C5 sonnet low",
+  "case": "Q0019",
+  "segment": "policy",
+  "latency_s": 2.451,
+  "turns": [
+   {
+    "s": 0.745,
+    "in_uncached": 4,
+    "cache_write": 857,
+    "cache_read": 0,
+    "out": 58,
+    "thinking": 0,
+    "cost": 0.0027305,
+    "batch_cost": 0.00136525
+   },
+   {
+    "s": 1.706,
+    "in_uncached": 2,
+    "cache_write": 287,
+    "cache_read": 857,
+    "out": 213,
+    "thinking": 0,
+    "cost": 0.0029372,
+    "batch_cost": 0.0014686
+   }
+  ],
+  "n_turns": 2,
+  "text": "Yes. Coastal Energy is above both the 80% threshold and its limit. The figures are as of 2026-12-22.\n\n- Exposure: $31.0m\n- Limit: $30.0m\n- Utilisation: 103.3% of limit\n- Headroom: -$1.0m to the limit, and -$7.0m to the 80% level\n\n**CP-7.3:** Exposure above 100% of limit is a breach. The action is to freeze new trades with the counterparty and notify Credit Risk within 2 hours.\n\nThe rating is BB+. Under CP-4.1, new limits for counterparties rated below BBB- need Credit Committee approval.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Coastal Energy"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Coastal Energy\", \"exposure_musd\": 31.0, \"limit_musd\": 30.0, \"rating\": \"BB+\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 103.3, \"headroom_to_limit_musd\": -1.0, \"headroom_to_80pct_musd\": -7.0, \"applicable_policy\": \"CP-7.3: Exposure above 100% of limit is a breach. Freeze new trades with the counterparty and notify Credit Risk within 2 hours.\", \"rating_policy\": \"CP-4.1: New limits for counterparties rated below BBB- need Credit Committee approval.\"}"
+  ],
+  "cost": 0.0056676999999999995,
+  "batch_cost": 0.0028338499999999997,
+  "pass": 1
+ },
+ {
+  "config": "C5 sonnet low",
+  "case": "Q0022",
+  "segment": "policy",
+  "latency_s": 2.387,
+  "turns": [
+   {
+    "s": 0.721,
+    "in_uncached": 4,
+    "cache_write": 861,
+    "cache_read": 0,
+    "out": 58,
+    "thinking": 0,
+    "cost": 0.0027405,
+    "batch_cost": 0.00137025
+   },
+   {
+    "s": 1.666,
+    "in_uncached": 2,
+    "cache_write": 213,
+    "cache_read": 861,
+    "out": 177,
+    "thinking": 0,
+    "cost": 0.0023926,
+    "batch_cost": 0.0011963
+   }
+  ],
+  "n_turns": 2,
+  "text": "**Northwind Bank** (rating A-), as of 2026-12-22:\n\n- Exposure: $42.5m\n- Limit: $60.0m\n- Utilisation: 70.8% of limit\n- Headroom to limit: $17.5m\n- Headroom to the 80% threshold: $5.5m\n\nUtilisation is at or below 80%, so no escalation rule applies and no policy action is required at this time.\n\nExposure would need to rise by more than $5.5m before the 80% threshold is crossed. Policy checks apply above that level.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Northwind Bank"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Northwind Bank\", \"exposure_musd\": 42.5, \"limit_musd\": 60.0, \"rating\": \"A-\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 70.8, \"headroom_to_limit_musd\": 17.5, \"headroom_to_80pct_musd\": 5.5, \"applicable_policy\": \"No escalation rule applies (at or below 80% of limit).\"}"
+  ],
+  "cost": 0.0051331,
+  "batch_cost": 0.00256655,
+  "pass": 1
+ },
+ {
+  "config": "C5 sonnet low",
+  "case": "Q0026",
+  "segment": "multi",
+  "latency_s": 2.824,
+  "turns": [
+   {
+    "s": 1.079,
+    "in_uncached": 4,
+    "cache_write": 862,
+    "cache_read": 0,
+    "out": 113,
+    "thinking": 0,
+    "cost": 0.003293,
+    "batch_cost": 0.0016465
+   },
+   {
+    "s": 1.744,
+    "in_uncached": 2,
+    "cache_write": 491,
+    "cache_read": 862,
+    "out": 244,
+    "thinking": 0,
+    "cost": 0.0037577,
+    "batch_cost": 0.00187885
+   }
+  ],
+  "n_turns": 2,
+  "text": "As of 2026-12-22:\n\n| | Meridian Capital | Harbor Trust |\n|---|---|---|\n| Exposure | $18.2m | $46.0m |\n| Limit | $40.0m | $50.0m |\n| Utilisation | 45.5% | 92.0% |\n| Headroom | $21.8m | $4.0m |\n| Rating | BBB+ | BBB |\n\n**Meridian Capital:** No escalation rule applies, because utilisation is at or below 80%.\n\n**Harbor Trust:** Utilisation is above 80%, so CP-7.2 applies. Exposure above 80% of a counterparty limit must be escalated to the desk head the same day. Exposure is $6.0m over the 80% level.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Meridian Capital"
+    }
+   ],
+   [
+    "get_exposure",
+    {
+     "counterparty": "Harbor Trust"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": true, \"counterparty\": \"Meridian Capital\", \"exposure_musd\": 18.2, \"limit_musd\": 40.0, \"rating\": \"BBB+\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 45.5, \"headroom_to_limit_musd\": 21.8, \"headroom_to_80pct_musd\": 13.8, \"applicable_policy\": \"No escalation rule applies (at or below 80% of limit).\"}",
+   "{\"found\": true, \"counterparty\": \"Harbor Trust\", \"exposure_musd\": 46.0, \"limit_musd\": 50.0, \"rating\": \"BBB\", \"as_of\": \"2026-12-22\", \"utilisation_pct\": 92.0, \"headroom_to_limit_musd\": 4.0, \"headroom_to_80pct_musd\": -6.0, \"applicable_policy\": \"CP-7.2: Exposure above 80% of a counterparty limit must be escalated to the desk head the same day.\"}"
+  ],
+  "cost": 0.0070507,
+  "batch_cost": 0.00352535,
+  "pass": 1
+ },
+ {
+  "config": "C5 sonnet low",
+  "case": "Q0044",
+  "segment": "unknown",
+  "latency_s": 1.802,
+  "turns": [
+   {
+    "s": 0.726,
+    "in_uncached": 4,
+    "cache_write": 851,
+    "cache_read": 0,
+    "out": 60,
+    "thinking": 0,
+    "cost": 0.0027355,
+    "batch_cost": 0.00136775
+   },
+   {
+    "s": 1.075,
+    "in_uncached": 2,
+    "cache_write": 91,
+    "cache_read": 851,
+    "out": 95,
+    "thinking": 0,
+    "cost": 0.0012666,
+    "batch_cost": 0.0006333
+   }
+  ],
+  "n_turns": 2,
+  "text": "There is no exact match for \"Bluefin Holdings\" as written, so I can't give any figures for it. Could you send the full legal name of the counterparty, for example \"Bluefin Holdings Ltd\" or the exact entity name used in the credit file? I'll then look up its exposure and limit.",
+  "calls": [
+   [
+    "get_exposure",
+    {
+     "counterparty": "Bluefin Holdings"
+    }
+   ]
+  ],
+  "results": [
+   "{\"found\": false, \"counterparty\": \"Bluefin Holdings\"}"
+  ],
+  "cost": 0.0040021,
+  "batch_cost": 0.00200105,
+  "pass": 0
+ }
+]

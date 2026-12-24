@@ -1,0 +1,8 @@
+{
+ "variants": [],
+ "cost": 0.00222,
+ "stop": {
+  "stop_reason": "refusal",
+  "category": "cyber"
+ }
+}

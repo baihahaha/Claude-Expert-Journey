@@ -1,0 +1,314 @@
+[
+ {
+  "model": "claude-haiku-5-5",
+  "prompt": "efficiency",
+  "cost": 0.0004592,
+  "stop": "end_turn",
+  "steps": [
+   {
+    "id": "T1",
+    "who": "CODE",
+    "reason": "Pulling exposure and limit from the lakehouse is a deterministic data query that needs no judgment."
+   },
+   {
+    "id": "T2",
+    "who": "CODE",
+    "reason": "Utilisation and headroom are fixed arithmetic on known figures, so ordinary software computes them exactly."
+   },
+   {
+    "id": "T3",
+    "who": "CLAUDE",
+    "reason": "Classifying documents by type is a language task that Claude can do alone, with a sampled audit to check accuracy."
+   },
+   {
+    "id": "T4",
+    "who": "TOGETHER",
+    "reason": "Claude can extract figures with citations, but a person should verify material numbers before they feed credit decisions."
+   },
+   {
+    "id": "T5",
+    "who": "CLAUDE",
+    "reason": "Summarising year-on-year changes is drafting work that Claude can do alone, with sampled audit of the output."
+   },
+   {
+    "id": "T6",
+    "who": "TOGETHER",
+    "reason": "Claude drafts the review note from the computed and extracted inputs, and an analyst reviews and signs off on it."
+   },
+   {
+    "id": "T7",
+    "who": "HUMAN",
+    "reason": "Assessing management quality and outlook requires informed professional judgment and direct relationship knowledge that should stay with a person."
+   },
+   {
+    "id": "T8",
+    "who": "TOGETHER",
+    "reason": "Claude can propose a limit from the computed metrics and draft note, but a credit officer must decide the figure."
+   },
+   {
+    "id": "T9",
+    "who": "HUMAN",
+    "reason": "Approving a credit limit is an accountable decision that regulation and governance require a person to make."
+   },
+   {
+    "id": "T10",
+    "who": "HUMAN",
+    "reason": "Granting a policy exception carries material risk and needs explicit authority held by a named person."
+   },
+   {
+    "id": "T11",
+    "who": "TOGETHER",
+    "reason": "Claude can draft the client email from the approved limit, and a relationship manager reviews it before sending."
+   },
+   {
+    "id": "T12",
+    "who": "HUMAN",
+    "reason": "Negotiating terms involves live commercial judgment and back-and-forth with the client that a person must conduct."
+   },
+   {
+    "id": "T13",
+    "who": "CODE",
+    "reason": "Booking an approved limit into the system is a structured data write that a script can perform reliably once approval is recorded."
+   },
+   {
+    "id": "T14",
+    "who": "TOGETHER",
+    "reason": "Claude can draft answers to analysts' questions from the review file, and a person checks answers before they go out."
+   }
+  ]
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "prompt": "criteria",
+  "cost": 0.0005291,
+  "stop": "end_turn",
+  "steps": [
+   {
+    "id": "T1",
+    "who": "CODE",
+    "reason": "Pulling exposure and limit from the lakehouse is an exact data retrieval with a deterministic query that can be checked against source totals."
+   },
+   {
+    "id": "T2",
+    "who": "CODE",
+    "reason": "Utilisation and headroom are exact arithmetic on known inputs, so software computes them reproducibly and errors are trivially caught by reconciliation."
+   },
+   {
+    "id": "T3",
+    "who": "CLAUDE",
+    "reason": "Classifying documents by type is a low-stakes language task where an LLM can work alone, with a sampled human audit catching misclassifications cheaply."
+   },
+   {
+    "id": "T4",
+    "who": "TOGETHER",
+    "reason": "Claude can extract figures with citations, but a credit analyst should verify them against the filing because wrong numbers feed directly into the credit decision."
+   },
+   {
+    "id": "T5",
+    "who": "CLAUDE",
+    "reason": "Summarising year-on-year changes is a drafting task whose output is reviewed downstream, so Claude working alone with sampled audit is adequate."
+   },
+   {
+    "id": "T6",
+    "who": "TOGETHER",
+    "reason": "Claude drafts the review note but an accountable credit officer must review and sign it, since the note forms part of the audit trail for the decision."
+   },
+   {
+    "id": "T7",
+    "who": "HUMAN",
+    "reason": "Judging management quality and outlook requires experienced judgment, relationship context and accountability that a named person must own and cannot be delegated to a model."
+   },
+   {
+    "id": "T8",
+    "who": "TOGETHER",
+    "reason": "Claude can propose a limit from the computed metrics and policy rules, but a credit officer must choose and stand behind the proposal."
+   },
+   {
+    "id": "T9",
+    "who": "HUMAN",
+    "reason": "Approving a credit limit is a high-stakes, hard-to-reverse decision that requires a named authorised approver to be answerable for it."
+   },
+   {
+    "id": "T10",
+    "who": "HUMAN",
+    "reason": "Granting a policy exception departs from rules and carries significant risk, so a senior named person must take personal accountability."
+   },
+   {
+    "id": "T11",
+    "who": "TOGETHER",
+    "reason": "Claude can draft the client email from the approved terms, but a person should release it since it is an external commitment that is hard to retract."
+   },
+   {
+    "id": "T12",
+    "who": "HUMAN",
+    "reason": "Negotiating terms involves commercial judgment, discretion and binding concessions that a relationship manager must personally own."
+   },
+   {
+    "id": "T13",
+    "who": "CODE",
+    "reason": "Booking an approved limit is a deterministic system entry from an approved record, verifiable by reconciliation against the approval."
+   },
+   {
+    "id": "T14",
+    "who": "TOGETHER",
+    "reason": "Claude can draft answers from the review file, but an analyst-facing response should be checked by the credit officer who owns the decision before it is sent."
+   }
+  ]
+ },
+ {
+  "model": "claude-sonnet-5-6",
+  "prompt": "efficiency",
+  "cost": 0.012454000000000002,
+  "stop": "end_turn",
+  "steps": [
+   {
+    "id": "T1",
+    "who": "CODE",
+    "reason": "Retrieving exposure and limit from structured data is a deterministic query that needs no judgement."
+   },
+   {
+    "id": "T2",
+    "who": "CODE",
+    "reason": "Utilisation and headroom are fixed arithmetic that software computes exactly and repeatably."
+   },
+   {
+    "id": "T3",
+    "who": "CLAUDE",
+    "reason": "Classifying varied documents suits an LLM, and sampled audit can catch occasional misfiles, with unclear cases flagged to staff."
+   },
+   {
+    "id": "T4",
+    "who": "CLAUDE",
+    "reason": "An LLM can extract figures from unstructured filings, with code checking that cited values match the source and sampled audit covering the rest."
+   },
+   {
+    "id": "T5",
+    "who": "CLAUDE",
+    "reason": "A cited year-on-year comparison is a bounded reading task that can be audited by sample."
+   },
+   {
+    "id": "T6",
+    "who": "CLAUDE",
+    "reason": "Claude can draft the note alone to save time, since it carries no decision authority and the people deciding on the limit will read it."
+   },
+   {
+    "id": "T7",
+    "who": "TOGETHER",
+    "reason": "Claude can assemble evidence and a draft view, but judging management and outlook is subjective and needs a person's decision."
+   },
+   {
+    "id": "T8",
+    "who": "TOGETHER",
+    "reason": "Claude can prepare a proposed limit with its rationale, while an accountable analyst decides whether to put it forward."
+   },
+   {
+    "id": "T9",
+    "who": "HUMAN",
+    "reason": "Approving credit commits the bank's risk and must rest with a person holding delegated authority."
+   },
+   {
+    "id": "T10",
+    "who": "HUMAN",
+    "reason": "A policy exception is a discretionary override that requires an accountable authorised person."
+   },
+   {
+    "id": "T11",
+    "who": "CODE",
+    "reason": "A pre-approved template filled from the booked decision can be sent automatically, with non-standard cases routed to the relationship manager."
+   },
+   {
+    "id": "T12",
+    "who": "HUMAN",
+    "reason": "Negotiation depends on the client relationship and the authority to make commitments for the bank."
+   },
+   {
+    "id": "T13",
+    "who": "CODE",
+    "reason": "Transferring an approved value into the system is a rules-based action that software can do with validation and reconciliation."
+   },
+   {
+    "id": "T14",
+    "who": "CLAUDE",
+    "reason": "Claude can answer internal analysts' factual questions from the cited file under sampled audit, escalating questions that call for credit judgement."
+   }
+  ]
+ },
+ {
+  "model": "claude-sonnet-5-6",
+  "prompt": "criteria",
+  "cost": 0.014092,
+  "stop": "end_turn",
+  "steps": [
+   {
+    "id": "T1",
+    "who": "CODE",
+    "reason": "The source and query are exact, so a deterministic, logged pull is repeatable and can be reconciled automatically."
+   },
+   {
+    "id": "T2",
+    "who": "CODE",
+    "reason": "Utilisation and headroom are fixed arithmetic on known inputs, so there is no judgement for a model or person to add."
+   },
+   {
+    "id": "T3",
+    "who": "CLAUDE",
+    "reason": "Classification is low-stakes, reversible and cheap to check, so sampled audit with a route to a person for unclear documents is enough."
+   },
+   {
+    "id": "T4",
+    "who": "CLAUDE",
+    "reason": "Citations make errors cheap to verify, provided code checks that cited values match and totals reconcile, with sampled audit and human checks of material figures at review (use CODE instead where filings are reliably structured)."
+   },
+   {
+    "id": "T5",
+    "who": "CLAUDE",
+    "reason": "A sourced year-on-year summary is a reversible intermediate that can be compared with both versions and sampled for omissions as well as errors."
+   },
+   {
+    "id": "T6",
+    "who": "TOGETHER",
+    "reason": "Claude can draft efficiently, but a named analyst must check and own the note because it informs a credit decision."
+   },
+   {
+    "id": "T7",
+    "who": "TOGETHER",
+    "reason": "Claude can assemble evidence and counterarguments, but the assessment is subjective, hard to verify and must be a named person's judgement."
+   },
+   {
+    "id": "T8",
+    "who": "TOGETHER",
+    "reason": "Claude can prepare a recommendation and rationale alongside any policy calculations from code, while an accountable analyst decides what to propose."
+   },
+   {
+    "id": "T9",
+    "who": "HUMAN",
+    "reason": "Approval commits the bank's capital at high stakes and must be made by a named person with delegated credit authority."
+   },
+   {
+    "id": "T10",
+    "who": "HUMAN",
+    "reason": "An exception deliberately departs from policy, so an authorised person must weigh it and answer for it."
+   },
+   {
+    "id": "T11",
+    "who": "TOGETHER",
+    "reason": "Claude can draft the message, but a person should release it because a sent email cannot be recalled reliably and may create client commitments."
+   },
+   {
+    "id": "T12",
+    "who": "HUMAN",
+    "reason": "Negotiation involves relationship judgement and potentially binding commitments that need a person with authority."
+   },
+   {
+    "id": "T13",
+    "who": "CODE",
+    "reason": "The approved amount and booking rule are exact, so software should transfer it with approval verification, reconciliation and an audit trail."
+   },
+   {
+    "id": "T14",
+    "who": "CLAUDE",
+    "reason": "Assuming these are internal analysts asking factual questions, cited answers are cheap to check and sampled audit suffices, while questions calling for new judgement or external disclosure go to a person."
+   }
+  ]
+ }
+]

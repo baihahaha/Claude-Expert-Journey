@@ -1,0 +1,17 @@
+{
+  "screening-credit-filings": {
+    "skill_id": "skill_01CKemnDh1P8WzCaHMue1ihK",
+    "versions": {
+      "3f07f6012ef2613e": {
+        "version": "skver_01JuAkXPktCGyV19PemxHFAU",
+        "label": "v1: rubric 1",
+        "uploaded": "2026-12-22T04:04:46Z"
+      },
+      "a1b70686c1f104cc": {
+        "version": "skver_01D3iZi7zqYHgzjRLrzeLDKR",
+        "label": "v2: revolver amber 75%",
+        "uploaded": "2026-12-22T04:06:46Z"
+      }
+    }
+  }
+}

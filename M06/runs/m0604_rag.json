@@ -1,0 +1,126 @@
+[
+ {
+  "qid": "L1",
+  "pattern": "lookup",
+  "gold_in_top5": true,
+  "correct": true,
+  "owner": "ok",
+  "cited_sources": 1,
+  "ungrounded_figures": [],
+  "cost": 0.00039210000000000004,
+  "answer": "Halden Logistics plc's lender floor for interest cover is 3x, checked every quarter The revolving credit facility requires interest cover (EBITDA to net finance costs) of not less than 3x, tested quarterly. Year-end interest cover was 4.6x, which gave covenant headroom of 1.6x."
+ },
+ {
+  "qid": "L2",
+  "pattern": "lookup",
+  "gold_in_top5": true,
+  "correct": true,
+  "owner": "ok",
+  "cited_sources": 1,
+  "ungrounded_figures": [
+   "$1,900m",
+   "$800m"
+  ],
+  "cost": 0.0004043,
+  "answer": "Alder Freight Inc. held $610m in cash and cash equivalents at 31 December 2025, the close of FY2025. The source is the company's FY2025 annual report, liquidity section. The same section shows total borrowings of $1,900m and an undrawn $800m revolving credit facility."
+ },
+ {
+  "qid": "L3",
+  "pattern": "lookup",
+  "gold_in_top5": true,
+  "correct": true,
+  "owner": "ok",
+  "cited_sources": 2,
+  "ungrounded_figures": [],
+  "cost": 0.0005122,
+  "answer": "Quillmere Retail Group's lending agreements cap net debt at 3.25 times EBITDA, with compliance measured twice yearly The principal facilities are subject to a leverage covenant requiring net debt to EBITDA of not more than 3.25x, tested semi-annually. A March 2026 trading update reports that the buffer widened to 0.6x Covenant headroom on net debt / EBITDA improved to 0.6x."
+ },
+ {
+  "qid": "L4",
+  "pattern": "lookup",
+  "gold_in_top5": true,
+  "correct": true,
+  "owner": "ok",
+  "cited_sources": 3,
+  "ungrounded_figures": [],
+  "cost": 0.0005987000000000001,
+  "answer": "Under Credit Risk Policy CRP-7, watchlist referral follows once covenant headroom falls below 0.5x on any financial covenant. Headroom is measured as the distance between the reported ratio and the covenant level, in turns of EBITDA (x).\n\nFor context, Holford Health's year-end headroom is 1.5x. Its interest cover at the year end was 4x, giving covenant headroom of 1.5x, which is above the 0.5x trigger."
+ },
+ {
+  "qid": "L5",
+  "pattern": "lookup",
+  "gold_in_top5": true,
+  "correct": true,
+  "owner": "ok",
+  "cited_sources": 1,
+  "ungrounded_figures": [],
+  "cost": 0.0005147000000000001,
+  "answer": "For a BB-rated borrower group, the ceiling is $150m under Credit Risk Policy CRP-7. That cap covers the BB+ to BB- band. The cap is measured on combined totals across desks.\n\nThe sources do not name the company; they identify only the bank's internal policy document."
+ },
+ {
+  "qid": "L6",
+  "pattern": "lookup",
+  "gold_in_top5": true,
+  "correct": true,
+  "owner": "ok",
+  "cited_sources": 1,
+  "ungrounded_figures": [],
+  "cost": 0.0004381,
+  "answer": "The company is Cobalt Grid Energy. Its FY2025 Generation revenue now stands at $4,500m, up from the $4,100m first reported in the annual report. The restatement was published in the trading update dated 2026-01-30. Total revenue of $7,400m is unchanged."
+ },
+ {
+  "qid": "E1",
+  "pattern": "exhaustive",
+  "gold_in_top5": true,
+  "correct": true,
+  "owner": "ok",
+  "cited_sources": 2,
+  "ungrounded_figures": [],
+  "cost": 0.0007681000000000001,
+  "answer": "Four companies disclose a material going-concern uncertainty in their FY2025 reports:\n\n- **Dunmore Outfitters Ltd** cites a revolving facility, maturing August 2026, that remains unrefinanced. A material uncertainty exists that may cast significant doubt on the Group's ability to continue as a going concern.\n- **Varnhold Engineering AG** flags an unrefinanced revolver due in the coming year, which leads to a material going-concern uncertainty (2-2, 2-3).\n- **Tessaly Home Care Inc** reports the same pattern, with its revolver unrefinanced and due in the coming year (3-2, 3-3).\n- **Pellbrook Apparel Ltd** reports the same pattern (4-2, 4-3).\n\nNorwick Energy is excluded because its directors consider that no material uncertainty exists in relation to going concern."
+ },
+ {
+  "qid": "E2",
+  "pattern": "exhaustive",
+  "gold_in_top5": false,
+  "correct": false,
+  "owner": "RETRIEVAL failure (evidence missing)",
+  "cited_sources": 1,
+  "ungrounded_figures": [],
+  "cost": 0.0004251,
+  "answer": "NOT IN SOURCES: The search results give covenant headroom for five companies, but none is below 0.5x (the lowest is Varnhold Engineering AG at exactly 0.5x), and they do not state each company's industry, so no consumer retail company can be identified."
+ },
+ {
+  "qid": "M1",
+  "pattern": "multi_hop",
+  "gold_in_top5": false,
+  "correct": true,
+  "owner": "right without evidence (lucky or parametric)",
+  "cited_sources": 2,
+  "ungrounded_figures": [],
+  "cost": 0.0004948999999999999,
+  "answer": "Halden Logistics plc held the largest cash balance among the companies in the results, at $840m. Cash and cash equivalents at the year end were $840m. Brantley Haulage Corp was next, with $520m, per its FY2025 liquidity disclosure. Each balance is as of 31 December 2025."
+ },
+ {
+  "qid": "F1",
+  "pattern": "fresh",
+  "gold_in_top5": true,
+  "correct": true,
+  "owner": "ok",
+  "cited_sources": 2,
+  "ungrounded_figures": [],
+  "cost": 0.0004219,
+  "answer": "Brightwater Foods plc's most recent revolver figure is $180m, as of its 16 March 2026 trading update. Revolver drawings were reduced to $180m. That is below the year-end level, when the $300m revolving credit facility had $250m drawn at the year end."
+ },
+ {
+  "qid": "N1",
+  "pattern": "absent",
+  "gold_in_top5": true,
+  "correct": false,
+  "owner": "GENERATION failure (evidence was there)",
+  "cited_sources": 0,
+  "ungrounded_figures": [],
+  "cost": 0.0002659,
+  "answer": "NOT IN SOURCES: The search results contain no dividend or per-share payment figures for FY2025; they cover revenue, outlook, employees and shareholder administration only."
+ }
+]

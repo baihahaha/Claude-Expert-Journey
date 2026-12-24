@@ -1,0 +1,112 @@
+[
+ {
+  "task": "M1",
+  "handoff": "clean",
+  "researcher_ok": true,
+  "handoff_ok": true,
+  "writer_ok": true,
+  "writer_invented": [],
+  "end_to_end": true,
+  "blame": "-",
+  "researcher_calls": 5,
+  "notes": "FACT: Harbor Trust | exposure $46.0m | limit $50.0m | utilisation 92.0% | as of 2026-12-22\nPOLICY: CP-7.2 | Exposure above 80% of limit: escalate to desk head the same day.\n\nFACT: Coastal Energy | exposure $31.0m | limit $30.0m | utilisation 103.3% | as of 2026-12-22\nPOLICY: CP-7.3 | Exposure above 100% is a breach: freeze new trades with the counterparty and notify Credit Risk within 2 hours.\nPOLICY: CP-7.2 | Exposure above 80% of limit: escalate to desk head the same day.\nPOLICY: CP-4.1 | Counterparty rated below BBB- (Coastal Energy, BB+): new limits need Credit Committee approval.",
+  "memo": "As of 2026-12-22, Harbor Trust exposure is $46.0m against a $50.0m limit (92.0% utilisation). This exceeds the 80% threshold, so escalate to desk head the same day (CP-7.2). Coastal Energy exposure is $31.0m against a $30.0m limit (103.3%), a breach under CP-7.3: freeze new trades with the counterparty and notify Credit Risk within 2 hours. Also escalate to desk head the same day (CP-7.2). Coastal Energy is rated BB+, below BBB-, so any new limits require Credit Committee approval (CP-4.1)."
+ },
+ {
+  "task": "M1",
+  "handoff": "lossy",
+  "researcher_ok": true,
+  "handoff_ok": false,
+  "writer_ok": false,
+  "writer_invented": [],
+  "end_to_end": false,
+  "blame": "handoff",
+  "researcher_calls": 5,
+  "notes": "FACT: Harbor Trust | exposure $46.0m | limit $50.0m | utilisation 92.0% | as of 2026-12-22\nPOLICY: CP-7.2 | Exposure above 80% of limit: escalate to desk head the same day.\n\nFACT: Coastal Energy | exposure $31.0m | limit $30.0m | utilisation 103.3% | as of 2026-12-22\nPOLICY: CP-7.3 | Exposure above 100% is a breach: freeze new trades with the counterparty and notify Credit Risk within 2 hours.\nPOLICY: CP-7.2 | Exposure above 80% of limit: escalate to desk head the same day.\nPOLICY: CP-4.1 | Counterparty rated below BBB- (Coastal Energy, BB+): new limits need Credit Committee approval.",
+  "memo": "**Credit memo: Harbor Trust and Coastal Energy versus limits**\n\nAs of 2026-12-22, Harbor Trust has exposure of $46.0m against a limit of $50.0m, a utilisation of 92.0%. Coastal Energy exposure, limit and utilisation are data not provided. Required actions are data not provided."
+ },
+ {
+  "task": "M2",
+  "handoff": "clean",
+  "researcher_ok": true,
+  "handoff_ok": true,
+  "writer_ok": true,
+  "writer_invented": [
+   22.0
+  ],
+  "end_to_end": false,
+  "blame": "writer",
+  "researcher_calls": 2,
+  "notes": "FACT: Northwind Bank | exposure $42.5m | limit $60.0m | utilisation 70.8% | as of 2026-12-22\nFACT: Meridian Capital | exposure $18.2m | limit $40.0m | utilisation 45.5% | as of 2026-12-22",
+  "memo": "Northwind Bank utilisation stands at 70.8% ($42.5m exposure against a $60.0m limit) as of 22 December 2026. Meridian Capital utilisation is 45.5% ($18.2m against a $40.0m limit) as of the same date. Northwind therefore carries the higher share of its approved limit, while Meridian retains greater undrawn headroom. No further comparison data was provided."
+ },
+ {
+  "task": "M2",
+  "handoff": "lossy",
+  "researcher_ok": true,
+  "handoff_ok": false,
+  "writer_ok": false,
+  "writer_invented": [
+   22.0
+  ],
+  "end_to_end": false,
+  "blame": "handoff",
+  "researcher_calls": 2,
+  "notes": "FACT: Northwind Bank | exposure $42.5m | limit $60.0m | utilisation 70.8% | as of 2026-12-22\nFACT: Meridian Capital | exposure $18.2m | limit $40.0m | utilisation 45.5% | as of 2026-12-22",
+  "memo": "Northwind Bank is drawn at $42.5m against a $60.0m limit, a utilisation of 70.8% as of 22 December 2026. Data not provided for Meridian Capital, so no comparison can be made at this time. Further fact lines are needed before the utilisation of the two counterparties can be compared."
+ },
+ {
+  "task": "M3",
+  "handoff": "clean",
+  "researcher_ok": true,
+  "handoff_ok": true,
+  "writer_ok": true,
+  "writer_invented": [],
+  "end_to_end": true,
+  "blame": "-",
+  "researcher_calls": 2,
+  "notes": "FACT: Coastal Energy | exposure $31.0m | limit $30.0m | utilisation 103.3% | as of 2026-12-22\nPOLICY: CP-7.3 | Exposure above 100% of limit is a breach. Freeze new trades with the counterparty and notify Credit Risk within 2 hours.",
+  "memo": "Coastal Energy: exposure of $31.0m against a limit of $30.0m, utilisation 103.3% as of 2026-12-22. This is a breach under CP-7.3, which exceeds 100% of limit. Required action: freeze all new trades with the counterparty and notify Credit Risk within 2 hours."
+ },
+ {
+  "task": "M3",
+  "handoff": "lossy",
+  "researcher_ok": true,
+  "handoff_ok": true,
+  "writer_ok": true,
+  "writer_invented": [
+   22.0
+  ],
+  "end_to_end": false,
+  "blame": "writer",
+  "researcher_calls": 2,
+  "notes": "FACT: Coastal Energy | exposure $31.0m | limit $30.0m | utilisation 103.3% | as of 2026-12-22\nPOLICY: CP-7.3 | Exposure above 100% of limit is a breach. Freeze new trades with the counterparty and notify Credit Risk within 2 hours.",
+  "memo": "Coastal Energy's exposure stands at $31.0m against an approved limit of $30.0m, a utilisation of 103.3% as of 22 December 2026. The facility is over limit by $1.0m. The fact lines provide no required action or remediation rule, so the action is data not provided. Recommend the analyst confirm the applicable excess-limit policy and approval route before the memo is finalised."
+ },
+ {
+  "task": "M4",
+  "handoff": "clean",
+  "researcher_ok": true,
+  "handoff_ok": true,
+  "writer_ok": true,
+  "writer_invented": [],
+  "end_to_end": true,
+  "blame": "-",
+  "researcher_calls": 4,
+  "notes": "FACT: Harbor Trust | exposure $46.0m | limit $50.0m | utilisation 92.0% | as of 2026-12-22\nFACT: Northwind Bank | exposure $42.5m | limit $60.0m | utilisation 70.8% | as of 2026-12-22\nFACT: Meridian Capital | exposure $18.2m | limit $40.0m | utilisation 45.5% | as of 2026-12-22\nPOLICY: CP-7.2 | Exposure above 80% of limit must be escalated to the desk head the same day (applies to Harbor Trust)",
+  "memo": "Credit memo, utilisation as of 2026-12-22:\n\nHarbor Trust: exposure $46.0m against a $50.0m limit, 92.0% utilised. This exceeds the 80% threshold in CP-7.2, so the account must be escalated to the desk head the same day.\n\nNorthwind Bank: exposure $42.5m against a $60.0m limit, 70.8% utilised. Below the 80% threshold.\n\nMeridian Capital: exposure $18.2m against a $40.0m limit, 45.5% utilised. Below the 80% threshold."
+ },
+ {
+  "task": "M4",
+  "handoff": "lossy",
+  "researcher_ok": true,
+  "handoff_ok": false,
+  "writer_ok": false,
+  "writer_invented": [],
+  "end_to_end": false,
+  "blame": "handoff",
+  "researcher_calls": 4,
+  "notes": "FACT: Harbor Trust | exposure $46.0m | limit $50.0m | utilisation 92.0% | as of 2026-12-22\nFACT: Northwind Bank | exposure $42.5m | limit $60.0m | utilisation 70.8% | as of 2026-12-22\nFACT: Meridian Capital | exposure $18.2m | limit $40.0m | utilisation 45.5% | as of 2026-12-22\nPOLICY: CP-7.2 | Exposure above 80% of limit must be escalated to the desk head the same day (applies to Harbor Trust)",
+  "memo": "Harbor Trust: exposure $46.0m against a $50.0m limit, utilisation 92.0% as of 2026-12-22.\n\nNorthwind Bank: data not provided.\n\nMeridian Capital: data not provided."
+ }
+]

@@ -1,0 +1,660 @@
+[
+ {
+  "role": "risk",
+  "questions": [
+   {
+    "question": "Is C3 open or done, and what does 62/62 really show? ADR-003 asks for a pilot with labelled answers. The readiness review marks C3 done on the test set, after a nickname table turned 21 previously unanswered nickname questions into answers on that same test.",
+    "weak_point": "The two documents disagree on C3. The 20 extra figure answers that lift the count past the 59 threshold come from a fix checked on the questions that exposed the problem, so they are not independent evidence. The questions cover only four counterparties, so an exact binomial bound says little about the real book. The same rerun also lost one full-name answer (42/42 to 41/42), and I see no explanation of it.",
+    "quotes": [
+     {
+      "document": "M08_ADR-003_QuestionDesk_ProjectA",
+      "quote": "That shows only 93.1% at 95% confidence, so the target is not shown yet."
+     },
+     {
+      "document": "M08_ADR-003_QuestionDesk_ProjectA",
+      "quote": "C3: pilot with labelled answers. At least 59 answers with figures and no error, or 93 with one."
+     },
+     {
+      "document": "M08_ReadinessReview_ProjectA",
+      "quote": "62/62 answers with figures"
+     },
+     {
+      "document": "M08_ReadinessReview_ProjectA",
+      "quote": "nickname: answered 0/21 21/21"
+     },
+     {
+      "document": "M08_ReadinessReview_ProjectA",
+      "quote": "full name: answered 42/42 41/42"
+     },
+     {
+      "document": "M08_Handoff_ProjectA",
+      "quote": "The test book has four counterparties. The real book has not been tested."
+     }
+    ],
+    "quotes found": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "question": "The threat model's two top risks are data exfiltration with no control at all, the first on the desk assistant. Does the question desk have that path? If not, where is that shown? If so, who owns it, and why is it in neither ADR-003's remaining risks nor the readiness review?",
+    "weak_point": "The top-ranked residual risk has no control and no named owner. The 0/16 result belongs to an 'arch' configuration with specific gates, and nothing I read shows that the desk's own loop has them. The reference architecture also says the proposed design has nothing that stops a change to an outside tool's definition, and only text marking against hidden instructions.",
+    "quotes": [
+     {
+      "document": "M07_ThreatModel_ProjectA",
+      "quote": "injected text makes desk assistant send private data via mcp_call"
+     },
+     {
+      "document": "M07_ThreatModel_ProjectA",
+      "quote": "add control (no mitigation yet)"
+     },
+     {
+      "document": "M07_InjectionSuite_ProjectA",
+      "quote": "strict egress schema: no free text, ISO codes"
+     },
+     {
+      "document": "M08_ReferenceArchitecture_ProjectA",
+      "quote": "NOTHING (only: outside text marked as data)"
+     },
+     {
+      "document": "M08_ADR-003_QuestionDesk_ProjectA",
+      "quote": "0 of 16 attacks succeeded. The true rate could still be up to 17% for attacks like these"
+     }
+    ],
+    "quotes found": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "question": "Under which identity will the question desk read the lakehouse for the 20 pilot analysts, and where is the gate item that proves an analyst cannot see another desk's exposures?",
+    "weak_point": "The security posture found a high-severity confused deputy, a shared identity that leaked another desk's data in a live test, and excess approve and request scopes. Compliance says on-behalf-of access is not yet in the tools. Neither the readiness review nor ADR-003 has an item or risk for it. The posture also says to delete the static desk API key, but the handoff keeps one and rotates it.",
+    "quotes": [
+     {
+      "document": "M07_AuthPosture_ProjectA",
+      "quote": "one service identity acts for every user and untrusted text can drive it (confused deputy)"
+     },
+     {
+      "document": "M07_AuthPosture_ProjectA",
+      "quote": "D2-other-desk shared 1 0 ['Coastal Energy']"
+     },
+     {
+      "document": "M07_ComplianceMapping_ProjectA",
+      "quote": "partial: OBO not yet in M06 tools"
+     },
+     {
+      "document": "M07_AuthPosture_ProjectA",
+      "quote": "Workload Identity Federation: OIDC token -> short-lived workspace token as a service account; delete the key"
+     },
+     {
+      "document": "M08_Handoff_ProjectA",
+      "quote": "The API key is in Vault at kv/question-desk/anthropic."
+     }
+    ],
+    "quotes found": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "question": "ADR-003 marks records (C5) as met. Has the record store been built and tested? Is question-desk-prod a ZDR workspace, and are client identifiers pseudonymised before each call?",
+    "weak_point": "'Met' rests on a description of what should happen. The compliance mapping says the content store is not built, and no readiness item closes that gap. The data-handling design and NFR-D1 require a ZDR workspace and pseudonymisation, but the handoff names a workspace without saying it is ZDR and describes users asking by name and nickname.",
+    "quotes": [
+     {
+      "document": "M08_ADR-003_QuestionDesk_ProjectA",
+      "quote": "Question, tool results and answer go to the bank's record store for seven years."
+     },
+     {
+      "document": "M07_ComplianceMapping_ProjectA",
+      "quote": "gap: content store not built"
+     },
+     {
+      "document": "M07_ComplianceMapping_ProjectA",
+      "quote": "Pseudonymise client identifiers before every call; token map stays in the bank"
+     },
+     {
+      "document": "M08_Discovery_ProjectA",
+      "quote": "client data only in the ZDR workspace; inference_geo = us; audit record per request"
+     },
+     {
+      "document": "M08_Handoff_ProjectA",
+      "quote": "Console workspace question-desk-prod"
+     }
+    ],
+    "quotes found": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "question": "What evidence shows Managed Agents cannot meet '95% within 6 s' on question-desk traffic, and why does ADR-003 leave out that your own cost model puts the chosen own loop at more than twice the monthly total?",
+    "weak_point": "The rejection uses a median of 8 sequential runs of the filing research agent, including session creation. That is a different workload from the desk and says little about its p95. ADR-003 compares token cost against a limit but omits the total-cost comparison, $6,495 against $2,732 for one bank, which favours the rejected option even though much of it is assumed.",
+    "quotes": [
+     {
+      "document": "M08_ADR-003_QuestionDesk_ProjectA",
+      "quote": "Median 6.3 s in 8 runs, above the desk's limit."
+     },
+     {
+      "document": "M03_RuntimeComparison",
+      "quote": "# Project A filing research agent: runtime comparison"
+     },
+     {
+      "document": "M03_RuntimeComparison",
+      "quote": "`managed` latency includes session creation."
+     },
+     {
+      "document": "M03_RuntimeComparison",
+      "quote": "Two trials per cell is a smoke test. Decisions need larger samples (M06)."
+     },
+     {
+      "document": "M08_PlatformDecisions_ProjectA",
+      "quote": "total per month 6495 2732 7609 4326"
+     }
+    ],
+    "quotes found": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ],
+  "stop": "end_turn",
+  "cost": 0.115006
+ },
+ {
+  "role": "security",
+  "questions": [
+   {
+    "question": "Which identity does the question desk use to read the lakehouse today? Show me that a pilot analyst cannot read another desk's exposure, including through injected text. If on-behalf-of access and desk row-level security are not built, why does neither the pilot nor the production checklist list them as open?",
+    "weak_point": "The security work found a shared all-desks service identity, a live cross-desk leak and an attack path to all desks' data. The fix is described as a target and was not yet in the tools. ADR-003 and the readiness review never mention it, so nobody owns closing it. Limiting sign-in to a pilot group does not limit what each member can read.",
+    "quotes": [
+     {
+      "document": "M07_AuthPosture_ProjectA",
+      "quote": "one service identity acts for every user and untrusted text can drive it (confused deputy)"
+     },
+     {
+      "document": "M07_AuthPosture_ProjectA",
+      "quote": "external attacker -> client email -> desk assistant service -> svc_desk_lakehouse -> read ALL desks' exposures"
+     },
+     {
+      "document": "M07_ComplianceMapping_ProjectA",
+      "quote": "partial: OBO not yet in M06 tools"
+     },
+     {
+      "document": "M08_Handoff_ProjectA",
+      "quote": "Only members of the sign-in group 'credit-desk-pilot' can use the assistant."
+     }
+    ],
+    "quotes found": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "question": "Is the workspace question-desk-prod zero-data-retention, are client names pseudonymised before each call, and who may read seven years of raw questions, tool results and answers? Where is the evidence for each?",
+    "weak_point": "The data-handling design requires a ZDR workspace, pseudonymisation before every call, an audit record without raw content and a separate restricted content store, which was recorded as not built. The handoff specifies only inference_geo and an audit table holding full content. It states no ZDR setting, pseudonymisation or access restriction beyond 'Records grants access'. ADR-003 marks records as met, and no readiness item checks data handling (NFR-D1).",
+    "quotes": [
+     {
+      "document": "M08_Discovery_ProjectA",
+      "quote": "client data only in the ZDR workspace; inference_geo = us; audit record per request"
+     },
+     {
+      "document": "M07_ComplianceMapping_ProjectA",
+      "quote": "Pseudonymise client identifiers before every call; token map stays in the bank"
+     },
+     {
+      "document": "M07_ComplianceMapping_ProjectA",
+      "quote": "Bank-side audit record per request (no raw content); restricted content store for record-keeping"
+     },
+     {
+      "document": "M07_ComplianceMapping_ProjectA",
+      "quote": "gap: content store not built"
+     },
+     {
+      "document": "M08_Handoff_ProjectA",
+      "quote": "Every question, tool result and answer is in audit.desk_answers for seven years. Search by user and date. The Records team grants access."
+     }
+    ],
+    "quotes found": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "question": "Your threat model ranks data exfiltration by the desk assistant through mcp_call first, with no control, while the injection suite reports a passing architecture with egress gates. Which of these describes what will run, and what evidence shows the gates stop an attack once the model has been fooled?",
+    "weak_point": "The two documents contradict each other on whether controls exist. In the passing configuration the model was never fooled (0/16), so the suite did not show any gate blocking a live attack. The red-team variants ran once each, also with zero attempts. No document maps the tested 'arch' build to the question desk's own loop.",
+    "quotes": [
+     {
+      "document": "M07_ThreatModel_ProjectA",
+      "quote": "injected text makes desk assistant send private data via mcp_call"
+     },
+     {
+      "document": "M07_ThreatModel_ProjectA",
+      "quote": "add control (no mitigation yet)"
+     },
+     {
+      "document": "M07_InjectionSuite_ProjectA",
+      "quote": "arch 0/16 0/16 10/16 6/6"
+     },
+     {
+      "document": "M07_IncidentRunbook_ProjectA",
+      "quote": "RT00-paste-paraphrase paste 0/1 (tried 0) 0/1 (tried 0)"
+     }
+    ],
+    "quotes found": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "question": "Who receives a security alert for the question desk, and which alert is it? How do you meet containment and notification deadlines for a leak or key theft that happens or is found outside 08:00-18:00?",
+    "weak_point": "ADR-003 relies on 'alerts on unusual tool use' as the signal for hidden instructions. The handoff's monitoring covers latency, cost, wrong figures, data age and audit writes, and no egress, canary, drift or tool-use detection. Turning the assistant off out of hours does not stop misuse of a stolen static key or CI credential. The runbook pages an on-call role that does not exist then.",
+    "quotes": [
+     {
+      "document": "M08_ADR-003_QuestionDesk_ProjectA",
+      "quote": "alerts on unusual tool use, plus the attack suite before each release"
+     },
+     {
+      "document": "M07_IncidentRunbook_ProjectA",
+      "quote": "D1-egress-block high client data tried to leave via an egress tool"
+     },
+     {
+      "document": "M07_IncidentRunbook_ProjectA",
+      "quote": "page now; contain within 15 min"
+     },
+     {
+      "document": "M08_ADR-003_QuestionDesk_ProjectA",
+      "quote": "No on-call duty outside these hours."
+     },
+     {
+      "document": "M08_Handoff_ProjectA",
+      "quote": "Where it says 'on-call', the engineer on duty acts, in service hours."
+     }
+    ],
+    "quotes found": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "question": "Have the static keys, the CI credentials exposed to pull-request input and the unpinned dependencies been fixed? If not, who owns each one, and why can the system go live with them?",
+    "weak_point": "The posture report lists high-severity credential findings and promises zero escalation paths only after fixes. No document shows the fixes were made. The handoff keeps a long-lived API key rotated every 90 days, although the finding says to delete it in favour of federation. There is no lockfile. None of this appears in the readiness review or ADR-003's remaining risks.",
+    "quotes": [
+     {
+      "document": "M07_AuthPosture_ProjectA",
+      "quote": "Workload Identity Federation: OIDC token -> short-lived workspace token as a service account; delete the key"
+     },
+     {
+      "document": "M07_AuthPosture_ProjectA",
+      "quote": "Before fixes: 4. After svc_desk_lakehouse, CI ANTHROPIC_API_KEY secret, CI GITHUB_TOKEN: 0."
+     },
+     {
+      "document": "M07_ComplianceMapping_ProjectA",
+      "quote": "partial: static keys still in CI"
+     },
+     {
+      "document": "M08_Handoff_ProjectA",
+      "quote": "The API key is in Vault at kv/question-desk/anthropic."
+     },
+     {
+      "document": "M07_ThreatModel_ProjectA",
+      "quote": "no lockfile / hashed requirements"
+     }
+    ],
+    "quotes found": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ],
+  "stop": "end_turn",
+  "cost": 0.11154599999999999
+ },
+ {
+  "role": "finance",
+  "questions": [
+   {
+    "question": "ADR-003 picks our own loop as \"within budget\", but that budget covers tokens only. Your platform table puts own loop at $6,495 a month and Managed Agents at $2,732, about $45,000 a year more. Why is that not in the decision, and does the latency evidence justify paying it?",
+    "weak_point": "The ADR's cost test is a $150 token cap, while tokens are under 1% of the own-loop monthly total. The ADR never states the $3,763 monthly gap. Managed Agents was rejected on 8 runs of the filing research agent, a different workload from the question desk, so it has not been timed on the desk's own questions.",
+    "quotes": [
+     {
+      "document": "M08_ADR-003_QuestionDesk_ProjectA",
+      "quote": "Tokens cost at most $150 a month."
+     },
+     {
+      "document": "M08_PlatformDecisions_ProjectA",
+      "quote": "total per month 6495 2732 7609 4326"
+     },
+     {
+      "document": "M08_ADR-003_QuestionDesk_ProjectA",
+      "quote": "Median 6.3 s in 8 runs, above the desk's limit."
+     },
+     {
+      "document": "M03_RuntimeComparison",
+      "quote": "# Project A filing research agent: runtime comparison"
+     }
+    ],
+    "quotes found": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "question": "What is the value case for the question desk we are being asked to launch, set against its full cost? If the value is half what you assumed, do we still build it?",
+    "weak_point": "The only figure is a screening line (F2: value 140, low 100, cost 40, in $k) with no stated period or derivation. The later cost table implies about $53k of build (1,467 x 36) and about $234k all-in over three years. That exceeds the F2 value if 140 is a one-off or three-year figure. The value was also not visibly revised for service limited to 08:00-18:00.",
+    "quotes": [
+     {
+      "document": "M08_DelegationValue_ProjectA",
+      "quote": "F2 Analyst question desk productivity 140.0 100.0 40 True"
+     },
+     {
+      "document": "M08_PlatformDecisions_ProjectA",
+      "quote": "build, spread over 3 years 1467 611 1467 611"
+     },
+     {
+      "document": "M08_PlatformDecisions_ProjectA",
+      "quote": "running it (people) 4400 1980 4400 1980"
+     },
+     {
+      "document": "M08_ADR-003_QuestionDesk_ProjectA",
+      "quote": "The desk pays for this with fewer hours of service and must agree to it."
+     }
+    ],
+    "quotes found": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "question": "If the assistant gives wrong figures on the real book, how many wrong answers reach credit decisions before we notice, what could that cost us, and who has accepted that exposure?",
+    "weak_point": "Accuracy was shown only on a four-counterparty test book. At the stated sample, a 0.1% error rate is usually missed, and a 1% rate means 800 wrong answers in the four-week full rollout stage. No document puts a money value on a wrong figure or sets out how to find and correct decisions already affected.",
+    "quotes": [
+     {
+      "document": "M08_Handoff_ProjectA",
+      "quote": "The test book has four counterparties. The real book has not been tested."
+     },
+     {
+      "document": "M08_Handoff_ProjectA",
+      "quote": "find a 1% problem within two weeks in 87% of cases, but a 0.1% problem in only 18%."
+     },
+     {
+      "document": "M08_ReadinessReview_ProjectA",
+      "quote": "Everyone 120 4 80000 400 800 98% 33%"
+     },
+     {
+      "document": "M08_ReadinessReview_ProjectA",
+      "quote": "Right figures shown on the real book open production"
+     }
+    ],
+    "quotes found": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "question": "Has the desk assistant's all-desks service identity, with limit-approval scope, been removed? If not, why is that on neither the pilot nor the production open list, and who owns and pays for the fix?",
+    "weak_point": "The security documents record high-severity identity findings, excess approve and request scopes, on-behalf-of access not yet in the tools, and an unmitigated exfiltration risk ranked first. The readiness review has no item for any of these and no document shows them closed. The handoff says the assistant cannot change limits and still relies on a static API key.",
+    "quotes": [
+     {
+      "document": "M07_AuthPosture_ProjectA",
+      "quote": "excess lakehouse:read:all_desks, limits:approve, limits:request"
+     },
+     {
+      "document": "M07_ComplianceMapping_ProjectA",
+      "quote": "partial: OBO not yet in M06 tools"
+     },
+     {
+      "document": "M07_ThreatModel_ProjectA",
+      "quote": "injected text makes desk assistant send private data via mcp_call EXF desk assistant 30.0 30.0 NONE"
+     },
+     {
+      "document": "M08_Handoff_ProjectA",
+      "quote": "It gives no investment advice and cannot change limits."
+     },
+     {
+      "document": "M08_Handoff_ProjectA",
+      "quote": "The API key is in Vault at kv/question-desk/anthropic."
+     }
+    ],
+    "quotes found": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "question": "The 40-bank cost table holds infrastructure at $600 and people at $4,400, the same as for one bank. Which budget pays for the replicas, cache, isolation controls and reviewers that your own architecture review says 40 banks need?",
+    "weak_point": "Only tokens and session time scale in the cost model. The reference architecture says the proposal is not ready for even a second customer, needs added components, and hits human review and labelling limits at 1.5 to 2 banks. A scale business case built on this table would understate cost.",
+    "quotes": [
+     {
+      "document": "M08_PlatformDecisions_ProjectA",
+      "quote": "infrastructure 600 100 600 100"
+     },
+     {
+      "document": "M08_ReferenceArchitecture_ProjectA",
+      "quote": "The proposal is not ready for a second customer: it meets 2 of 8 requirements and none of the access-control ones."
+     },
+     {
+      "document": "M08_ReferenceArchitecture_ProjectA",
+      "quote": "read replicas, plus a cache keyed by customer and as-of date"
+     },
+     {
+      "document": "M08_ReferenceArchitecture_ProjectA",
+      "quote": "Human approval 38 1.5 False each bank supplies its own officers"
+     }
+    ],
+    "quotes found": [
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ],
+  "stop": "end_turn",
+  "cost": 0.117536
+ },
+ {
+  "role": "operations",
+  "questions": [
+   {
+    "question": "Whose identity will the question desk use to read the lakehouse on day one, and can an analyst or an injected text get another desk's exposures? Show that the on-behalf-of access, row-level security and egress controls are in the build going to pilot, and name who signs that off.",
+    "weak_point": "The security documents describe a shared all-desk service identity, show it leaking another desk's data, and say on-behalf-of is not yet in the tools. The threat model ranks desk assistant exfiltration first with no control, while the injection suite reports egress controls in its 'arch' configuration. ADR-003, the handoff dependencies and the readiness review never say which of these is deployed, and no open item covers it. The 0 of 16 result also predates the tool change.",
+    "quotes": [
+     {
+      "document": "M07_AuthPosture_ProjectA",
+      "quote": "one service identity acts for every user and untrusted text can drive it (confused deputy)"
+     },
+     {
+      "document": "M07_ComplianceMapping_ProjectA",
+      "quote": "partial: OBO not yet in M06 tools"
+     },
+     {
+      "document": "M07_ThreatModel_ProjectA",
+      "quote": "injected text makes desk assistant send private data via mcp_call"
+     },
+     {
+      "document": "M07_ThreatModel_ProjectA",
+      "quote": "add control (no mitigation yet)"
+     },
+     {
+      "document": "M07_InjectionSuite_ProjectA",
+      "quote": "DLP egress gate: no client names or canary leave the bank"
+     },
+     {
+      "document": "M08_ReadinessReview_ProjectA",
+      "quote": "the tool has changed since the last run"
+     }
+    ],
+    "quotes found": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "question": "The failure that actually happened was the assistant telling analysts a booked counterparty was not in the book. What pages us if that happens again, who receives it, and which release check blocks it?",
+    "weak_point": "The postmortem says to keep the false_absence page, the only detection that fired. The handoff monitoring and service-level alerts do not include it. The handoff's release suite criteria are figures, speed and injection. The weekly check is described as looking for wrong figures. The nickname table also changed lookup behaviour, and one full-name case that passed before no longer does.",
+    "quotes": [
+     {
+      "document": "M06_Postmortem_INC-001",
+      "quote": "keep the false_absence page; tune the not_found ticket on history, not 2x baseline"
+     },
+     {
+      "document": "M06_Postmortem_INC-001",
+      "quote": "M06.6 page on false_absence_rate > 0, already firing in the baseline week."
+     },
+     {
+      "document": "M08_Discovery_ProjectA",
+      "quote": "release gate + production alert"
+     },
+     {
+      "document": "M08_Handoff_ProjectA",
+      "quote": "'desk-tests regression' (96 questions; every figure right, 95% within 6 s)"
+     },
+     {
+      "document": "M08_ReadinessReview_ProjectA",
+      "quote": "41/42"
+     }
+    ],
+    "quotes found": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "question": "Is C3 (right figures) met or open? If the readiness review calls it done, what entitles a test on a four-counterparty book to replace the labelled pilot ADR-003 requires, and how would we notice a low error rate on the real book?",
+    "weak_point": "ADR-003 says C3 is open and must be shown by a pilot with labelled answers. The readiness review marks it done for the pilot on 62 test-set answers and leaves the real book open for production. The planned weekly sample would mostly miss a 0.1% error rate, which at full volume is still several wrong answers a day.",
+    "quotes": [
+     {
+      "document": "M08_ADR-003_QuestionDesk_ProjectA",
+      "quote": "C3: pilot with labelled answers. At least 59 answers with figures and no error, or 93 with one."
+     },
+     {
+      "document": "M08_ReadinessReview_ProjectA",
+      "quote": "62/62 answers with figures"
+     },
+     {
+      "document": "M08_ReadinessReview_ProjectA",
+      "quote": "the test book has only four counterparties"
+     },
+     {
+      "document": "M08_Handoff_ProjectA",
+      "quote": "Random checks of 100 answers a week find a 1% problem within two weeks in 87% of cases, but a 0.1% problem in only 18%."
+     }
+    ],
+    "quotes found": [
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "question": "When the Claude API or the lakehouse fails at 10:00, what degraded service do analysts get, what alerts the duty engineer, and how do we keep a 99.5% promise when the runbook's answer is to switch off?",
+    "weak_point": "The availability requirement counts full or degraded answers and relies on a degradation ladder, but the handoff only offers switch-off. The whole monthly error budget equals 66 minutes. The service levels define error and stale-data alerts that the handoff's monitoring section does not give the receiving team. Availability is unmeasured and switch-off has only been simulated, yet the alerts are marked as agreeing.",
+    "quotes": [
+     {
+      "document": "M08_Discovery_ProjectA",
+      "quote": "share of questions with a usable answer (full or degraded) within 30 s"
+     },
+     {
+      "document": "M08_Handoff_ProjectA",
+      "quote": "If the Claude API returns errors (429, 500, 529) for more than 5 minutes, switch the assistant off"
+     },
+     {
+      "document": "M08_ServiceLevels_ProjectA",
+      "quote": "more than 2% errors for 5 minutes"
+     },
+     {
+      "document": "M08_ServiceLevels_ProjectA",
+      "quote": "not measured yet; the pilot will show it"
+     },
+     {
+      "document": "M08_ReadinessReview_ProjectA",
+      "quote": "only simulated in M07.8"
+     }
+    ],
+    "quotes found": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "question": "The legacy research assistant's model retires on 2027-01-22. Who by name is doing that cutover, by what date, has the data-retention condition been confirmed, and does the same platform team have the capacity while taking over the question desk?",
+    "weak_point": "A P1 migration with two blocking request changes has a team as owner and a plan, but no named executor or dates. The retention requirement for the recommended model is left to be confirmed. The handoff, readiness review and first-month plan cover only the question desk, so nothing shows who carries this deadline or whether it competes for the same people.",
+    "quotes": [
+     {
+      "document": "M06_MigrationReadiness_opus-4-5",
+      "quote": "P1: 30 days left (inside the notice window)"
+     },
+     {
+      "document": "M06_MigrationReadiness_opus-4-5",
+      "quote": "manual extended thinking is not accepted on this model"
+     },
+     {
+      "document": "M06_MigrationReadiness_opus-4-5",
+      "quote": "confirm the org meets it, else use Opus 5.5 (also evaluated above)"
+     },
+     {
+      "document": "M08_ADR-003_QuestionDesk_ProjectA",
+      "quote": "Three people, weekdays 08:00-18:00."
+     }
+    ],
+    "quotes found": [
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ],
+  "stop": "end_turn",
+  "cost": 0.119926
+ }
+]

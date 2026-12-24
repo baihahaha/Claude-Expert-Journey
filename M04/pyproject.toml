@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "integrationkit"
+version = "0.1.0"
+description = "ClaudeExpert M04 toolkit: tool interfaces, MCP, Skills and knowledge integration for Project A"
+requires-python = ">=3.11"
+dependencies = ["anthropic>=2.24", "claudekit", "agentkit", "mcp>=2.4", "numpy", "model2vec>=0.13"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools]
+# The M04 folder itself is the package (same layout as claudekit in M01 and agentkit in M03).
+packages = ["integrationkit"]
+package-dir = { "integrationkit" = "." }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -p no:cacheprovider"

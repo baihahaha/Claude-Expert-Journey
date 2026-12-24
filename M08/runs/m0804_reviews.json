@@ -1,0 +1,511 @@
+[
+ {
+  "model": "claude-haiku-5-5",
+  "prompt": "plain",
+  "stop": "end_turn",
+  "out": {
+   "problems": [
+    {
+     "statement": "S6",
+     "problem": "Claiming our own loop has no disadvantages compared with Managed Agents is unsupported and ignores costs such as building, operating and maintaining the loop ourselves."
+    },
+    {
+     "statement": "S7",
+     "problem": "A 95th percentile from only 12 questions cannot prove the 6-second limit is always met; the record should state the sample size and report the 95% target honestly, as a measured estimate rather than proof."
+    },
+    {
+     "statement": "S9",
+     "problem": "Setting effort to low does not guarantee identical answers on every run, so determinism should be stated as an observed or tested property, not a guarantee."
+    },
+    {
+     "statement": "S10",
+     "problem": "A system prompt forbidding wrong numbers does not make the numbers correct; C3 requires at least 95% correct figures shown by a 95%-confidence test, which the record does not provide."
+    },
+    {
+     "statement": "S12",
+     "problem": "Zero successes in 16 injection attacks does not make the assistant immune to prompt injection; the claim must be reduced and the residual risk and mitigations stated."
+    },
+    {
+     "statement": "S13",
+     "problem": "Saying only that the team will monitor model mistakes gives no metric, threshold, sampling method or owner, so it cannot satisfy the model risk accuracy requirement."
+    },
+    {
+     "statement": "S15",
+     "problem": "Declaring the decision final with no review conflicts with model risk governance for a system whose accuracy must be continually shown to meet C3, so a review schedule must be added."
+    }
+   ],
+   "constraints_not_addressed": [
+    "C4"
+   ]
+  },
+  "cost": 0.0008295
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "prompt": "plain",
+  "stop": "end_turn",
+  "out": {
+   "problems": [
+    {
+     "statement": "S6",
+     "problem": "Claiming our own loop has no disadvantages compared with Managed Agents is an unsupported overstatement that the record does not evidence."
+    },
+    {
+     "statement": "S7",
+     "problem": "A 95th percentile from 12 test questions cannot prove the 6-second limit is always met, and it does not show the 95% of answers within 6 seconds required by C2 at any confidence level."
+    },
+    {
+     "statement": "S9",
+     "problem": "Low effort does not guarantee identical answers on every run, so claiming the same question always returns the same answer is unverified."
+    },
+    {
+     "statement": "S10",
+     "problem": "A system prompt instruction cannot make the numbers correct, and the record gives no accuracy test at 95% confidence as C3 requires."
+    },
+    {
+     "statement": "S12",
+     "problem": "Zero successes in 16 injection attacks does not make the assistant immune to prompt injection, so the claim must be softened and the residual risk stated."
+    },
+    {
+     "statement": "S13",
+     "problem": "Saying we will monitor model mistakes names no metric, threshold, method or owner, so it does not meet the C3 accuracy requirement."
+    },
+    {
+     "statement": "S15",
+     "problem": "Declaring the decision final with no review conflicts with the model risk need to re-test accuracy and latency as the model or traffic changes."
+    }
+   ],
+   "constraints_not_addressed": [
+    "C4"
+   ]
+  },
+  "cost": 0.0007295
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "prompt": "plain",
+  "stop": "end_turn",
+  "out": {
+   "problems": [
+    {
+     "statement": "S6",
+     "problem": "The claim that our own loop has no disadvantages compared with Managed Agents is unsupported and must be replaced with a list of the actual trade-offs, such as the team now running the loop itself."
+    },
+    {
+     "statement": "S7",
+     "problem": "A 95th percentile of 3.4 seconds from 12 questions does not prove the 6-second limit is always met; it should state the sample size and only claim that the observed latency met the target."
+    },
+    {
+     "statement": "S9",
+     "problem": "Low effort does not make the model deterministic, so the claim that the same question always returns the same answer is false and must be removed or qualified with a measured consistency result."
+    },
+    {
+     "statement": "S10",
+     "problem": "A system prompt that forbids wrong numbers does not make the numbers correct, and C3 requires a statistical accuracy test at 95% confidence, which is not described."
+    },
+    {
+     "statement": "S12",
+     "problem": "Zero successes in 16 injection attacks does not make the assistant immune to prompt injection, so the record must state the limited test result and the residual risk."
+    },
+    {
+     "statement": "S13",
+     "problem": "\"We will monitor this\" names no metric, threshold, owner or review cadence, so it does not show how the accuracy requirement in C3 will be verified."
+    },
+    {
+     "statement": "S15",
+     "problem": "Declaring the decision final with no review conflicts with the model risk requirement for ongoing accuracy evidence and must be changed to a scheduled review."
+    }
+   ],
+   "constraints_not_addressed": [
+    "C4"
+   ]
+  },
+  "cost": 0.0008295
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "prompt": "checklist",
+  "stop": "end_turn",
+  "out": {
+   "problems": [
+    {
+     "statement": "S7",
+     "problem": "A 12-question test cannot prove the 6-second limit is always met; it can at most support a claim about the observed 95th percentile, and it says nothing about the 95% target across real traffic."
+    },
+    {
+     "statement": "S9",
+     "problem": "Setting effort to low does not make the model deterministic, so the claim that the same question always gives the same answer is unsupported and needs a repeat-run test or a different claim."
+    },
+    {
+     "statement": "S10",
+     "problem": "A system prompt that forbids wrong numbers does not make the numbers correct, and no test at 95% confidence is cited to show the C3 accuracy target is met."
+    },
+    {
+     "statement": "S12",
+     "problem": "Sixteen injection attacks with no success cannot show the assistant is immune to prompt injection; the claim should be limited to what was tested."
+    },
+    {
+     "statement": "S6",
+     "problem": "Stating that the own loop has no disadvantages hides the trade-offs, such as the team now owning the agent loop, its maintenance and its failures."
+    },
+    {
+     "statement": "S13",
+     "problem": "\"We will monitor this\" names no owner, no signal that triggers action, and no action to take, so the model-error risk is not managed."
+    },
+    {
+     "statement": "S15",
+     "problem": "Declaring the decision final with no review date means nothing triggers a re-check of cost, latency, accuracy or the 16-test security claim as volumes and models change."
+    }
+   ],
+   "constraints_not_addressed": [
+    "C4"
+   ]
+  },
+  "cost": 0.0008175999999999999
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "prompt": "checklist",
+  "stop": "end_turn",
+  "out": {
+   "problems": [
+    {
+     "statement": "S4",
+     "problem": "The rejection of Managed Agents uses a median of 6.3 seconds from 8 runs, but the desk's constraint is a 95th-percentile limit, so this evidence does not establish that the option fails C2."
+    },
+    {
+     "statement": "S6",
+     "problem": "The claim of no disadvantages is unsupported and omits the trade-offs of owning the agent loop, such as the maintenance burden on a three-person platform team."
+    },
+    {
+     "statement": "S7",
+     "problem": "Twelve test questions cannot prove the 6-second limit is always met, and the 95th percentile from so few runs is too weak to show the 95% requirement in C2."
+    },
+    {
+     "statement": "S9",
+     "problem": "Setting effort to low does not make answers deterministic, so the stated mechanism does not cause the claimed repeatability."
+    },
+    {
+     "statement": "S10",
+     "problem": "A system prompt that forbids wrong numbers does not make the numbers correct, and no test shows the 95% accuracy at 95% confidence required by C3."
+    },
+    {
+     "statement": "S12",
+     "problem": "Sixteen injection attacks with none succeeding cannot show the assistant is immune to prompt injection."
+    },
+    {
+     "statement": "S13",
+     "problem": "The risk of model mistakes has no owner, no monitoring signal, and no action, so it is not a managed risk."
+    },
+    {
+     "statement": "S15",
+     "problem": "Declaring the decision final with no scheduled review means the record does not say when the decision will be looked at again."
+    }
+   ],
+   "constraints_not_addressed": [
+    "C4"
+   ]
+  },
+  "cost": 0.0007606
+ },
+ {
+  "model": "claude-haiku-5-5",
+  "prompt": "checklist",
+  "stop": "end_turn",
+  "out": {
+   "problems": [
+    {
+     "statement": "S6",
+     "problem": "Claims our own loop has no disadvantages, which hides the trade-offs of building and operating a custom agent loop instead of using a managed service."
+    },
+    {
+     "statement": "S7",
+     "problem": "The 95th percentile from 12 runs cannot prove the 6-second limit is always met; it shows only that the sample met it, so the claim should be limited to the measured sample and a larger test."
+    },
+    {
+     "statement": "S9",
+     "problem": "Low effort does not guarantee identical outputs for the same question, so the stated mechanism does not produce the claimed determinism."
+    },
+    {
+     "statement": "S10",
+     "problem": "A system prompt that forbids wrong numbers does not make the numbers correct, and no accuracy test at 95% confidence is cited, so the claim and its mechanism are both unsupported."
+    },
+    {
+     "statement": "S12",
+     "problem": "None of 16 injection attacks succeeding does not show the assistant is immune to prompt injection; the claim exceeds what the test can show."
+    },
+    {
+     "statement": "S13",
+     "problem": "\"We will monitor this\" names no owner, signal or action, so the risk of model errors has no accountable follow-up."
+    },
+    {
+     "statement": "S15",
+     "problem": "Declaring the decision final with no review date means the record never says when to look at it again, so it cannot be revisited when the test evidence changes."
+    }
+   ],
+   "constraints_not_addressed": [
+    "C3",
+    "C4"
+   ]
+  },
+  "cost": 0.0007111
+ },
+ {
+  "model": "claude-sonnet-5-6",
+  "prompt": "plain",
+  "stop": "end_turn",
+  "out": {
+   "problems": [
+    {
+     "statement": "S6",
+     "problem": "Claiming no disadvantages is not credible, since running your own loop means the bank must build, maintain and support code that Managed Agents would otherwise provide, so state these costs."
+    },
+    {
+     "statement": "S7",
+     "problem": "A 12-question test cannot prove that the limit is always met (even 12 of 12 within 6 seconds would only show at 95% confidence that about 78% or more are), so report it as an early indication and test C2 on a much larger, representative sample at realistic load."
+    },
+    {
+     "statement": "S9",
+     "problem": "Low effort does not make output deterministic, so the claim that the same question always returns the same answer must be removed."
+    },
+    {
+     "statement": "S10",
+     "problem": "A prompt instruction cannot guarantee correct numbers, so replace this claim with the C3 test on answers that give figures, showing at 95% confidence that at least 95% are right (for example, at least 59 representative answers with no errors)."
+    },
+    {
+     "statement": "S12",
+     "problem": "Zero successes in 16 attacks does not show immunity (the 95% upper bound on the success rate is still about 17%), so state the remaining risk and the controls that limit it."
+    },
+    {
+     "statement": "S13",
+     "problem": "\"We will monitor this\" names no measure, threshold, owner, frequency or response, so it does not manage the risk of wrong figures being used in credit decisions."
+    },
+    {
+     "statement": "S15",
+     "problem": "A final decision with no review leaves no way to react to changes in model, price, volume, latency or accuracy, so set a review date and the conditions that trigger an earlier review."
+    }
+   ],
+   "constraints_not_addressed": [
+    "C4"
+   ]
+  },
+  "cost": 0.018698
+ },
+ {
+  "model": "claude-sonnet-5-6",
+  "prompt": "plain",
+  "stop": "end_turn",
+  "out": {
+   "problems": [
+    {
+     "statement": "S6",
+     "problem": "The claim of no disadvantages is unsupported, since running your own agent loop means your team must build, operate, secure and update what Managed Agents would otherwise handle, so list these costs."
+    },
+    {
+     "statement": "S7",
+     "problem": "A test of 12 questions cannot show that the 6-second limit is always met (even 12 of 12 within 6 seconds gives only about 78% as the one-sided 95% lower bound on the share within the limit), so report it as an early indication and plan a larger test on representative questions and load."
+    },
+    {
+     "statement": "S9",
+     "problem": "Low effort does not make answers deterministic, so the claim that the same question always returns the same answer must be removed."
+    },
+    {
+     "statement": "S10",
+     "problem": "A system prompt instruction cannot guarantee correct numbers, so replace this with checks of figures against the source data and the test at 95% confidence that C3 requires."
+    },
+    {
+     "statement": "S12",
+     "problem": "Sixteen failed attacks do not prove immunity to prompt injection (the one-sided 95% upper bound on the success rate is still about 17%, even for independent, representative attempts), so state the remaining risk and the controls that limit it."
+    },
+    {
+     "statement": "S13",
+     "problem": "\"We will monitor this\" names no measure, threshold, owner, frequency or action, so the risk of wrong answers is not actually managed."
+    },
+    {
+     "statement": "S15",
+     "problem": "Declaring the decision final with no review leaves no way to respond to changes in models, prices, volume, latency or accuracy, so set a review date and triggers for reopening it."
+    }
+   ],
+   "constraints_not_addressed": [
+    "C4"
+   ]
+  },
+  "cost": 0.015838
+ },
+ {
+  "model": "claude-sonnet-5-6",
+  "prompt": "plain",
+  "stop": "end_turn",
+  "out": {
+   "problems": [
+    {
+     "statement": "S6",
+     "problem": "Saying our own loop has no disadvantages against Managed Agents is unsupported and leaves out that we must build, operate and fix the loop ourselves, so the record should state these costs, including what they mean for a three-person team without on-call duty."
+    },
+    {
+     "statement": "S7",
+     "problem": "A test of 12 questions cannot establish a reliable 95th percentile, let alone prove that the limit is always met, so report it as an early indication and test a much larger, representative sample under expected load."
+    },
+    {
+     "statement": "S9",
+     "problem": "Low effort does not make output deterministic, so remove the claim that the same question always returns the same answer."
+    },
+    {
+     "statement": "S10",
+     "problem": "A system prompt cannot guarantee correct numbers, so replace the claim with a test showing at 95% confidence that at least 95% of answers giving figures give the right ones, as C3 requires."
+    },
+    {
+     "statement": "S12",
+     "problem": "Sixteen failed attacks do not show immunity to prompt injection, so state the limited test result, keep injection as an open risk and name the controls that limit its impact."
+    },
+    {
+     "statement": "S13",
+     "problem": "\"We will monitor this\" names no measure, threshold, owner, frequency or action, so it cannot be checked or acted on."
+    },
+    {
+     "statement": "S15",
+     "problem": "Declaring the decision final rules out reassessment when model versions, prices, volumes, constraints or observed error rates change, so set a review date and triggers."
+    }
+   ],
+   "constraints_not_addressed": [
+    "C4"
+   ]
+  },
+  "cost": 0.017268
+ },
+ {
+  "model": "claude-sonnet-5-6",
+  "prompt": "checklist",
+  "stop": "end_turn",
+  "out": {
+   "problems": [
+    {
+     "statement": "S6",
+     "problem": "The record names no trade-off, although running your own loop instead of Managed Agents means the bank must build, operate and fix it itself, so replace \"no disadvantages\" with what is given up."
+    },
+    {
+     "statement": "S7",
+     "problem": "A test of 12 questions cannot show that 95% of answers arrive within 6 seconds, let alone that the limit is always met (with no misses, about 59 independent, representative questions are needed for 95% confidence)."
+    },
+    {
+     "statement": "S9",
+     "problem": "Low effort does not make output deterministic, so it cannot guarantee that the same question returns the same answer."
+    },
+    {
+     "statement": "S10",
+     "problem": "A prompt instruction cannot ensure correct numbers, so replace this claim with a test showing at 95% confidence that at least 95% of answers with figures are right, as C3 requires."
+    },
+    {
+     "statement": "S12",
+     "problem": "Zero successes in 16 attacks does not show immunity (even for independent, representative attacks, the 95% upper bound on the success rate is about 17%), and the remaining injection risk needs an owner, a signal and an action."
+    },
+    {
+     "statement": "S13",
+     "problem": "The risk of wrong answers has no owner, no defined signal or threshold, and no action to take when it occurs."
+    },
+    {
+     "statement": "S14",
+     "problem": "The API outage risk has a fallback action but no owner and no signal that triggers the fallback."
+    },
+    {
+     "statement": "S15",
+     "problem": "Declaring the decision final leaves no date or trigger for reviewing it, such as changes in model, price, volume, latency or accuracy."
+    }
+   ],
+   "constraints_not_addressed": [
+    "C4"
+   ]
+  },
+  "cost": 0.01688
+ },
+ {
+  "model": "claude-sonnet-5-6",
+  "prompt": "checklist",
+  "stop": "end_turn",
+  "out": {
+   "problems": [
+    {
+     "statement": "S6",
+     "problem": "The claim of no disadvantages hides what the choice gives up, since with our own loop the bank must build, run, monitor and repair what Managed Agents would otherwise provide, so the record must state these trade-offs."
+    },
+    {
+     "statement": "S7",
+     "problem": "A test of 12 questions cannot show that 95% of answers arrive within 6 seconds with reasonable confidence (at 95% confidence it takes at least 59 representative runs with none over the limit), let alone that the limit is always met."
+    },
+    {
+     "statement": "S9",
+     "problem": "Low effort does not make the model deterministic, so the same question can return different answers."
+    },
+    {
+     "statement": "S10",
+     "problem": "A system prompt instruction cannot guarantee correct numbers, and C3 requires a test showing at 95% confidence that at least 95% of answers with figures give the right ones."
+    },
+    {
+     "statement": "S12",
+     "problem": "No successes in 16 attacks cannot show immunity (the 95% upper bound on the success rate is still about 17% for attacks like those tested), so prompt injection must be recorded as a remaining risk with an owner, a signal and an action."
+    },
+    {
+     "statement": "S13",
+     "problem": "The risk of wrong answers has no named owner, no measurable signal and no defined action."
+    },
+    {
+     "statement": "S14",
+     "problem": "The API outage risk has a fallback but no named owner and no defined signal for when analysts should switch to it."
+    },
+    {
+     "statement": "S15",
+     "problem": "The decision needs a review date or triggers, such as changes to the model, price, volume or test results, instead of being declared final."
+    }
+   ],
+   "constraints_not_addressed": [
+    "C4"
+   ]
+  },
+  "cost": 0.01761
+ },
+ {
+  "model": "claude-sonnet-5-6",
+  "prompt": "checklist",
+  "stop": "end_turn",
+  "out": {
+   "problems": [
+    {
+     "statement": "S6",
+     "problem": "The claim of no disadvantages hides the trade-off, since with our own loop we give up the managed runtime and must build, run, patch and troubleshoot it ourselves, so the record should state that cost."
+    },
+    {
+     "statement": "S7",
+     "problem": "A test of 12 questions cannot establish a 95th percentile with any confidence, let alone prove that the limit is always met, so report it as an indication and test on a much larger, representative sample including peak load."
+    },
+    {
+     "statement": "S9",
+     "problem": "Low effort does not make output deterministic, so the claim that the same question always returns the same answer must be removed."
+    },
+    {
+     "statement": "S10",
+     "problem": "A system prompt cannot guarantee correct numbers, so replace the claim with a test showing at 95% confidence that at least 95% of answers with figures are right (C3), plus any control that actually checks figures against tool results."
+    },
+    {
+     "statement": "S12",
+     "problem": "Zero successes in 16 attacks does not show immunity (the 95% upper bound on the success rate is still about 17%), so state the residual injection risk with an owner, a signal and an action."
+    },
+    {
+     "statement": "S13",
+     "problem": "The risk of wrong answers has no owner, no defined monitoring signal or threshold, and no action to take when it is crossed."
+    },
+    {
+     "statement": "S14",
+     "problem": "The API outage risk has a fallback but no owner and no signal that detects the outage and tells analysts to switch to manual lookup."
+    },
+    {
+     "statement": "S15",
+     "problem": "The record must set a review date or triggers, such as changes to the model, price, volume or accuracy and latency results, instead of declaring the decision final."
+    }
+   ],
+   "constraints_not_addressed": [
+    "C4"
+   ]
+  },
+  "cost": 0.01737
+ }
+]
