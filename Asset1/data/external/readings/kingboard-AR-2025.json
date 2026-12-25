@@ -1,0 +1,644 @@
+{
+ "figures": {
+  "currency": "HKD",
+  "unit": "thousand",
+  "figures": [
+   {
+    "term": "revenue",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Revenue",
+      "printed": "45,375,014",
+      "page": 76
+     }
+    ]
+   },
+   {
+    "term": "revenue",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Revenue",
+      "printed": "43,093,252",
+      "page": 76
+     }
+    ]
+   },
+   {
+    "term": "cost_of_sales",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Cost of sales and services rendered",
+      "printed": "(37,449,361)",
+      "page": 76
+     }
+    ]
+   },
+   {
+    "term": "cost_of_sales",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Cost of sales and services rendered",
+      "printed": "(34,600,667)",
+      "page": 76
+     }
+    ]
+   },
+   {
+    "term": "gross_profit",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Gross profit",
+      "printed": "7,925,653",
+      "page": 76
+     }
+    ]
+   },
+   {
+    "term": "gross_profit",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Gross profit",
+      "printed": "8,492,585",
+      "page": 76
+     }
+    ]
+   },
+   {
+    "term": "finance_costs",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Finance costs",
+      "printed": "(802,932)",
+      "page": 76
+     }
+    ]
+   },
+   {
+    "term": "finance_costs",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Finance costs",
+      "printed": "(1,116,358)",
+      "page": 76
+     }
+    ]
+   },
+   {
+    "term": "profit_before_tax",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Profit before taxation",
+      "printed": "5,704,103",
+      "page": 76
+     }
+    ]
+   },
+   {
+    "term": "profit_before_tax",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Profit before taxation",
+      "printed": "2,721,986",
+      "page": 76
+     }
+    ]
+   },
+   {
+    "term": "income_tax",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Income tax expense",
+      "printed": "(597,985)",
+      "page": 76
+     }
+    ]
+   },
+   {
+    "term": "income_tax",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Income tax expense",
+      "printed": "(618,655)",
+      "page": 76
+     }
+    ]
+   },
+   {
+    "term": "net_profit",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Profit for the year",
+      "printed": "5,106,118",
+      "page": 76
+     }
+    ]
+   },
+   {
+    "term": "net_profit",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Profit for the year",
+      "printed": "2,103,331",
+      "page": 76
+     }
+    ]
+   },
+   {
+    "term": "cash",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Cash and cash equivalents",
+      "printed": "3,474,539",
+      "page": 78
+     }
+    ]
+   },
+   {
+    "term": "cash",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Cash and cash equivalents",
+      "printed": "3,894,324",
+      "page": 78
+     }
+    ]
+   },
+   {
+    "term": "inventories",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Inventories",
+      "printed": "4,613,125",
+      "page": 78
+     }
+    ]
+   },
+   {
+    "term": "inventories",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Inventories",
+      "printed": "4,232,930",
+      "page": 78
+     }
+    ]
+   },
+   {
+    "term": "current_assets",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "(unlabelled subtotal of current assets)",
+      "printed": "42,466,919",
+      "page": 78
+     }
+    ]
+   },
+   {
+    "term": "current_assets",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "(unlabelled subtotal of current assets)",
+      "printed": "39,500,965",
+      "page": 78
+     }
+    ]
+   },
+   {
+    "term": "non_current_assets",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "(unlabelled subtotal of non-current assets)",
+      "printed": "61,409,163",
+      "page": 78
+     }
+    ]
+   },
+   {
+    "term": "non_current_assets",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "(unlabelled subtotal of non-current assets)",
+      "printed": "58,283,689",
+      "page": 78
+     }
+    ]
+   },
+   {
+    "term": "short_term_debt",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Bank borrowings – amount due within one year",
+      "printed": "12,103,219",
+      "page": 79
+     }
+    ]
+   },
+   {
+    "term": "short_term_debt",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Bank borrowings – amount due within one year",
+      "printed": "8,959,874",
+      "page": 79
+     }
+    ]
+   },
+   {
+    "term": "current_liabilities",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "(unlabelled subtotal of current liabilities)",
+      "printed": "22,925,566",
+      "page": 79
+     }
+    ]
+   },
+   {
+    "term": "current_liabilities",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "(unlabelled subtotal of current liabilities)",
+      "printed": "19,511,178",
+      "page": 79
+     }
+    ]
+   },
+   {
+    "term": "long_term_debt",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Bank borrowings – amount due after one year",
+      "printed": "10,677,835",
+      "page": 79
+     }
+    ]
+   },
+   {
+    "term": "long_term_debt",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Bank borrowings – amount due after one year",
+      "printed": "12,736,225",
+      "page": 79
+     }
+    ]
+   },
+   {
+    "term": "non_current_liabilities",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "(unlabelled subtotal of non-current liabilities)",
+      "printed": "11,111,800",
+      "page": 79
+     }
+    ]
+   },
+   {
+    "term": "non_current_liabilities",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "(unlabelled subtotal of non-current liabilities)",
+      "printed": "13,534,229",
+      "page": 79
+     }
+    ]
+   },
+   {
+    "term": "equity",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Total equity",
+      "printed": "69,838,716",
+      "page": 79
+     }
+    ]
+   },
+   {
+    "term": "equity",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Total equity",
+      "printed": "64,739,247",
+      "page": 79
+     }
+    ]
+   },
+   {
+    "term": "operating_cash_flow",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "NET CASH FROM OPERATING ACTIVITIES",
+      "printed": "4,738,794",
+      "page": 84
+     }
+    ]
+   },
+   {
+    "term": "operating_cash_flow",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "NET CASH FROM OPERATING ACTIVITIES",
+      "printed": "5,761,720",
+      "page": 84
+     }
+    ]
+   },
+   {
+    "term": "capital_expenditure",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Purchase of property, plant and equipment",
+      "printed": "(2,806,064)",
+      "page": 84
+     },
+     {
+      "label": "Deposits paid for acquisition of property, plant and equipment",
+      "printed": "(927,958)",
+      "page": 84
+     }
+    ]
+   },
+   {
+    "term": "capital_expenditure",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Purchase of property, plant and equipment",
+      "printed": "(3,158,428)",
+      "page": 84
+     },
+     {
+      "label": "Deposits paid for acquisition of property, plant and equipment",
+      "printed": "(915,056)",
+      "page": 84
+     }
+    ]
+   },
+   {
+    "term": "dividends_paid",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Dividends paid on ordinary shares",
+      "printed": "(1,513,994)",
+      "page": 85
+     }
+    ]
+   },
+   {
+    "term": "dividends_paid",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Dividends paid on ordinary shares",
+      "printed": "(1,081,357)",
+      "page": 85
+     }
+    ]
+   },
+   {
+    "term": "net_change_in_cash",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "NET (DECREASE) INCREASE IN CASH AND CASH EQUIVALENTS",
+      "printed": "(981,681)",
+      "page": 85
+     }
+    ]
+   },
+   {
+    "term": "net_change_in_cash",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "NET (DECREASE) INCREASE IN CASH AND CASH EQUIVALENTS",
+      "printed": "688,037",
+      "page": 85
+     }
+    ]
+   }
+  ]
+ },
+ "facts": {
+  "unit": "thousand",
+  "shareholder": [
+   {
+    "holder": "Hallgain Management Limited",
+    "position": "long",
+    "share_percent": 43.57,
+    "controlled_by": null,
+    "page": 37
+   },
+   {
+    "holder": "FMR LLC",
+    "position": "long",
+    "share_percent": 8.98,
+    "controlled_by": null,
+    "page": 37
+   },
+   {
+    "holder": "Fidelity Puritan Trust",
+    "position": "long",
+    "share_percent": 5.99,
+    "controlled_by": null,
+    "page": 37
+   }
+  ],
+  "management_change": [
+   {
+    "person": "Chen Maosheng",
+    "position": "Executive Director",
+    "change": "left",
+    "change_date": "2025-10-17",
+    "page": 3
+   },
+   {
+    "person": "Cheung Ming Man",
+    "position": "Independent Non-Executive Director",
+    "change": "left",
+    "change_date": "2026-02-28",
+    "page": 3
+   },
+   {
+    "person": "Xu Liyin",
+    "position": "Independent Non-Executive Director",
+    "change": "joined",
+    "change_date": "2026-02-28",
+    "page": 3
+   }
+  ],
+  "cooperating_bank": [
+   {
+    "bank": "Hang Seng Bank Limited",
+    "business": "Principal bankers",
+    "page": 3
+   },
+   {
+    "bank": "Standard Chartered Bank (Hong Kong) Limited",
+    "business": "Principal bankers",
+    "page": 3
+   },
+   {
+    "bank": "The Hongkong and Shanghai Banking Corporation Limited",
+    "business": "Principal bankers",
+    "page": 3
+   }
+  ],
+  "trading_partner": [
+   {
+    "role": "customer",
+    "item": "five largest together",
+    "partner": null,
+    "comparison": "less than",
+    "share_percent": 30,
+    "page": 43
+   },
+   {
+    "role": "supplier",
+    "item": "five largest together",
+    "partner": null,
+    "comparison": "less than",
+    "share_percent": 30,
+    "page": 43
+   }
+  ],
+  "segment_revenue": [
+   {
+    "fiscal_year": 2025,
+    "segment": "Laminates",
+    "split_by": "business",
+    "amount": "16,911,332",
+    "page": 133
+   },
+   {
+    "fiscal_year": 2025,
+    "segment": "PCBs",
+    "split_by": "business",
+    "amount": "13,314,350",
+    "page": 133
+   },
+   {
+    "fiscal_year": 2025,
+    "segment": "Chemicals",
+    "split_by": "business",
+    "amount": "12,654,621",
+    "page": 133
+   },
+   {
+    "fiscal_year": 2025,
+    "segment": "Properties",
+    "split_by": "business",
+    "amount": "1,525,750",
+    "page": 133
+   },
+   {
+    "fiscal_year": 2025,
+    "segment": "Investments",
+    "split_by": "business",
+    "amount": "541,230",
+    "page": 133
+   },
+   {
+    "fiscal_year": 2025,
+    "segment": "Others",
+    "split_by": "business",
+    "amount": "427,731",
+    "page": 133
+   }
+  ],
+  "reported_debt": [
+   {
+    "fiscal_year": 2025,
+    "instrument": "bank borrowings",
+    "period": "within 1 year",
+    "amount": "12,103,219",
+    "page": 188
+   },
+   {
+    "fiscal_year": 2025,
+    "instrument": "bank borrowings",
+    "period": "1 to 2 years",
+    "amount": "3,365,911",
+    "page": 188
+   },
+   {
+    "fiscal_year": 2025,
+    "instrument": "bank borrowings",
+    "period": "2 to 5 years",
+    "amount": "5,080,748",
+    "page": 188
+   },
+   {
+    "fiscal_year": 2025,
+    "instrument": "bank borrowings",
+    "period": "over 5 years",
+    "amount": "2,231,176",
+    "page": 188
+   },
+   {
+    "fiscal_year": 2024,
+    "instrument": "bank borrowings",
+    "period": "within 1 year",
+    "amount": "8,959,874",
+    "page": 188
+   },
+   {
+    "fiscal_year": 2024,
+    "instrument": "bank borrowings",
+    "period": "1 to 2 years",
+    "amount": "3,944,430",
+    "page": 188
+   },
+   {
+    "fiscal_year": 2024,
+    "instrument": "bank borrowings",
+    "period": "2 to 5 years",
+    "amount": "7,498,611",
+    "page": 188
+   },
+   {
+    "fiscal_year": 2024,
+    "instrument": "bank borrowings",
+    "period": "over 5 years",
+    "amount": "1,293,184",
+    "page": 188
+   }
+  ]
+ }
+}

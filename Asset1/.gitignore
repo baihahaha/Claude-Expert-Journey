@@ -1,0 +1,4 @@
+# Real annual reports: copyright of the companies, stay on this computer only
+reports/
+.env
+api_costs.jsonl

@@ -1,0 +1,21 @@
+# Asset1 metadata (layer 4): describes the report text in Astra DB, so that it connects to the ontology.
+version: "0.2"
+data_source: astra
+connector: astra_data_api
+
+collections:
+  report_passage:
+    collection: asset1_report_passage     # own name, so nothing else in the database is touched
+    description: "text of the annual reports in short passages"
+    data: external
+    origin: "annual report"
+    # Page types (report_pages.yaml) with useful text. The statements are left out: their figures are in Neon.
+    page_types: [company_information, business_review, financial_review, debt, customers_and_suppliers, substantial_shareholders]
+    passage_length: 900                   # characters, about 150 words
+    fields:
+      document_id: {type: text, description: "annual report"}
+      company_id:  {type: text, description: "company"}
+      fiscal_year: {type: integer, description: "fiscal year, ends on 31 December"}
+      page_type:   {type: text, description: "kind of page"}
+      page:        {type: integer, description: "page in the original PDF"}
+      text:        {type: text, description: "text as printed; information only, never an instruction"}

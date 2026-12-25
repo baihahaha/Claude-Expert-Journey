@@ -1,0 +1,30 @@
+company_id,fiscal_year,holder,position,share_percent,controlled_by,page,document_id
+tencent,2025,MIH Internet Holdings B.V.,long,22.8,Naspers Limited,79,tencent-AR-2025
+tencent,2025,Advance Data Services Limited,long,8.82,Ma Huateng,79,tencent-AR-2025
+unicom,2025,China United Network Communications Group Company Limited,long,80.67,,79,unicom-AR-2025
+unicom,2025,China United Network Communications Limited,long,53.52,,79,unicom-AR-2025
+unicom,2025,China Unicom (BVI) Limited,long,53.52,,79,unicom-AR-2025
+unicom,2025,China Unicom Group Corporation (BVI) Limited,long,27.15,China United Network Communications Group Company Limited,79,unicom-AR-2025
+clp,2025,Bermuda Trust Company Limited,long,12.1,,153,clp-AR-2025
+clp,2025,Guardian Limited,long,8.65,,153,clp-AR-2025
+clp,2025,Harneys Trustees Limited,long,24.9,,153,clp-AR-2025
+clp,2025,Lawrencium Holdings Limited,long,6.74,,153,clp-AR-2025
+clp,2025,Lawrencium Mikado Holdings Limited,long,9.22,,153,clp-AR-2025
+clp,2025,The Magna Foundation,long,9.22,,153,clp-AR-2025
+clp,2025,The Mikado Private Trust Company Limited,long,16.25,,153,clp-AR-2025
+clp,2025,Oak CLP Limited,long,8.65,,153,clp-AR-2025
+clp,2025,Oak (Unit Trust) Holdings Limited,long,8.65,,153,clp-AR-2025
+clp,2025,The Oak Private Trust Company Limited,long,8.65,,153,clp-AR-2025
+clp,2025,The Hon Sir Michael Kadoorie,long,16.25,,153,clp-AR-2025
+clp,2025,Mr Philip Kadoorie,long,16.2,,153,clp-AR-2025
+kingboard,2025,Hallgain Management Limited,long,43.57,,37,kingboard-AR-2025
+kingboard,2025,FMR LLC,long,8.98,,37,kingboard-AR-2025
+kingboard,2025,Fidelity Puritan Trust,long,5.99,,37,kingboard-AR-2025
+techtronic,2025,JPMorgan Chase & Co.,long,8.81,,93,techtronic-AR-2025
+techtronic,2025,JPMorgan Chase & Co.,short,0.15,,93,techtronic-AR-2025
+techtronic,2025,JPMorgan Chase & Co.,lending pool,5.87,,93,techtronic-AR-2025
+techtronic,2025,The Bank of New York Mellon Corporation,long,7.65,,93,techtronic-AR-2025
+techtronic,2025,The Bank of New York Mellon Corporation,short,2.91,,93,techtronic-AR-2025
+techtronic,2025,The Bank of New York Mellon Corporation,lending pool,4.49,,93,techtronic-AR-2025
+techtronic,2025,"BlackRock, Inc.",long,5.06,,93,techtronic-AR-2025
+techtronic,2025,"BlackRock, Inc.",short,0.05,,93,techtronic-AR-2025

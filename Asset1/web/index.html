@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asset1 – questions on company and bank data</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header>
+  <h1>Company and bank data</h1>
+  <button id="new" type="button">New conversation</button>
+</header>
+<div class="frame">
+  <main>
+    <div id="talk" aria-live="polite">
+      <p id="hello">Ask about a company in plain English. Each answer shows its sources. Follow-up questions work too.</p>
+    </div>
+    <form id="form">
+      <label for="question">Your question</label>
+      <div class="row">
+        <textarea id="question" rows="2" maxlength="1000" required></textarea>
+        <button id="send" type="submit">Ask</button>
+      </div>
+    </form>
+  </main>
+  <aside>
+    <h2>Companies</h2><ul id="companies"><li>Loading…</li></ul>
+    <h2>Ratios</h2><dl id="ratios"></dl>
+    <h2>Facts</h2><ul id="facts"></ul>
+    <p id="about"></p>
+  </aside>
+</div>
+</body>
+</html>

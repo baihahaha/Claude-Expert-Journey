@@ -1,0 +1,36 @@
+# Which original pages we keep from each real 2025 annual report. The same page types for every company, chosen
+# before any test question is written. The pages are not changed. Page numbers = position in the original PDF.
+# The PDFs belong to the companies: they stay in reports/ on this computer and are never committed.
+page_types: [company_information, business_review, financial_review, income_statement, balance_sheet, cash_flow_statement,
+             revenue_by_business, debt, customers_and_suppliers, substantial_shareholders]
+reports:
+  tencent:
+    name: Tencent Holdings Limited
+    stock_code: "00700"
+    url: https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf
+    pages: {company_information: [3], business_review: [6], financial_review: [9], income_statement: [130], balance_sheet: [132, 133, 134],
+            cash_flow_statement: [139, 140], revenue_by_business: [194], debt: [256, 257, 259], customers_and_suppliers: [80], substantial_shareholders: [79]}
+  unicom:
+    name: China Unicom (Hong Kong) Limited
+    stock_code: "00762"
+    url: https://www.chinaunicom.com.hk/en/ir/reports/ar2025.pdf
+    pages: {company_information: [216], business_review: [12], financial_review: [25], income_statement: [101], balance_sheet: [103, 104, 105],
+            cash_flow_statement: [107, 108], revenue_by_business: [154], debt: [197, 200], customers_and_suppliers: [78], substantial_shareholders: [79]}
+  clp:
+    name: CLP Holdings Limited
+    stock_code: "00002"
+    url: https://www.clpgroup.com/content/dam/clp-group/channels/investor/document/3-3-financial-reports/2025/e_2025%20Annual%20Report.pdf.coredownload.pdf
+    pages: {company_information: [142], business_review: [14], financial_review: [18], income_statement: [166], balance_sheet: [168],
+            cash_flow_statement: [170], revenue_by_business: [177], debt: [205], customers_and_suppliers: [141], substantial_shareholders: [153]}
+  kingboard:
+    name: Kingboard Holdings Limited
+    stock_code: "00148"
+    url: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042201135.pdf
+    pages: {company_information: [3], business_review: [9], financial_review: [11], income_statement: [76], balance_sheet: [78, 79],
+            cash_flow_statement: [83, 84, 85], revenue_by_business: [133], debt: [188], customers_and_suppliers: [43], substantial_shareholders: [37]}
+  techtronic:
+    name: Techtronic Industries Company Limited
+    stock_code: "00669"
+    url: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033000598.pdf
+    pages: {company_information: [182], business_review: [52], financial_review: [54], income_statement: [102], balance_sheet: [103, 104],
+            cash_flow_statement: [106, 107], revenue_by_business: [128], debt: [162], customers_and_suppliers: [54], substantial_shareholders: [93]}

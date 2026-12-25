@@ -1,0 +1,668 @@
+{
+ "figures": {
+  "currency": "USD",
+  "unit": "thousand",
+  "figures": [
+   {
+    "term": "revenue",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Revenue",
+      "printed": "15,259,533",
+      "page": 102
+     }
+    ]
+   },
+   {
+    "term": "revenue",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Revenue",
+      "printed": "14,621,616",
+      "page": 102
+     }
+    ]
+   },
+   {
+    "term": "cost_of_sales",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Cost of sales",
+      "printed": "(8,967,596)",
+      "page": 102
+     }
+    ]
+   },
+   {
+    "term": "cost_of_sales",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Cost of sales",
+      "printed": "(8,726,060)",
+      "page": 102
+     }
+    ]
+   },
+   {
+    "term": "gross_profit",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Gross profit",
+      "printed": "6,291,937",
+      "page": 102
+     }
+    ]
+   },
+   {
+    "term": "gross_profit",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Gross profit",
+      "printed": "5,895,556",
+      "page": 102
+     }
+    ]
+   },
+   {
+    "term": "finance_costs",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Finance costs",
+      "printed": "(96,633)",
+      "page": 102
+     }
+    ]
+   },
+   {
+    "term": "finance_costs",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Finance costs",
+      "printed": "(126,165)",
+      "page": 102
+     }
+    ]
+   },
+   {
+    "term": "profit_before_tax",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Profit before taxation",
+      "printed": "1,302,482",
+      "page": 102
+     }
+    ]
+   },
+   {
+    "term": "profit_before_tax",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Profit before taxation",
+      "printed": "1,216,394",
+      "page": 102
+     }
+    ]
+   },
+   {
+    "term": "income_tax",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Taxation charge",
+      "printed": "(104,188)",
+      "page": 102
+     }
+    ]
+   },
+   {
+    "term": "income_tax",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Taxation charge",
+      "printed": "(94,714)",
+      "page": 102
+     }
+    ]
+   },
+   {
+    "term": "net_profit",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Profit for the year attributable to Owners of the Company",
+      "printed": "1,198,294",
+      "page": 102
+     }
+    ]
+   },
+   {
+    "term": "net_profit",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Profit for the year attributable to Owners of the Company",
+      "printed": "1,121,680",
+      "page": 102
+     }
+    ]
+   },
+   {
+    "term": "cash",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Bank balances, deposits and cash",
+      "printed": "1,677,729",
+      "page": 103
+     }
+    ]
+   },
+   {
+    "term": "cash",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Bank balances, deposits and cash",
+      "printed": "1,232,347",
+      "page": 103
+     }
+    ]
+   },
+   {
+    "term": "inventories",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Inventories",
+      "printed": "4,451,941",
+      "page": 103
+     }
+    ]
+   },
+   {
+    "term": "inventories",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Inventories",
+      "printed": "4,076,210",
+      "page": 103
+     }
+    ]
+   },
+   {
+    "term": "current_assets",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Current assets (total)",
+      "printed": "8,420,100",
+      "page": 103
+     }
+    ]
+   },
+   {
+    "term": "current_assets",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Current assets (total)",
+      "printed": "7,699,364",
+      "page": 103
+     }
+    ]
+   },
+   {
+    "term": "non_current_assets",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Non-current assets (total)",
+      "printed": "5,008,904",
+      "page": 103
+     }
+    ]
+   },
+   {
+    "term": "non_current_assets",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Non-current assets (total)",
+      "printed": "5,191,125",
+      "page": 103
+     }
+    ]
+   },
+   {
+    "term": "short_term_debt",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Unsecured borrowings – due within one year",
+      "printed": "345,063",
+      "page": 103
+     }
+    ]
+   },
+   {
+    "term": "short_term_debt",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Unsecured borrowings – due within one year",
+      "printed": "509,850",
+      "page": 103
+     }
+    ]
+   },
+   {
+    "term": "current_liabilities",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Current liabilities (total)",
+      "printed": "5,033,821",
+      "page": 103
+     }
+    ]
+   },
+   {
+    "term": "current_liabilities",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Current liabilities (total)",
+      "printed": "4,919,034",
+      "page": 103
+     }
+    ]
+   },
+   {
+    "term": "long_term_debt",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Unsecured borrowings – due after one year",
+      "printed": "629,671",
+      "page": 104
+     }
+    ]
+   },
+   {
+    "term": "long_term_debt",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Unsecured borrowings – due after one year",
+      "printed": "763,650",
+      "page": 104
+     }
+    ]
+   },
+   {
+    "term": "non_current_liabilities",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Non-current Liabilities (total)",
+      "printed": "1,436,729",
+      "page": 104
+     }
+    ]
+   },
+   {
+    "term": "non_current_liabilities",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Non-current Liabilities (total)",
+      "printed": "1,607,858",
+      "page": 104
+     }
+    ]
+   },
+   {
+    "term": "equity",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Equity attributable to Owners of the Company and total equity",
+      "printed": "6,958,454",
+      "page": 104
+     }
+    ]
+   },
+   {
+    "term": "equity",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Equity attributable to Owners of the Company and total equity",
+      "printed": "6,363,597",
+      "page": 104
+     }
+    ]
+   },
+   {
+    "term": "operating_cash_flow",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Net Cash from Operating Activities",
+      "printed": "1,979,181",
+      "page": 106
+     }
+    ]
+   },
+   {
+    "term": "operating_cash_flow",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Net Cash from Operating Activities",
+      "printed": "2,267,646",
+      "page": 106
+     }
+    ]
+   },
+   {
+    "term": "capital_expenditure",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Purchase of property, plant and equipment",
+      "printed": "(288,961)",
+      "page": 107
+     }
+    ]
+   },
+   {
+    "term": "capital_expenditure",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Purchase of property, plant and equipment",
+      "printed": "(291,503)",
+      "page": 107
+     }
+    ]
+   },
+   {
+    "term": "dividends_paid",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Dividends paid",
+      "printed": "(572,651)",
+      "page": 107
+     }
+    ]
+   },
+   {
+    "term": "dividends_paid",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Dividends paid",
+      "printed": "(486,103)",
+      "page": 107
+     }
+    ]
+   },
+   {
+    "term": "net_change_in_cash",
+    "fiscal_year": 2025,
+    "lines": [
+     {
+      "label": "Net Increase in Cash and Cash Equivalents",
+      "printed": "379,363",
+      "page": 107
+     }
+    ]
+   },
+   {
+    "term": "net_change_in_cash",
+    "fiscal_year": 2024,
+    "lines": [
+     {
+      "label": "Net Increase in Cash and Cash Equivalents",
+      "printed": "328,629",
+      "page": 107
+     }
+    ]
+   }
+  ]
+ },
+ "facts": {
+  "unit": "thousand",
+  "shareholder": [
+   {
+    "holder": "JPMorgan Chase & Co.",
+    "position": "long",
+    "share_percent": 8.81,
+    "controlled_by": null,
+    "page": 93
+   },
+   {
+    "holder": "JPMorgan Chase & Co.",
+    "position": "short",
+    "share_percent": 0.15,
+    "controlled_by": null,
+    "page": 93
+   },
+   {
+    "holder": "JPMorgan Chase & Co.",
+    "position": "lending pool",
+    "share_percent": 5.87,
+    "controlled_by": null,
+    "page": 93
+   },
+   {
+    "holder": "The Bank of New York Mellon Corporation",
+    "position": "long",
+    "share_percent": 7.65,
+    "controlled_by": null,
+    "page": 93
+   },
+   {
+    "holder": "The Bank of New York Mellon Corporation",
+    "position": "short",
+    "share_percent": 2.91,
+    "controlled_by": null,
+    "page": 93
+   },
+   {
+    "holder": "The Bank of New York Mellon Corporation",
+    "position": "lending pool",
+    "share_percent": 4.49,
+    "controlled_by": null,
+    "page": 93
+   },
+   {
+    "holder": "BlackRock, Inc.",
+    "position": "long",
+    "share_percent": 5.06,
+    "controlled_by": null,
+    "page": 93
+   },
+   {
+    "holder": "BlackRock, Inc.",
+    "position": "short",
+    "share_percent": 0.05,
+    "controlled_by": null,
+    "page": 93
+   }
+  ],
+  "management_change": [],
+  "cooperating_bank": [],
+  "trading_partner": [
+   {
+    "role": "customer",
+    "item": "five largest together",
+    "partner": null,
+    "comparison": "about",
+    "share_percent": 53.3,
+    "page": 54
+   },
+   {
+    "role": "customer",
+    "item": "largest",
+    "partner": null,
+    "comparison": "about",
+    "share_percent": 45.4,
+    "page": 54
+   },
+   {
+    "role": "supplier",
+    "item": "five largest together",
+    "partner": null,
+    "comparison": "about",
+    "share_percent": 15.6,
+    "page": 54
+   },
+   {
+    "role": "supplier",
+    "item": "largest",
+    "partner": null,
+    "comparison": "about",
+    "share_percent": 5.0,
+    "page": 54
+   }
+  ],
+  "segment_revenue": [
+   {
+    "fiscal_year": 2025,
+    "segment": "Power Equipment",
+    "split_by": "product",
+    "amount": "14,447,714",
+    "page": 128
+   },
+   {
+    "fiscal_year": 2025,
+    "segment": "Floorcare & Cleaning",
+    "split_by": "product",
+    "amount": "811,819",
+    "page": 128
+   },
+   {
+    "fiscal_year": 2024,
+    "segment": "Power Equipment",
+    "split_by": "product",
+    "amount": "13,722,888",
+    "page": 128
+   },
+   {
+    "fiscal_year": 2024,
+    "segment": "Floorcare & Cleaning",
+    "split_by": "product",
+    "amount": "898,728",
+    "page": 128
+   }
+  ],
+  "reported_debt": [
+   {
+    "fiscal_year": 2025,
+    "instrument": "fixed-rate borrowings",
+    "period": "within 1 year",
+    "amount": "241,800",
+    "page": 162
+   },
+   {
+    "fiscal_year": 2025,
+    "instrument": "fixed-rate borrowings",
+    "period": "1 to 2 years",
+    "amount": "205,082",
+    "page": 162
+   },
+   {
+    "fiscal_year": 2025,
+    "instrument": "fixed-rate borrowings",
+    "period": "2 to 5 years",
+    "amount": "159,125",
+    "page": 162
+   },
+   {
+    "fiscal_year": 2025,
+    "instrument": "fixed-rate borrowings",
+    "period": "over 5 years",
+    "amount": "177,552",
+    "page": 162
+   },
+   {
+    "fiscal_year": 2025,
+    "instrument": "variable-rate borrowings",
+    "period": "within 1 year",
+    "amount": "103,263",
+    "page": 162
+   },
+   {
+    "fiscal_year": 2025,
+    "instrument": "variable-rate borrowings",
+    "period": "1 to 2 years",
+    "amount": "87,912",
+    "page": 162
+   },
+   {
+    "fiscal_year": 2024,
+    "instrument": "fixed-rate borrowings",
+    "period": "within 1 year",
+    "amount": "151,374",
+    "page": 162
+   },
+   {
+    "fiscal_year": 2024,
+    "instrument": "fixed-rate borrowings",
+    "period": "1 to 2 years",
+    "amount": "241,572",
+    "page": 162
+   },
+   {
+    "fiscal_year": 2024,
+    "instrument": "fixed-rate borrowings",
+    "period": "2 to 5 years",
+    "amount": "307,146",
+    "page": 162
+   },
+   {
+    "fiscal_year": 2024,
+    "instrument": "fixed-rate borrowings",
+    "period": "over 5 years",
+    "amount": "99,149",
+    "page": 162
+   },
+   {
+    "fiscal_year": 2024,
+    "instrument": "variable-rate borrowings",
+    "period": "within 1 year",
+    "amount": "358,476",
+    "page": 162
+   },
+   {
+    "fiscal_year": 2024,
+    "instrument": "variable-rate borrowings",
+    "period": "1 to 2 years",
+    "amount": "27,901",
+    "page": 162
+   },
+   {
+    "fiscal_year": 2024,
+    "instrument": "variable-rate borrowings",
+    "period": "2 to 5 years",
+    "amount": "87,882",
+    "page": 162
+   }
+  ]
+ }
+}

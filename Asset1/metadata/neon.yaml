@@ -1,0 +1,219 @@
+# Asset1 metadata (layer 4): describes the data in Neon, so that it connects to the ontology.
+#
+# How a table connects to the ontology:
+#   term_group: figures      one row per ontology figure; the column "term" holds the ontology id
+#   terms: {id: {...}}       this table holds these ontology facts; "where" picks the rows that belong to the fact
+# What a tool may do with a table:
+#   due: [from, to]          columns that say when something must be repaid (the same column twice = one date)
+#   total: column            amounts that may be added up for one company and year
+#   latest_by: column        the newest row of each company is the valid one
+# read_from: page types (report_pages.yaml) from which load step 1 (read_reports.py) reads the table.
+# Columns with "from: code" are filled in by code, not by Claude.
+version: "0.2"
+data_source: neon
+connector: postgresql
+schema: asset1        # own schema, so nothing else in the database is touched
+
+tables:
+  company:
+    description: "list of the companies"
+    data: external
+    origin: "company list"
+    key: [company_id]
+    columns:
+      company_id: {type: text, description: "short id of the company"}
+      name: {type: text, description: "full name"}
+      stock_code: {type: text, description: "stock code in Hong Kong"}
+      currency: {type: text, description: "currency of the annual report"}
+
+  figure:
+    description: "figures from the financial statements, in million of the report currency"
+    data: external
+    origin: "annual report"
+    term_group: figures
+    read_from: [income_statement, balance_sheet, cash_flow_statement]
+    key: [company_id, fiscal_year, term]
+    columns:
+      company_id: {type: text, description: "company"}
+      fiscal_year: {type: integer, description: "fiscal year, ends on 31 December"}
+      term: {type: text, description: "figure in the ontology"}
+      amount: {type: numeric, description: "value in million"}
+      currency: {type: text, description: "currency of the report"}
+      labels: {type: text, description: "line or lines of the report, or the formula if the report has no line for it"}
+      pages: {type: text, description: "pages in the original PDF"}
+      document_id: {type: text, description: "annual report"}
+
+  shareholder:
+    description: "substantial shareholders at the end of the fiscal year"
+    data: external
+    origin: "annual report"
+    terms:
+      shareholder: {}
+      controlling_shareholder: {where: [[position, "in", [long]]]}
+      actual_controller: {where: [[position, "in", [long]]]}
+    read_from: [substantial_shareholders]
+    key: [company_id, fiscal_year, holder, position]
+    note: "Interests can overlap: the same shares can count for a parent and its subsidiary, so percentages must not be added up. Directors who hold shares can be listed on another page of the report."
+    guide: "Read the main table of substantial shareholders of the company itself, not a breakdown inside the notes. One row per holder and position."
+    columns:
+      company_id: {type: text, description: "company", from: code}
+      fiscal_year: {type: integer, description: "fiscal year of the report", from: code}
+      holder: {type: text, description: "name of the shareholder as printed", printed: true}
+      position: {type: text, description: "kind of interest", values: [long, short, lending pool]}
+      share_percent: {type: numeric, description: "percent of the issued shares", unit: percent, printed: true}
+      controlled_by: {type: text, description: "person or company that the notes on the page name as the owner or controller of this holder; the one at the end of the chain. Empty if not stated", printed: true, optional: true}
+      page: {type: integer, description: "page in the original PDF"}
+      document_id: {type: text, description: "annual report", from: code}
+
+  management_change:
+    description: "directors and senior managers who joined or left"
+    data: external
+    origin: "annual report"
+    terms: {management_change: {}}
+    read_from: [company_information]
+    key: [company_id, fiscal_year, person, change]
+    note: "Only the changes that are stated on the pages we keep. The full report can state more."
+    guide: "Only a person who joined, left or will leave the board or senior management, with a stated date. Not a change of a committee seat, not a normal re-election."
+    columns:
+      company_id: {type: text, description: "company", from: code}
+      fiscal_year: {type: integer, description: "fiscal year of the report", from: code}
+      person: {type: text, description: "name as printed, without title", printed: true}
+      position: {type: text, description: "position on the board or in the management"}
+      change: {type: text, description: "what happened", values: [joined, left, will leave]}
+      change_date: {type: date, description: "date of the change as YYYY-MM-DD; empty if the page gives no exact date", optional: true}
+      page: {type: integer, description: "page in the original PDF"}
+      document_id: {type: text, description: "annual report", from: code}
+
+  cooperating_bank:
+    description: "banks named in the report as principal bankers or lenders"
+    data: external
+    origin: "annual report"
+    terms: {cooperating_bank: {}}
+    read_from: [company_information, debt]
+    key: [company_id, fiscal_year, bank]
+    note: "Only banks that are named on the pages we keep."
+    guide: "Only banks that the page names as principal bankers or as lenders. Not auditors, share registrars, trustees, depositaries or shareholders."
+    columns:
+      company_id: {type: text, description: "company", from: code}
+      fiscal_year: {type: integer, description: "fiscal year of the report", from: code}
+      bank: {type: text, description: "name of the bank as printed", printed: true}
+      business: {type: text, description: "role or type of business as the report states it, for example the heading of the list"}
+      page: {type: integer, description: "page in the original PDF"}
+      document_id: {type: text, description: "annual report", from: code}
+
+  trading_partner:
+    description: "largest customers and suppliers with their share"
+    data: external
+    origin: "annual report"
+    terms:
+      major_customers: {where: [[role, "in", [customer]]]}
+      major_suppliers: {where: [[role, "in", [supplier]]]}
+    read_from: [customers_and_suppliers]
+    key: [company_id, fiscal_year, role, item]
+    note: "An empty partner means that the report does not name the company."
+    guide: "One row for the five largest together, and one row for each single customer or supplier with its own percentage."
+    columns:
+      company_id: {type: text, description: "company", from: code}
+      fiscal_year: {type: integer, description: "fiscal year of the report", from: code}
+      role: {type: text, description: "customer or supplier", values: [customer, supplier]}
+      item: {type: text, description: "what the row is about", values: [five largest together, largest, second largest, third largest, fourth largest, fifth largest]}
+      partner: {type: text, description: "name as printed; empty if the report gives no name", printed: true, optional: true}
+      comparison: {type: text, description: "how the report states the share", values: [exactly, about, less than, not more than]}
+      share_percent: {type: numeric, description: "customer: percent of revenue; supplier: percent of purchases", unit: percent, printed: true}
+      page: {type: integer, description: "page in the original PDF"}
+      document_id: {type: text, description: "annual report", from: code}
+
+  segment_revenue:
+    description: "revenue from external customers by business, product or region"
+    data: external
+    origin: "annual report"
+    terms: {revenue_by_segment: {}}
+    read_from: [revenue_by_business]
+    key: [company_id, fiscal_year, segment]
+    adds_up_to: [revenue]
+    note: "Each company uses its own segments; some report by business, others by region."
+    guide: "The most detailed split that adds up to the total revenue of the group. External revenue only. No subtotals, no totals, no inter-segment sales, no zero rows. All fiscal years on the page."
+    columns:
+      company_id: {type: text, description: "company", from: code}
+      fiscal_year: {type: integer, description: "fiscal year of the amount"}
+      segment: {type: text, description: "name of the segment as printed", printed: true}
+      split_by: {type: text, description: "what the segments are", values: [business, product, region]}
+      amount: {type: numeric, description: "revenue in million", money: true}
+      currency: {type: text, description: "currency of the report", from: code}
+      page: {type: integer, description: "page in the original PDF"}
+      document_id: {type: text, description: "annual report", from: code}
+
+  reported_debt:
+    description: "loans and notes at the end of the fiscal year, by repayment period"
+    data: external
+    origin: "annual report"
+    terms: {reported_debt: {}}
+    read_from: [debt]
+    key: [company_id, fiscal_year, instrument, period]
+    due: [due_from, due_to]
+    total: amount
+    adds_up_to: [short_term_debt, long_term_debt]
+    note: "The report states periods, not a due date for each loan. For the current state use only the latest fiscal year."
+    guide: >-
+      All loans, borrowings and notes of the group, split by kind of debt and repayment period. The rows of one fiscal year must add up
+      to the total debt without counting anything twice. If the page shows both a split by currency and a repayment table for the same
+      debt, use the repayment table. Debt that is only shown as due within one year and is not in a repayment table gets its own row.
+      Leave out lease liabilities, trade payables, totals and zero rows. All fiscal years on the pages.
+    columns:
+      company_id: {type: text, description: "company", from: code}
+      fiscal_year: {type: integer, description: "fiscal year at whose end the debt was open"}
+      instrument: {type: text, description: "kind of debt, for example long-term bank borrowings, short-term bank loans, medium term notes, fixed-rate borrowings"}
+      period: {type: text, description: "repayment period", values: [within 1 year, 1 to 2 years, 2 to 5 years, over 5 years]}
+      amount: {type: numeric, description: "open amount in million", money: true}
+      currency: {type: text, description: "currency of the report", from: code}
+      due_from: {type: date, description: "first day of the period", from: code}
+      due_to: {type: date, description: "last day of the period; empty = open end", from: code}
+      page: {type: integer, description: "page in the original PDF"}
+      document_id: {type: text, description: "annual report", from: code}
+
+  credit_limit:
+    description: "credit limit that our bank set for each company"
+    data: internal
+    fictional: true
+    origin: "fictional bank record"
+    terms: {credit_limit: {}}
+    key: [company_id]
+    columns:
+      company_id: {type: text, description: "company"}
+      amount: {type: numeric, description: "most that our bank lends in total, in million"}
+      currency: {type: text, description: "currency of the limit"}
+      valid_until: {type: date, description: "next review date"}
+      record_id: {type: text, description: "bank record"}
+
+  loan:
+    description: "loans that our bank gave, state at the reference date"
+    data: internal
+    fictional: true
+    origin: "fictional bank record"
+    terms: {loan_from_us: {}}
+    key: [loan_id]
+    due: [due_date, due_date]
+    total: amount
+    columns:
+      loan_id: {type: text, description: "number of the loan"}
+      company_id: {type: text, description: "company"}
+      loan_type: {type: text, description: "type of loan"}
+      amount: {type: numeric, description: "amount still open, in million"}
+      currency: {type: text, description: "currency of the loan"}
+      start_date: {type: date, description: "start of the loan"}
+      due_date: {type: date, description: "date when it must be repaid"}
+      record_id: {type: text, description: "bank record"}
+
+  internal_rating:
+    description: "internal ratings with their date"
+    data: internal
+    fictional: true
+    origin: "fictional bank record"
+    terms: {internal_rating: {}}
+    key: [company_id, rating_date]
+    latest_by: rating_date
+    columns:
+      company_id: {type: text, description: "company"}
+      rating_date: {type: date, description: "date of the rating; the latest one is valid"}
+      rating: {type: integer, description: "1 = lowest risk, 10 = default"}
+      record_id: {type: text, description: "bank record"}

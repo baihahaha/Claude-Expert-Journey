@@ -1,0 +1,20 @@
+company_id,fiscal_year,role,item,partner,comparison,share_percent,page,document_id
+tencent,2025,customer,five largest together,,about,6.5,80,tencent-AR-2025
+tencent,2025,customer,largest,,about,3.4,80,tencent-AR-2025
+tencent,2025,supplier,five largest together,,about,18.8,80,tencent-AR-2025
+tencent,2025,supplier,largest,,about,4.4,80,tencent-AR-2025
+unicom,2025,customer,five largest together,,not more than,30,78,unicom-AR-2025
+unicom,2025,supplier,five largest together,,not more than,30,78,unicom-AR-2025
+clp,2025,customer,five largest together,,less than,30,141,clp-AR-2025
+clp,2025,supplier,five largest together,,exactly,47.17,141,clp-AR-2025
+clp,2025,supplier,largest,Australian Energy Market Operator (AEMO),exactly,13.04,141,clp-AR-2025
+clp,2025,supplier,second largest,"Guangdong Nuclear Power Joint Venture Company, Limited (GNPJVC)",exactly,11.14,141,clp-AR-2025
+clp,2025,supplier,third largest,"PetroChina International South China Co., Ltd. (PCISC)",exactly,11.02,141,clp-AR-2025
+clp,2025,supplier,fourth largest,CNOOC China Limited (CNOOC),exactly,7.22,141,clp-AR-2025
+clp,2025,supplier,fifth largest,Ausgrid Operator Partnership (Ausgrid),exactly,4.75,141,clp-AR-2025
+kingboard,2025,customer,five largest together,,less than,30,43,kingboard-AR-2025
+kingboard,2025,supplier,five largest together,,less than,30,43,kingboard-AR-2025
+techtronic,2025,customer,five largest together,,about,53.3,54,techtronic-AR-2025
+techtronic,2025,customer,largest,,about,45.4,54,techtronic-AR-2025
+techtronic,2025,supplier,five largest together,,about,15.6,54,techtronic-AR-2025
+techtronic,2025,supplier,largest,,about,5.0,54,techtronic-AR-2025

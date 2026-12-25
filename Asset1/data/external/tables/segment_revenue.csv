@@ -1,0 +1,43 @@
+company_id,fiscal_year,segment,split_by,amount,currency,page,document_id
+tencent,2025,VAS,business,369281,RMB,9,tencent-AR-2025
+tencent,2025,Marketing Services,business,144973,RMB,9,tencent-AR-2025
+tencent,2025,FinTech and Business Services,business,229435,RMB,9,tencent-AR-2025
+tencent,2025,Others,business,8077,RMB,9,tencent-AR-2025
+tencent,2024,VAS,business,319168,RMB,9,tencent-AR-2025
+tencent,2024,Marketing Services,business,121374,RMB,9,tencent-AR-2025
+tencent,2024,FinTech and Business Services,business,211956,RMB,9,tencent-AR-2025
+tencent,2024,Others,business,7759,RMB,9,tencent-AR-2025
+unicom,2025,Voice usage and monthly fees,product,19557,RMB,154,unicom-AR-2025
+unicom,2025,Broadband and mobile data services,product,153221,RMB,154,unicom-AR-2025
+unicom,2025,Data and internet application services,product,103559,RMB,154,unicom-AR-2025
+unicom,2025,Other value-added services,product,30627,RMB,154,unicom-AR-2025
+unicom,2025,Interconnection fees,product,12300,RMB,154,unicom-AR-2025
+unicom,2025,Transmission lines usage and associated services,product,24191,RMB,154,unicom-AR-2025
+unicom,2025,Other services,product,4283,RMB,154,unicom-AR-2025
+unicom,2025,Sales of telecommunications products,product,44485,RMB,154,unicom-AR-2025
+unicom,2024,Voice usage and monthly fees,product,20400,RMB,154,unicom-AR-2025
+unicom,2024,Broadband and mobile data services,product,154189,RMB,154,unicom-AR-2025
+unicom,2024,Data and internet application services,product,99358,RMB,154,unicom-AR-2025
+unicom,2024,Other value-added services,product,30189,RMB,154,unicom-AR-2025
+unicom,2024,Interconnection fees,product,12602,RMB,154,unicom-AR-2025
+unicom,2024,Transmission lines usage and associated services,product,24260,RMB,154,unicom-AR-2025
+unicom,2024,Other services,product,4977,RMB,154,unicom-AR-2025
+unicom,2024,Sales of telecommunications products,product,43614,RMB,154,unicom-AR-2025
+clp,2025,Hong Kong,region,51940,HKD,177,clp-AR-2025
+clp,2025,Chinese Mainland,region,1872,HKD,177,clp-AR-2025
+clp,2025,Australia,region,34191,HKD,177,clp-AR-2025
+clp,2025,Taiwan Region and Southeast Asia,region,3,HKD,177,clp-AR-2025
+clp,2025,Unallocated Items,region,12,HKD,177,clp-AR-2025
+clp,2024,Hong Kong,region,52048,HKD,18,clp-AR-2025
+clp,2024,Australia,region,37097,HKD,18,clp-AR-2025
+clp,2024,Chinese Mainland and others,region,1819,HKD,18,clp-AR-2025
+kingboard,2025,Laminates,business,16911.332,HKD,133,kingboard-AR-2025
+kingboard,2025,PCBs,business,13314.35,HKD,133,kingboard-AR-2025
+kingboard,2025,Chemicals,business,12654.621,HKD,133,kingboard-AR-2025
+kingboard,2025,Properties,business,1525.75,HKD,133,kingboard-AR-2025
+kingboard,2025,Investments,business,541.23,HKD,133,kingboard-AR-2025
+kingboard,2025,Others,business,427.731,HKD,133,kingboard-AR-2025
+techtronic,2025,Power Equipment,product,14447.714,USD,128,techtronic-AR-2025
+techtronic,2025,Floorcare & Cleaning,product,811.819,USD,128,techtronic-AR-2025
+techtronic,2024,Power Equipment,product,13722.888,USD,128,techtronic-AR-2025
+techtronic,2024,Floorcare & Cleaning,product,898.728,USD,128,techtronic-AR-2025

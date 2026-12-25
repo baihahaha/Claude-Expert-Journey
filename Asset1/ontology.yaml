@@ -1,0 +1,181 @@
+# Asset1 ontology (layer 3): what each banking term means.
+# It knows nothing about tables, files or databases. That is described in metadata/.
+# A new figure, ratio or fact needs an entry here (and its place in the metadata), but no new code.
+version: "0.2"
+reference_date: 2026-06-30     # date of the bank records; "this year" = 2026
+
+entities:
+  company:        {name: Company, meaning: a client of the bank that also publishes annual reports}
+  fiscal_year:    {name: Fiscal year, meaning: "the reporting year of a company; for these companies 1 January to 31 December"}
+  annual_report:  {name: Annual report, meaning: "the report that a company publishes for one fiscal year; it also repeats the figures of the year before"}
+  our_bank:       {name: Our bank, meaning: "Harbour Crest Bank, the fictional bank that uses this application"}
+
+relations:
+  - [company, publishes, annual_report]
+  - [annual_report, covers, fiscal_year]
+  - [annual_report, states, reported_debt]
+  - [annual_report, states, revenue_by_segment]
+  - [company, is owned by, shareholder]
+  - [controlling_shareholder, is a, shareholder]
+  - [company, sells to, major_customers]
+  - [company, buys from, major_suppliers]
+  - [company, works with, cooperating_bank]
+  - [our_bank, gives, loan_from_us]
+  - [our_bank, sets, credit_limit]
+  - [our_bank, assigns, internal_rating]
+  - [loan_from_us, is given to, company]
+
+# Reported figures of the whole group.
+#   kind:       flow = over the whole year, stock = at the end of the year
+#   cost: true  a cost, payment or obligation; always kept as a positive number, however the report prints it
+#   if_missing: standard accounting formula, used only if the report has no line for the figure
+figures:
+  revenue:             {name: Revenue, synonyms: [turnover, sales], meaning: total income from selling goods and services, kind: flow}
+  cost_of_sales:       {name: Cost of sales, synonyms: [cost of revenues], meaning: "total direct cost of the goods and services sold; only if the report has one total line for it", kind: flow, cost: true}
+  gross_profit:        {name: Gross profit, meaning: revenue minus cost of sales, kind: flow}
+  operating_profit:    {name: Operating profit, meaning: "profit before finance costs and tax; only if the report has a line called operating profit", kind: flow}
+  finance_costs:       {name: Finance costs, synonyms: [interest expense], meaning: interest and similar cost of debt in the income statement, kind: flow, cost: true}
+  profit_before_tax:   {name: Profit before tax, meaning: profit before income tax, kind: flow}
+  income_tax:          {name: Income tax, meaning: tax on the profit of the year in the income statement, kind: flow, cost: true}
+  net_profit:          {name: Net profit, synonyms: [profit for the year, net income], meaning: "profit for the year after tax, including the part of non-controlling interests", kind: flow}
+  cash:                {name: Cash and cash equivalents, meaning: "money that is available at once; without restricted cash and term deposits that the report shows separately", kind: stock}
+  trade_receivables:   {name: Trade receivables, synonyms: [accounts receivable], meaning: "money that customers still owe; only if the balance sheet has a separate line for it, not a combined line with other receivables", kind: stock}
+  inventories:         {name: Inventories, synonyms: [stock], meaning: "goods held for sale or for production; without properties, which the report shows separately", kind: stock}
+  current_assets:      {name: Current assets, meaning: total of the assets that turn into cash within one year, kind: stock}
+  non_current_assets:  {name: Non-current assets, meaning: total of the long-term assets, kind: stock}
+  total_assets:        {name: Total assets, meaning: everything the company owns, kind: stock, if_missing: current_assets + non_current_assets}
+  short_term_debt:     {name: Short-term debt, meaning: "borrowings, bank loans and notes payable in the current liabilities, including the current part of long-term loans; without lease liabilities, trade payables and bills payable", kind: stock, cost: true}
+  current_liabilities: {name: Current liabilities, meaning: total of the obligations due within one year, kind: stock, cost: true}
+  long_term_debt:      {name: Long-term debt, meaning: "borrowings, bank loans and notes payable in the non-current liabilities; without lease liabilities", kind: stock, cost: true}
+  non_current_liabilities: {name: Non-current liabilities, meaning: total of the obligations due later than one year, kind: stock, cost: true}
+  total_liabilities:   {name: Total liabilities, meaning: everything the company owes, kind: stock, cost: true, if_missing: current_liabilities + non_current_liabilities}
+  equity:              {name: Equity, synonyms: [net assets, total equity], meaning: "total equity, including non-controlling interests and perpetual securities", kind: stock}
+  operating_cash_flow: {name: Operating cash flow, meaning: net cash from operating activities, kind: flow, note: "Reports differ: some deduct interest paid here, others show it under financing activities."}
+  capital_expenditure: {name: Capital expenditure, synonyms: [capex], meaning: "cash paid for property, plant and equipment, construction and investment property, including deposits and prepayments for them; without separate lines for intangible assets, land use rights, right-of-use assets, capitalised interest or purchases of companies. If the report has only one combined line for property, plant and equipment and other assets, that line counts", kind: flow, cost: true}
+  dividends_paid:      {name: Dividends paid, meaning: cash paid to the shareholders of the company; without non-controlling interests, kind: flow, cost: true}
+  net_change_in_cash:  {name: Net change in cash, meaning: "increase or decrease of cash during the year, before exchange rate effects; negative if cash decreased", kind: flow}
+
+# Accounting rules that must be true in every report. The loader checks them; a rule with a missing figure is skipped.
+checks:
+  - revenue - cost_of_sales = gross_profit
+  - profit_before_tax - income_tax = net_profit
+  - current_assets + non_current_assets = total_assets
+  - current_liabilities + non_current_liabilities = total_liabilities
+  - total_liabilities + equity = total_assets
+
+# Formulas use only the figure names above. previous(x) = the same figure one fiscal year earlier.
+# If a figure is missing, the ratio is missing. It is never guessed.
+# unit: ratio, percent, or money (million, in the currency of the report)
+ratios:
+  cash_ratio:
+    name: Cash ratio
+    meaning: can the company pay its short-term obligations with cash only?
+    formula: cash / current_liabilities
+    unit: ratio
+  quick_ratio:
+    name: Quick ratio
+    synonyms: [quick rate, acid-test ratio]
+    meaning: can the company pay its short-term obligations without selling inventories?
+    formula: (current_assets - inventories) / current_liabilities
+    unit: ratio
+    note: Other definitions exist. This application always uses this one. Properties for sale or under development are not deducted.
+  current_ratio:
+    name: Current ratio
+    meaning: can the company pay its short-term obligations with its current assets?
+    formula: current_assets / current_liabilities
+    unit: ratio
+  operating_cash_flow_ratio:
+    name: Operating cash flow ratio
+    synonyms: [cash flow ratio]
+    meaning: does the normal business bring in enough cash for the short-term obligations?
+    formula: operating_cash_flow / current_liabilities
+    unit: ratio
+    note: Not the same as the cash ratio, which uses cash at the end of the year.
+  operating_margin:
+    name: Operating margin
+    meaning: operating profit as a share of revenue
+    formula: operating_profit / revenue
+    unit: percent
+  net_margin:
+    name: Net margin
+    synonyms: [net profit margin]
+    meaning: net profit as a share of revenue
+    formula: net_profit / revenue
+    unit: percent
+  revenue_growth:
+    name: Revenue growth
+    meaning: change of revenue compared with the year before
+    formula: (revenue - previous(revenue)) / previous(revenue)
+    unit: percent
+  debt_to_equity:
+    name: Debt to equity
+    synonyms: [debt-to-equity ratio]
+    meaning: how much debt the company has for each unit of equity
+    formula: (short_term_debt + long_term_debt) / equity
+    unit: ratio
+    note: Gross debt without lease liabilities. The gearing ratio in a report is often net of cash and therefore different.
+  free_cash_flow:
+    name: Free cash flow
+    meaning: cash left after capital expenditure
+    formula: operating_cash_flow - capital_expenditure
+    unit: money
+    note: Companies define their own free cash flow differently, so the figure in a report can differ.
+
+facts:
+  shareholder:
+    name: Substantial shareholder
+    synonyms: [shareholder, major shareholder]
+    meaning: a person or company with a notifiable interest in the shares (5% or more in Hong Kong)
+  controlling_shareholder:
+    name: Controlling shareholder
+    meaning: a shareholder with 30% or more of the shares, the threshold in the Hong Kong Listing Rules; a company can have none
+    rule: [[share_percent, ">=", 30]]
+  actual_controller:
+    name: Actual controller
+    synonyms: [ultimate controller]
+    meaning: the person or company that the report names behind a controlling shareholder
+    rule: [[share_percent, ">=", 30], [controlled_by, "is stated", true]]
+  management_change:
+    name: Management change
+    synonyms: [senior management change, board change, director change]
+    meaning: a director or senior manager who joined or left, as stated in the report
+  cooperating_bank:
+    name: Cooperating bank
+    synonyms: [principal banker, partner bank]
+    meaning: a bank that the annual report names as a principal banker or lender
+  major_customers:
+    name: Major customers
+    synonyms: [top buyer, top 5 buyers, top five customers, largest customer]
+    meaning: the largest customers and their share of the revenue; most reports state only the share, not the names
+  major_suppliers:
+    name: Major suppliers
+    synonyms: [top supplier, top 5 suppliers, top five suppliers, largest supplier]
+    meaning: the largest suppliers and their share of the purchases; most reports state only the share, not the names
+  revenue_by_segment:
+    name: Revenue by segment
+    synonyms: [sources of revenue, revenue breakdown]
+    meaning: revenue from external customers for each business, product or region that the report shows
+  reported_debt:
+    name: Reported debt
+    synonyms: [debt, borrowings]
+    meaning: the loans and notes that the company states in its annual report, by repayment period, from every lender
+    note: External data. Reports state periods such as "within one year", not a due date for each loan. Not the same as "loan from us".
+  loan_from_us:
+    name: Loan from us
+    synonyms: [our loan, loan from our bank]
+    meaning: a loan that our bank gave to the company, taken from the records of our bank
+    note: Internal data.
+  credit_limit:
+    name: Credit limit
+    synonyms: [credit line]
+    meaning: the most that our bank is willing to lend to the company in total
+    note: Internal data.
+  internal_rating:
+    name: Internal rating
+    meaning: our bank's own judgement of the credit risk, from 1 (lowest risk) to 10 (default)
+    note: Internal data. It is not a rating from a public rating agency.
+
+time_terms:
+  this_year:      {name: This year, meaning: the calendar year of the reference date}
+  due_this_year:  {name: Due this year, meaning: "the repayment date or period is in the calendar year of the reference date"}
+  latest_report:  {name: Latest annual report, meaning: the report for the most recent fiscal year of the company}

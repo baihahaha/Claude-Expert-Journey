@@ -1,0 +1,221 @@
+company_id,fiscal_year,term,amount,currency,labels,pages,document_id
+tencent,2025,revenue,751766,RMB,Revenues,130,tencent-AR-2025
+tencent,2024,revenue,660257,RMB,Revenues,130,tencent-AR-2025
+tencent,2025,cost_of_sales,329173,RMB,Cost of revenues,130,tencent-AR-2025
+tencent,2024,cost_of_sales,311011,RMB,Cost of revenues,130,tencent-AR-2025
+tencent,2025,gross_profit,422593,RMB,Gross profit,130,tencent-AR-2025
+tencent,2024,gross_profit,349246,RMB,Gross profit,130,tencent-AR-2025
+tencent,2025,operating_profit,241562,RMB,Operating profit,130,tencent-AR-2025
+tencent,2024,operating_profit,208099,RMB,Operating profit,130,tencent-AR-2025
+tencent,2025,finance_costs,15130,RMB,Finance costs,130,tencent-AR-2025
+tencent,2024,finance_costs,11981,RMB,Finance costs,130,tencent-AR-2025
+tencent,2025,profit_before_tax,277249,RMB,Profit before income tax,130,tencent-AR-2025
+tencent,2024,profit_before_tax,241485,RMB,Profit before income tax,130,tencent-AR-2025
+tencent,2025,income_tax,47448,RMB,Income tax expense,130,tencent-AR-2025
+tencent,2024,income_tax,45018,RMB,Income tax expense,130,tencent-AR-2025
+tencent,2025,net_profit,229801,RMB,Profit for the year,130,tencent-AR-2025
+tencent,2024,net_profit,196467,RMB,Profit for the year,130,tencent-AR-2025
+tencent,2025,cash,141041,RMB,Cash and cash equivalents,132,tencent-AR-2025
+tencent,2024,cash,132519,RMB,Cash and cash equivalents,132,tencent-AR-2025
+tencent,2025,trade_receivables,49930,RMB,Accounts receivable,132,tencent-AR-2025
+tencent,2024,trade_receivables,48203,RMB,Accounts receivable,132,tencent-AR-2025
+tencent,2025,inventories,530,RMB,Inventories,132,tencent-AR-2025
+tencent,2024,inventories,440,RMB,Inventories,132,tencent-AR-2025
+tencent,2025,current_assets,595460,RMB,Current assets total,132,tencent-AR-2025
+tencent,2024,current_assets,496180,RMB,Current assets total,132,tencent-AR-2025
+tencent,2025,non_current_assets,1443526,RMB,Non-current assets total,132,tencent-AR-2025
+tencent,2024,non_current_assets,1284815,RMB,Non-current assets total,132,tencent-AR-2025
+tencent,2025,total_assets,2038986,RMB,Total assets,132,tencent-AR-2025
+tencent,2024,total_assets,1780995,RMB,Total assets,132,tencent-AR-2025
+tencent,2025,short_term_debt,53160,RMB,Borrowings (current) + Notes payable (current),134,tencent-AR-2025
+tencent,2024,short_term_debt,61508,RMB,Borrowings (current) + Notes payable (current),134,tencent-AR-2025
+tencent,2025,current_liabilities,412751,RMB,Current liabilities total,134,tencent-AR-2025
+tencent,2024,current_liabilities,396909,RMB,Current liabilities total,134,tencent-AR-2025
+tencent,2025,long_term_debt,334573,RMB,Borrowings (non-current) + Notes payable (non-current),133,tencent-AR-2025
+tencent,2024,long_term_debt,277107,RMB,Borrowings (non-current) + Notes payable (non-current),133,tencent-AR-2025
+tencent,2025,non_current_liabilities,385170,RMB,Non-current liabilities total,133,tencent-AR-2025
+tencent,2024,non_current_liabilities,330190,RMB,Non-current liabilities total,133,tencent-AR-2025
+tencent,2025,total_liabilities,797921,RMB,Total liabilities,134,tencent-AR-2025
+tencent,2024,total_liabilities,727099,RMB,Total liabilities,134,tencent-AR-2025
+tencent,2025,equity,1241065,RMB,Total equity,133,tencent-AR-2025
+tencent,2024,equity,1053896,RMB,Total equity,133,tencent-AR-2025
+tencent,2025,operating_cash_flow,303052,RMB,Net cash flows generated from operating activities,139,tencent-AR-2025
+tencent,2024,operating_cash_flow,258521,RMB,Net cash flows generated from operating activities,139,tencent-AR-2025
+tencent,2025,capital_expenditure,87482,RMB,"Purchase of/prepayments for property, plant and equipment, construction in progress and investment properties",139,tencent-AR-2025
+tencent,2024,capital_expenditure,62927,RMB,"Purchase of/prepayments for property, plant and equipment, construction in progress and investment properties",139,tencent-AR-2025
+tencent,2025,dividends_paid,37535,RMB,Dividends paid to the Company's shareholders,140,tencent-AR-2025
+tencent,2024,dividends_paid,28859,RMB,Dividends paid to the Company's shareholders,140,tencent-AR-2025
+tencent,2025,net_change_in_cash,10165,RMB,Net increase/(decrease) in cash and cash equivalents,140,tencent-AR-2025
+tencent,2024,net_change_in_cash,-40160,RMB,Net increase/(decrease) in cash and cash equivalents,140,tencent-AR-2025
+unicom,2025,revenue,392223,RMB,Revenue,101,unicom-AR-2025
+unicom,2024,revenue,389589,RMB,Revenue,101,unicom-AR-2025
+unicom,2025,finance_costs,1276,RMB,Finance costs,101,unicom-AR-2025
+unicom,2024,finance_costs,1784,RMB,Finance costs,101,unicom-AR-2025
+unicom,2025,profit_before_tax,25453,RMB,Profit before income tax,101,unicom-AR-2025
+unicom,2024,profit_before_tax,25254,RMB,Profit before income tax,101,unicom-AR-2025
+unicom,2025,income_tax,4543,RMB,Income tax expenses,101,unicom-AR-2025
+unicom,2024,income_tax,4521,RMB,Income tax expenses,101,unicom-AR-2025
+unicom,2025,net_profit,20910,RMB,Profit for the year,101,unicom-AR-2025
+unicom,2024,net_profit,20733,RMB,Profit for the year,101,unicom-AR-2025
+unicom,2025,cash,25109,RMB,Cash and cash equivalents,103,unicom-AR-2025
+unicom,2024,cash,28480,RMB,Cash and cash equivalents,103,unicom-AR-2025
+unicom,2025,trade_receivables,65994,RMB,Accounts receivable,103,unicom-AR-2025
+unicom,2024,trade_receivables,58874,RMB,Accounts receivable,103,unicom-AR-2025
+unicom,2025,inventories,2431,RMB,Inventories,103,unicom-AR-2025
+unicom,2024,inventories,2463,RMB,Inventories,103,unicom-AR-2025
+unicom,2025,current_assets,168959,RMB,Current assets subtotal,103,unicom-AR-2025
+unicom,2024,current_assets,158800,RMB,Current assets subtotal,103,unicom-AR-2025
+unicom,2025,non_current_assets,500659,RMB,Non-current assets subtotal,103,unicom-AR-2025
+unicom,2024,non_current_assets,512437,RMB,Non-current assets subtotal,103,unicom-AR-2025
+unicom,2025,total_assets,669618,RMB,Total assets,103,unicom-AR-2025
+unicom,2024,total_assets,671237,RMB,Total assets,103,unicom-AR-2025
+unicom,2025,short_term_debt,1555,RMB,Short-term bank loans + Current portion of long-term loans,105,unicom-AR-2025
+unicom,2024,short_term_debt,1438,RMB,Short-term bank loans + Current portion of long-term loans,105,unicom-AR-2025
+unicom,2025,current_liabilities,266990,RMB,Current liabilities subtotal,105,unicom-AR-2025
+unicom,2024,current_liabilities,270672,RMB,Current liabilities subtotal,105,unicom-AR-2025
+unicom,2025,long_term_debt,3928,RMB,Long-term loans,104,unicom-AR-2025
+unicom,2024,long_term_debt,2128,RMB,Long-term loans,104,unicom-AR-2025
+unicom,2025,non_current_liabilities,31761,RMB,Non-current liabilities subtotal,104,unicom-AR-2025
+unicom,2024,non_current_liabilities,36995,RMB,Non-current liabilities subtotal,104,unicom-AR-2025
+unicom,2025,total_liabilities,298751,RMB,Total liabilities,105,unicom-AR-2025
+unicom,2024,total_liabilities,307667,RMB,Total liabilities,105,unicom-AR-2025
+unicom,2025,equity,370867,RMB,Total equity,104,unicom-AR-2025
+unicom,2024,equity,363570,RMB,Total equity,104,unicom-AR-2025
+unicom,2025,operating_cash_flow,90175,RMB,Net cash inflow from operating activities,107,unicom-AR-2025
+unicom,2024,operating_cash_flow,89402,RMB,Net cash inflow from operating activities,107,unicom-AR-2025
+unicom,2025,capital_expenditure,67641,RMB,"Purchase of property, plant and equipment, right-of-use assets and other assets",107,unicom-AR-2025
+unicom,2024,capital_expenditure,75740,RMB,"Purchase of property, plant and equipment, right-of-use assets and other assets",107,unicom-AR-2025
+unicom,2025,dividends_paid,13472,RMB,Dividends paid to equity shareholders of the Company,108,unicom-AR-2025
+unicom,2024,dividends_paid,11683,RMB,Dividends paid to equity shareholders of the Company,108,unicom-AR-2025
+unicom,2025,net_change_in_cash,-3279,RMB,Net decrease in cash and cash equivalents,108,unicom-AR-2025
+unicom,2024,net_change_in_cash,-19318,RMB,Net decrease in cash and cash equivalents,108,unicom-AR-2025
+clp,2025,revenue,88018,HKD,Revenue,166,clp-AR-2025
+clp,2024,revenue,90964,HKD,Revenue,166,clp-AR-2025
+clp,2025,operating_profit,14272,HKD,Operating profit,166,clp-AR-2025
+clp,2024,operating_profit,14903,HKD,Operating profit,166,clp-AR-2025
+clp,2025,finance_costs,1860,HKD,Finance costs,166,clp-AR-2025
+clp,2024,finance_costs,2254,HKD,Finance costs,166,clp-AR-2025
+clp,2025,profit_before_tax,14201,HKD,Profit before income tax,166,clp-AR-2025
+clp,2024,profit_before_tax,15539,HKD,Profit before income tax,166,clp-AR-2025
+clp,2025,income_tax,2655,HKD,Income tax expense,166,clp-AR-2025
+clp,2024,income_tax,2821,HKD,Income tax expense,166,clp-AR-2025
+clp,2025,net_profit,11546,HKD,Profit for the year,166,clp-AR-2025
+clp,2024,net_profit,12718,HKD,Profit for the year,166,clp-AR-2025
+clp,2025,cash,3905,HKD,Cash and cash equivalents,168,clp-AR-2025
+clp,2024,cash,4976,HKD,Cash and cash equivalents,168,clp-AR-2025
+clp,2025,inventories,3717,HKD,Inventories – stores and fuel,168,clp-AR-2025
+clp,2024,inventories,3513,HKD,Inventories – stores and fuel,168,clp-AR-2025
+clp,2025,current_assets,22838,HKD,Current assets total,168,clp-AR-2025
+clp,2024,current_assets,26839,HKD,Current assets total,168,clp-AR-2025
+clp,2025,non_current_assets,215806,HKD,Non-current assets total,168,clp-AR-2025
+clp,2024,non_current_assets,206874,HKD,Non-current assets total,168,clp-AR-2025
+clp,2025,total_assets,238644,HKD,Total assets,177,clp-AR-2025
+clp,2025,short_term_debt,9673,HKD,Bank loans and other borrowings (current liabilities),168,clp-AR-2025
+clp,2024,short_term_debt,15849,HKD,Bank loans and other borrowings (current liabilities),168,clp-AR-2025
+clp,2025,current_liabilities,38414,HKD,Current liabilities total,168,clp-AR-2025
+clp,2024,current_liabilities,44804,HKD,Current liabilities total,168,clp-AR-2025
+clp,2025,long_term_debt,52156,HKD,Bank loans and other borrowings (non-current liabilities),168,clp-AR-2025
+clp,2024,long_term_debt,49305,HKD,Bank loans and other borrowings (non-current liabilities),168,clp-AR-2025
+clp,2025,non_current_liabilities,82805,HKD,Non-current liabilities total,168,clp-AR-2025
+clp,2024,non_current_liabilities,78791,HKD,Non-current liabilities total,168,clp-AR-2025
+clp,2025,total_liabilities,121219,HKD,Total liabilities,177,clp-AR-2025
+clp,2025,equity,117425,HKD,Equity,168,clp-AR-2025
+clp,2024,equity,110118,HKD,Equity,168,clp-AR-2025
+clp,2025,operating_cash_flow,24378,HKD,Net cash inflow from operating activities,170,clp-AR-2025
+clp,2024,operating_cash_flow,23140,HKD,Net cash inflow from operating activities,170,clp-AR-2025
+clp,2025,capital_expenditure,15539,HKD,Capital expenditure,170,clp-AR-2025
+clp,2024,capital_expenditure,15076,HKD,Capital expenditure,170,clp-AR-2025
+clp,2025,dividends_paid,7958,HKD,Dividends paid to shareholders,170,clp-AR-2025
+clp,2024,dividends_paid,7832,HKD,Dividends paid to shareholders,170,clp-AR-2025
+clp,2025,net_change_in_cash,-1171,HKD,Net decrease in cash and cash equivalents,170,clp-AR-2025
+clp,2024,net_change_in_cash,-116,HKD,Net decrease in cash and cash equivalents,170,clp-AR-2025
+clp,2024,total_assets,233713,HKD,calculated: current_assets + non_current_assets,168,clp-AR-2025
+clp,2024,total_liabilities,123595,HKD,calculated: current_liabilities + non_current_liabilities,168,clp-AR-2025
+kingboard,2025,revenue,45375.014,HKD,Revenue,76,kingboard-AR-2025
+kingboard,2024,revenue,43093.252,HKD,Revenue,76,kingboard-AR-2025
+kingboard,2025,cost_of_sales,37449.361,HKD,Cost of sales and services rendered,76,kingboard-AR-2025
+kingboard,2024,cost_of_sales,34600.667,HKD,Cost of sales and services rendered,76,kingboard-AR-2025
+kingboard,2025,gross_profit,7925.653,HKD,Gross profit,76,kingboard-AR-2025
+kingboard,2024,gross_profit,8492.585,HKD,Gross profit,76,kingboard-AR-2025
+kingboard,2025,finance_costs,802.932,HKD,Finance costs,76,kingboard-AR-2025
+kingboard,2024,finance_costs,1116.358,HKD,Finance costs,76,kingboard-AR-2025
+kingboard,2025,profit_before_tax,5704.103,HKD,Profit before taxation,76,kingboard-AR-2025
+kingboard,2024,profit_before_tax,2721.986,HKD,Profit before taxation,76,kingboard-AR-2025
+kingboard,2025,income_tax,597.985,HKD,Income tax expense,76,kingboard-AR-2025
+kingboard,2024,income_tax,618.655,HKD,Income tax expense,76,kingboard-AR-2025
+kingboard,2025,net_profit,5106.118,HKD,Profit for the year,76,kingboard-AR-2025
+kingboard,2024,net_profit,2103.331,HKD,Profit for the year,76,kingboard-AR-2025
+kingboard,2025,cash,3474.539,HKD,Cash and cash equivalents,78,kingboard-AR-2025
+kingboard,2024,cash,3894.324,HKD,Cash and cash equivalents,78,kingboard-AR-2025
+kingboard,2025,inventories,4613.125,HKD,Inventories,78,kingboard-AR-2025
+kingboard,2024,inventories,4232.93,HKD,Inventories,78,kingboard-AR-2025
+kingboard,2025,current_assets,42466.919,HKD,(unlabelled subtotal of current assets),78,kingboard-AR-2025
+kingboard,2024,current_assets,39500.965,HKD,(unlabelled subtotal of current assets),78,kingboard-AR-2025
+kingboard,2025,non_current_assets,61409.163,HKD,(unlabelled subtotal of non-current assets),78,kingboard-AR-2025
+kingboard,2024,non_current_assets,58283.689,HKD,(unlabelled subtotal of non-current assets),78,kingboard-AR-2025
+kingboard,2025,short_term_debt,12103.219,HKD,Bank borrowings – amount due within one year,79,kingboard-AR-2025
+kingboard,2024,short_term_debt,8959.874,HKD,Bank borrowings – amount due within one year,79,kingboard-AR-2025
+kingboard,2025,current_liabilities,22925.566,HKD,(unlabelled subtotal of current liabilities),79,kingboard-AR-2025
+kingboard,2024,current_liabilities,19511.178,HKD,(unlabelled subtotal of current liabilities),79,kingboard-AR-2025
+kingboard,2025,long_term_debt,10677.835,HKD,Bank borrowings – amount due after one year,79,kingboard-AR-2025
+kingboard,2024,long_term_debt,12736.225,HKD,Bank borrowings – amount due after one year,79,kingboard-AR-2025
+kingboard,2025,non_current_liabilities,11111.8,HKD,(unlabelled subtotal of non-current liabilities),79,kingboard-AR-2025
+kingboard,2024,non_current_liabilities,13534.229,HKD,(unlabelled subtotal of non-current liabilities),79,kingboard-AR-2025
+kingboard,2025,equity,69838.716,HKD,Total equity,79,kingboard-AR-2025
+kingboard,2024,equity,64739.247,HKD,Total equity,79,kingboard-AR-2025
+kingboard,2025,operating_cash_flow,4738.794,HKD,NET CASH FROM OPERATING ACTIVITIES,84,kingboard-AR-2025
+kingboard,2024,operating_cash_flow,5761.72,HKD,NET CASH FROM OPERATING ACTIVITIES,84,kingboard-AR-2025
+kingboard,2025,capital_expenditure,3734.022,HKD,"Purchase of property, plant and equipment + Deposits paid for acquisition of property, plant and equipment",84,kingboard-AR-2025
+kingboard,2024,capital_expenditure,4073.484,HKD,"Purchase of property, plant and equipment + Deposits paid for acquisition of property, plant and equipment",84,kingboard-AR-2025
+kingboard,2025,dividends_paid,1513.994,HKD,Dividends paid on ordinary shares,85,kingboard-AR-2025
+kingboard,2024,dividends_paid,1081.357,HKD,Dividends paid on ordinary shares,85,kingboard-AR-2025
+kingboard,2025,net_change_in_cash,-981.681,HKD,NET (DECREASE) INCREASE IN CASH AND CASH EQUIVALENTS,85,kingboard-AR-2025
+kingboard,2024,net_change_in_cash,688.037,HKD,NET (DECREASE) INCREASE IN CASH AND CASH EQUIVALENTS,85,kingboard-AR-2025
+kingboard,2024,total_assets,97784.654,HKD,calculated: current_assets + non_current_assets,78,kingboard-AR-2025
+kingboard,2024,total_liabilities,33045.407,HKD,calculated: current_liabilities + non_current_liabilities,79,kingboard-AR-2025
+kingboard,2025,total_assets,103876.082,HKD,calculated: current_assets + non_current_assets,78,kingboard-AR-2025
+kingboard,2025,total_liabilities,34037.366,HKD,calculated: current_liabilities + non_current_liabilities,79,kingboard-AR-2025
+techtronic,2025,revenue,15259.533,USD,Revenue,102,techtronic-AR-2025
+techtronic,2024,revenue,14621.616,USD,Revenue,102,techtronic-AR-2025
+techtronic,2025,cost_of_sales,8967.596,USD,Cost of sales,102,techtronic-AR-2025
+techtronic,2024,cost_of_sales,8726.06,USD,Cost of sales,102,techtronic-AR-2025
+techtronic,2025,gross_profit,6291.937,USD,Gross profit,102,techtronic-AR-2025
+techtronic,2024,gross_profit,5895.556,USD,Gross profit,102,techtronic-AR-2025
+techtronic,2025,finance_costs,96.633,USD,Finance costs,102,techtronic-AR-2025
+techtronic,2024,finance_costs,126.165,USD,Finance costs,102,techtronic-AR-2025
+techtronic,2025,profit_before_tax,1302.482,USD,Profit before taxation,102,techtronic-AR-2025
+techtronic,2024,profit_before_tax,1216.394,USD,Profit before taxation,102,techtronic-AR-2025
+techtronic,2025,income_tax,104.188,USD,Taxation charge,102,techtronic-AR-2025
+techtronic,2024,income_tax,94.714,USD,Taxation charge,102,techtronic-AR-2025
+techtronic,2025,net_profit,1198.294,USD,Profit for the year attributable to Owners of the Company,102,techtronic-AR-2025
+techtronic,2024,net_profit,1121.68,USD,Profit for the year attributable to Owners of the Company,102,techtronic-AR-2025
+techtronic,2025,cash,1677.729,USD,"Bank balances, deposits and cash",103,techtronic-AR-2025
+techtronic,2024,cash,1232.347,USD,"Bank balances, deposits and cash",103,techtronic-AR-2025
+techtronic,2025,inventories,4451.941,USD,Inventories,103,techtronic-AR-2025
+techtronic,2024,inventories,4076.21,USD,Inventories,103,techtronic-AR-2025
+techtronic,2025,current_assets,8420.1,USD,Current assets (total),103,techtronic-AR-2025
+techtronic,2024,current_assets,7699.364,USD,Current assets (total),103,techtronic-AR-2025
+techtronic,2025,non_current_assets,5008.904,USD,Non-current assets (total),103,techtronic-AR-2025
+techtronic,2024,non_current_assets,5191.125,USD,Non-current assets (total),103,techtronic-AR-2025
+techtronic,2025,short_term_debt,345.063,USD,Unsecured borrowings – due within one year,103,techtronic-AR-2025
+techtronic,2024,short_term_debt,509.85,USD,Unsecured borrowings – due within one year,103,techtronic-AR-2025
+techtronic,2025,current_liabilities,5033.821,USD,Current liabilities (total),103,techtronic-AR-2025
+techtronic,2024,current_liabilities,4919.034,USD,Current liabilities (total),103,techtronic-AR-2025
+techtronic,2025,long_term_debt,629.671,USD,Unsecured borrowings – due after one year,104,techtronic-AR-2025
+techtronic,2024,long_term_debt,763.65,USD,Unsecured borrowings – due after one year,104,techtronic-AR-2025
+techtronic,2025,non_current_liabilities,1436.729,USD,Non-current Liabilities (total),104,techtronic-AR-2025
+techtronic,2024,non_current_liabilities,1607.858,USD,Non-current Liabilities (total),104,techtronic-AR-2025
+techtronic,2025,equity,6958.454,USD,Equity attributable to Owners of the Company and total equity,104,techtronic-AR-2025
+techtronic,2024,equity,6363.597,USD,Equity attributable to Owners of the Company and total equity,104,techtronic-AR-2025
+techtronic,2025,operating_cash_flow,1979.181,USD,Net Cash from Operating Activities,106,techtronic-AR-2025
+techtronic,2024,operating_cash_flow,2267.646,USD,Net Cash from Operating Activities,106,techtronic-AR-2025
+techtronic,2025,capital_expenditure,288.961,USD,"Purchase of property, plant and equipment",107,techtronic-AR-2025
+techtronic,2024,capital_expenditure,291.503,USD,"Purchase of property, plant and equipment",107,techtronic-AR-2025
+techtronic,2025,dividends_paid,572.651,USD,Dividends paid,107,techtronic-AR-2025
+techtronic,2024,dividends_paid,486.103,USD,Dividends paid,107,techtronic-AR-2025
+techtronic,2025,net_change_in_cash,379.363,USD,Net Increase in Cash and Cash Equivalents,107,techtronic-AR-2025
+techtronic,2024,net_change_in_cash,328.629,USD,Net Increase in Cash and Cash Equivalents,107,techtronic-AR-2025
+techtronic,2024,total_assets,12890.489,USD,calculated: current_assets + non_current_assets,103,techtronic-AR-2025
+techtronic,2024,total_liabilities,6526.892,USD,calculated: current_liabilities + non_current_liabilities,"103, 104",techtronic-AR-2025
+techtronic,2025,total_assets,13429.004,USD,calculated: current_assets + non_current_assets,103,techtronic-AR-2025
+techtronic,2025,total_liabilities,6470.55,USD,calculated: current_liabilities + non_current_liabilities,"103, 104",techtronic-AR-2025

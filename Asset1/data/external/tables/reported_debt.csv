@@ -1,0 +1,69 @@
+company_id,fiscal_year,instrument,period,amount,currency,due_from,due_to,page,document_id
+tencent,2025,"RMB bank borrowings, unsecured (short-term)",within 1 year,28094,RMB,2026-01-01,2026-12-31,256,tencent-AR-2025
+tencent,2025,"HKD bank borrowings, unsecured (short-term)",within 1 year,12627,RMB,2026-01-01,2026-12-31,256,tencent-AR-2025
+tencent,2025,"RMB bank borrowings, secured (short-term)",within 1 year,100,RMB,2026-01-01,2026-12-31,256,tencent-AR-2025
+tencent,2025,long-term bank borrowings,within 1 year,1797,RMB,2026-01-01,2026-12-31,257,tencent-AR-2025
+tencent,2025,long-term bank borrowings,1 to 2 years,19671,RMB,2027-01-01,2027-12-31,257,tencent-AR-2025
+tencent,2025,long-term bank borrowings,2 to 5 years,183771,RMB,2028-01-01,2030-12-31,257,tencent-AR-2025
+tencent,2025,long-term bank borrowings,over 5 years,4927,RMB,2031-01-01,,257,tencent-AR-2025
+tencent,2025,notes payable,within 1 year,10542,RMB,2026-01-01,2026-12-31,259,tencent-AR-2025
+tencent,2025,notes payable,2 to 5 years,59880,RMB,2028-01-01,2030-12-31,259,tencent-AR-2025
+tencent,2025,notes payable,over 5 years,66324,RMB,2031-01-01,,259,tencent-AR-2025
+tencent,2024,"RMB bank borrowings, unsecured (short-term)",within 1 year,28039,RMB,2025-01-01,2025-12-31,256,tencent-AR-2025
+tencent,2024,"USD bank borrowings, unsecured (short-term)",within 1 year,20487,RMB,2025-01-01,2025-12-31,256,tencent-AR-2025
+tencent,2024,long-term bank borrowings,within 1 year,4359,RMB,2025-01-01,2025-12-31,257,tencent-AR-2025
+tencent,2024,long-term bank borrowings,1 to 2 years,45784,RMB,2026-01-01,2026-12-31,257,tencent-AR-2025
+tencent,2024,long-term bank borrowings,2 to 5 years,95759,RMB,2027-01-01,2029-12-31,257,tencent-AR-2025
+tencent,2024,long-term bank borrowings,over 5 years,4978,RMB,2030-01-01,,257,tencent-AR-2025
+tencent,2024,notes payable,within 1 year,8623,RMB,2025-01-01,2025-12-31,259,tencent-AR-2025
+tencent,2024,notes payable,1 to 2 years,10774,RMB,2026-01-01,2026-12-31,259,tencent-AR-2025
+tencent,2024,notes payable,2 to 5 years,39455,RMB,2027-01-01,2029-12-31,259,tencent-AR-2025
+tencent,2024,notes payable,over 5 years,80357,RMB,2030-01-01,,259,tencent-AR-2025
+unicom,2025,long-term loans,within 1 year,589,RMB,2026-01-01,2026-12-31,197,unicom-AR-2025
+unicom,2025,long-term loans,1 to 2 years,772,RMB,2027-01-01,2027-12-31,197,unicom-AR-2025
+unicom,2025,long-term loans,2 to 5 years,2170,RMB,2028-01-01,2030-12-31,197,unicom-AR-2025
+unicom,2025,long-term loans,over 5 years,986,RMB,2031-01-01,,197,unicom-AR-2025
+unicom,2024,long-term loans,within 1 year,727,RMB,2025-01-01,2025-12-31,197,unicom-AR-2025
+unicom,2024,long-term loans,1 to 2 years,584,RMB,2026-01-01,2026-12-31,197,unicom-AR-2025
+unicom,2024,long-term loans,2 to 5 years,1263,RMB,2027-01-01,2029-12-31,197,unicom-AR-2025
+unicom,2024,long-term loans,over 5 years,281,RMB,2030-01-01,,197,unicom-AR-2025
+unicom,2025,short-term bank loans,within 1 year,966,RMB,2026-01-01,2026-12-31,200,unicom-AR-2025
+unicom,2024,short-term bank loans,within 1 year,711,RMB,2025-01-01,2025-12-31,200,unicom-AR-2025
+clp,2025,bank loans,within 1 year,8025,HKD,2026-01-01,2026-12-31,205,clp-AR-2025
+clp,2025,bank loans,1 to 2 years,6744,HKD,2027-01-01,2027-12-31,205,clp-AR-2025
+clp,2025,bank loans,2 to 5 years,4934,HKD,2028-01-01,2030-12-31,205,clp-AR-2025
+clp,2025,bank loans,over 5 years,5110,HKD,2031-01-01,,205,clp-AR-2025
+clp,2025,medium term notes,within 1 year,1648,HKD,2026-01-01,2026-12-31,205,clp-AR-2025
+clp,2025,medium term notes,1 to 2 years,11160,HKD,2027-01-01,2027-12-31,205,clp-AR-2025
+clp,2025,medium term notes,2 to 5 years,14153,HKD,2028-01-01,2030-12-31,205,clp-AR-2025
+clp,2025,medium term notes,over 5 years,10055,HKD,2031-01-01,,205,clp-AR-2025
+clp,2024,bank loans,within 1 year,8820,HKD,2025-01-01,2025-12-31,205,clp-AR-2025
+clp,2024,bank loans,1 to 2 years,6632,HKD,2026-01-01,2026-12-31,205,clp-AR-2025
+clp,2024,bank loans,2 to 5 years,6565,HKD,2027-01-01,2029-12-31,205,clp-AR-2025
+clp,2024,bank loans,over 5 years,3869,HKD,2030-01-01,,205,clp-AR-2025
+clp,2024,medium term notes,within 1 year,3146,HKD,2025-01-01,2025-12-31,205,clp-AR-2025
+clp,2024,medium term notes,1 to 2 years,1646,HKD,2026-01-01,2026-12-31,205,clp-AR-2025
+clp,2024,medium term notes,2 to 5 years,11451,HKD,2027-01-01,2029-12-31,205,clp-AR-2025
+clp,2024,medium term notes,over 5 years,19142,HKD,2030-01-01,,205,clp-AR-2025
+clp,2024,perpetual capital securities,within 1 year,3883,HKD,2025-01-01,2025-12-31,205,clp-AR-2025
+kingboard,2025,bank borrowings,within 1 year,12103.219,HKD,2026-01-01,2026-12-31,188,kingboard-AR-2025
+kingboard,2025,bank borrowings,1 to 2 years,3365.911,HKD,2027-01-01,2027-12-31,188,kingboard-AR-2025
+kingboard,2025,bank borrowings,2 to 5 years,5080.748,HKD,2028-01-01,2030-12-31,188,kingboard-AR-2025
+kingboard,2025,bank borrowings,over 5 years,2231.176,HKD,2031-01-01,,188,kingboard-AR-2025
+kingboard,2024,bank borrowings,within 1 year,8959.874,HKD,2025-01-01,2025-12-31,188,kingboard-AR-2025
+kingboard,2024,bank borrowings,1 to 2 years,3944.43,HKD,2026-01-01,2026-12-31,188,kingboard-AR-2025
+kingboard,2024,bank borrowings,2 to 5 years,7498.611,HKD,2027-01-01,2029-12-31,188,kingboard-AR-2025
+kingboard,2024,bank borrowings,over 5 years,1293.184,HKD,2030-01-01,,188,kingboard-AR-2025
+techtronic,2025,fixed-rate borrowings,within 1 year,241.8,USD,2026-01-01,2026-12-31,162,techtronic-AR-2025
+techtronic,2025,fixed-rate borrowings,1 to 2 years,205.082,USD,2027-01-01,2027-12-31,162,techtronic-AR-2025
+techtronic,2025,fixed-rate borrowings,2 to 5 years,159.125,USD,2028-01-01,2030-12-31,162,techtronic-AR-2025
+techtronic,2025,fixed-rate borrowings,over 5 years,177.552,USD,2031-01-01,,162,techtronic-AR-2025
+techtronic,2025,variable-rate borrowings,within 1 year,103.263,USD,2026-01-01,2026-12-31,162,techtronic-AR-2025
+techtronic,2025,variable-rate borrowings,1 to 2 years,87.912,USD,2027-01-01,2027-12-31,162,techtronic-AR-2025
+techtronic,2024,fixed-rate borrowings,within 1 year,151.374,USD,2025-01-01,2025-12-31,162,techtronic-AR-2025
+techtronic,2024,fixed-rate borrowings,1 to 2 years,241.572,USD,2026-01-01,2026-12-31,162,techtronic-AR-2025
+techtronic,2024,fixed-rate borrowings,2 to 5 years,307.146,USD,2027-01-01,2029-12-31,162,techtronic-AR-2025
+techtronic,2024,fixed-rate borrowings,over 5 years,99.149,USD,2030-01-01,,162,techtronic-AR-2025
+techtronic,2024,variable-rate borrowings,within 1 year,358.476,USD,2025-01-01,2025-12-31,162,techtronic-AR-2025
+techtronic,2024,variable-rate borrowings,1 to 2 years,27.901,USD,2026-01-01,2026-12-31,162,techtronic-AR-2025
+techtronic,2024,variable-rate borrowings,2 to 5 years,87.882,USD,2027-01-01,2029-12-31,162,techtronic-AR-2025
